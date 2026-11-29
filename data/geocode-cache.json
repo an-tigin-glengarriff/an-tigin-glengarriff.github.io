@@ -1,4 +1,10 @@
 {
+  "Abbeystrewry Church, Bridge Street, Skibbereen": {
+    "lat": 51.549142,
+    "lng": -9.27046,
+    "matched": "Abbeystrewry Church, Bridge Street, Skibbereen",
+    "precision": "place"
+  },
   "Actons Hotel, Pier Road, Kinsale, County Cork, P17 PX80": {
     "lat": 51.703314,
     "lng": -8.520559,
@@ -90,6 +96,12 @@
     "matched": "Kinsale",
     "precision": "town"
   },
+  "Blacks Brewing & Distilling, Cappagh, Kinsale": {
+    "lat": 51.705737,
+    "lng": -8.522982,
+    "matched": "Kinsale",
+    "precision": "town"
+  },
   "Carnegie Arts Centre, Kenmare": {
     "lat": 51.879086,
     "lng": -9.580588,
@@ -143,6 +155,12 @@
     "lng": -9.143339,
     "matched": "Leap",
     "precision": "town"
+  },
+  "Courtmacsherry Hotel, Courtmacsherry": {
+    "lat": 51.633273,
+    "lng": -8.699558,
+    "matched": "Courtmacsherry Hotel, Courtmacsherry",
+    "precision": "place"
   },
   "Cúil Aodha and Baile Mhúirne, Gaeltacht Mhúscraí, Co. Cork": {
     "lat": 51.92817,
@@ -330,10 +348,22 @@
     "matched": "St Mary's Church, Dunmanway",
     "precision": "place"
   },
+  "St Multose Church, Church Lane, Kinsale": {
+    "lat": 51.705737,
+    "lng": -8.522982,
+    "matched": "Kinsale",
+    "precision": "town"
+  },
   "St Patrick's Cathedral, North Street, Skibbereen": {
     "lat": 51.552035,
     "lng": -9.263679,
     "matched": "St Patrick's Cathedral, North Street, Skibbereen",
+    "precision": "place"
+  },
+  "St Patrick's Church, Bandon": {
+    "lat": 51.743194,
+    "lng": -8.736518,
+    "matched": "St Patrick's Church, Bandon",
     "precision": "place"
   },
   "The Fairfield, Bridge Street, Skibbereen": {
@@ -539,6 +569,12 @@
     "lat": 51.79476,
     "lng": -8.9918,
     "matched": "Coppeen",
+    "precision": "town"
+  },
+  "town:Courtmacsherry": {
+    "lat": 51.63334,
+    "lng": -8.700087,
+    "matched": "Courtmacsherry",
     "precision": "town"
   },
   "town:Crookstown": {

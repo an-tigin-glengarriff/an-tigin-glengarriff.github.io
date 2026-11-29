@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:46:58Z",
+  "updated": "2026-11-29T06:20:53Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -26,6 +26,18 @@
       "type": "oneoff",
       "lat": 51.552035,
       "lng": -9.263679,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Ficino Quartet",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "location": "Abbeystrewry Church, Bridge Street, Skibbereen",
+      "description": "String quartet concert (Beethoven Op. 131 and more). Tickets €20. Source:",
+      "url": "https://www.eventbrite.ie/e/ficino-quartet-tickets-1987693441591",
+      "type": "oneoff",
+      "lat": 51.549142,
+      "lng": -9.27046,
       "geo_precision": "place"
     },
     {
@@ -197,6 +209,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Handel's Messiah (Bandon)",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "location": "St Patrick's Church, Bandon",
+      "description": "Handel's Messiah, doors 7:40pm. Source:",
+      "url": "https://www.eventbrite.ie/e/handels-messiah-tickets-2003703676635",
+      "type": "oneoff",
+      "lat": 51.743194,
+      "lng": -8.736518,
+      "geo_precision": "place"
+    },
+    {
       "name": "Music at the Park: Susan O'Neill",
       "start": "2026-12-18",
       "end": "2026-12-18",
@@ -207,6 +231,18 @@
       "lat": 51.877817,
       "lng": -9.58048,
       "geo_precision": "place"
+    },
+    {
+      "name": "Christmas in Kinsale: The Matinée",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "location": "St Multose Church, Church Lane, Kinsale",
+      "description": "Christmas show (matinée, doors 3pm). Evening show at 8pm is sold out. Source:",
+      "url": "https://www.eventbrite.ie/e/christmas-in-kinsale-the-matinee-tickets-2003562291749",
+      "type": "oneoff",
+      "lat": 51.705737,
+      "lng": -8.522982,
+      "geo_precision": "town"
     },
     {
       "name": "Clare Sands",
@@ -269,6 +305,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "The Lionel Richie Experience",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "location": "Courtmacsherry Hotel, Courtmacsherry",
+      "description": "Tribute show with special guest Desi Egan. Tickets €35. Source:",
+      "url": "https://courtmacsherryhotel.ie/the-lionel-richie-experience-live-at-courtmacsherry-hotel/",
+      "type": "oneoff",
+      "lat": 51.633273,
+      "lng": -8.699558,
+      "geo_precision": "place"
+    },
+    {
       "name": "Well Well Well Festival with Mary Coughlan",
       "start": "2027-02-19",
       "end": "2027-02-22",
@@ -279,6 +327,18 @@
       "lat": 51.879053,
       "lng": -9.581521,
       "geo_precision": "place"
+    },
+    {
+      "name": "Dave McCabe (The Zutons)",
+      "start": "2027-02-26",
+      "end": "2027-02-26",
+      "location": "Blacks Brewing & Distilling, Cappagh, Kinsale",
+      "description": "With special guest James Jay Lewis. Doors 7:15pm. Source:",
+      "url": "https://www.eventbrite.ie/e/dave-mccabe-the-zutons-tickets-1999153217088",
+      "type": "oneoff",
+      "lat": 51.705737,
+      "lng": -8.522982,
+      "geo_precision": "town"
     },
     {
       "name": "Bantry Goes Green – St Patrick's Festival",
