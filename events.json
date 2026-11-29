@@ -1,57 +1,9 @@
 {
-  "updated": "2026-11-28T07:59:18Z",
+  "updated": "2026-11-29T03:46:58Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Children's Workshop with Amanda Wright",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "location": "Ballyvourney Library, Baile Mhic Íre / Ballymakeera, Co. Cork",
-      "description": "Saturday 28 November 2026, 10:30am–12:00pm, at Ballyvourney Library. Free children's workshop with Amanda Wright, part of Cork County Council's Make One Change campaign.",
-      "url": "https://www.corkcoco.ie/en/events/make-one-change-2026",
-      "type": "oneoff",
-      "lat": 51.936037,
-      "lng": -9.145626,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christmas Craft Workshop with Laurie LeGrande",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "location": "Bandon Library, South Main Street, Bandon, County Cork",
-      "description": "Saturday 28 November 2026, 2:00pm, at Bandon Library. A Christmas craft workshop with Laurie LeGrande of Learning Garden, part of Cork County Council's free Make One Change library programme. End time is not stated.",
-      "url": "https://www.corkcoco.ie/en/events/make-one-change-2026",
-      "type": "oneoff",
-      "lat": 51.746171,
-      "lng": -8.73693,
-      "geo_precision": "town"
-    },
-    {
-      "name": "An Evening with Spirit: Rose O'Driscoll",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "location": "O'Donovan's Hotel, Clonakilty",
-      "description": "Source:",
-      "url": "https://www.eventbrite.ie/e/an-evening-with-spirit-rose-odriscoll-rose-odriscoll-tickets-2003160255247",
-      "type": "oneoff",
-      "lat": 51.623045,
-      "lng": -8.889839,
-      "geo_precision": "place"
-    },
-    {
-      "name": "GTG Aladdin (Glengarriff Theatre Group panto)",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "location": "Westlodge Hotel & Pondlodge Cottages, Bantry, Co. Cork",
-      "description": "Source:",
-      "url": "https://www.eventbrite.ie/e/gtg-aladdin-sunday-2pm-tickets-2003552173485",
-      "type": "oneoff",
-      "lat": 51.67977,
-      "lng": -9.45236,
-      "geo_precision": "town"
-    },
     {
       "name": "Macroom Free Christmas Market",
       "start": "2026-12-01",
@@ -720,7 +672,7 @@
       "name": "Bandon Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-11-28",
+      "next": "2026-12-05",
       "months": [
         1,
         2,
@@ -776,7 +728,7 @@
       "name": "Bere Island parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-11-28",
+      "next": "2026-12-05",
       "months": [
         1,
         2,
@@ -804,7 +756,7 @@
       "name": "Castlehaven parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-11-28",
+      "next": "2026-12-05",
       "months": [
         1,
         2,
@@ -888,7 +840,7 @@
       "name": "Clonakilty parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-11-28",
+      "next": "2026-12-05",
       "months": [
         1,
         2,
@@ -944,7 +896,7 @@
       "name": "Glengarriff parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-11-28",
+      "next": "2026-12-05",
       "months": [
         1,
         2,
@@ -1028,7 +980,7 @@
       "name": "Rosscarbery Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-11-28",
+      "next": "2026-12-05",
       "months": [
         1,
         2,
@@ -1078,7 +1030,7 @@
       "name": "Skibbereen Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-11-28",
+      "next": "2026-12-05",
       "months": [
         1,
         2,
