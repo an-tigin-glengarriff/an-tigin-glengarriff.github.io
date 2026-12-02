@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T04:37:33Z",
+  "updated": "2026-12-02T06:16:52Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -275,6 +275,30 @@
       "location": "Marino Church, Wolfe Tone Square, Bantry, Co. Cork",
       "description": "Source:",
       "url": "https://www.eventbrite.ie/e/pull-hard-corneilus-osullivan-tickets-2002659167480",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Chris Kent: That's All I Need Now!",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "location": "Live by the Bay, The Maritime Hotel, The Quay, Bantry",
+      "description": "Doors 7:30pm, show 8:30pm. Source:",
+      "url": "https://blog.themaritime.ie/events/",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Deirdre O'Kane: All The Rage",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "location": "Live by the Bay, The Maritime Hotel, The Quay, Bantry",
+      "description": "Over 18s only. Check source for show time. Source:",
+      "url": "https://blog.themaritime.ie/events/",
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,

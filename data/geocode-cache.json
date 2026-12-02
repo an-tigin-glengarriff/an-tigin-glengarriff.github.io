@@ -234,6 +234,12 @@
     "matched": "Ballydehob",
     "precision": "town"
   },
+  "Live by the Bay, The Maritime Hotel, The Quay, Bantry": {
+    "lat": 51.67977,
+    "lng": -9.45236,
+    "matched": "Bantry",
+    "precision": "town"
+  },
   "Main Street, Ballydehob, Co. Cork": {
     "lat": 51.562667,
     "lng": -9.461766,
