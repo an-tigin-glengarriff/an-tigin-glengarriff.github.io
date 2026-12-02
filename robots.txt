@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
+Disallow: /admin-new/
 Disallow: /index.php
 
 Sitemap: https://an-tigin.ie/sitemap.xml
