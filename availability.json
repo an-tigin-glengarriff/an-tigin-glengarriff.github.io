@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-01T06:58:42Z",
+  "updated": "2026-12-02T04:37:29Z",
   "note": "end dates are exclusive (checkout day is available)",
   "booked": [
     {
-      "start": "2026-11-29",
+      "start": "2026-11-30",
       "end": "2027-04-01"
     },
     {
@@ -19,8 +19,8 @@
       "end": "2027-05-30"
     },
     {
-      "start": "2027-06-01",
-      "end": "2027-06-09"
+      "start": "2027-06-03",
+      "end": "2027-06-07"
     }
   ]
 }

@@ -1,21 +1,9 @@
 {
-  "updated": "2026-11-30T03:30:04Z",
+  "updated": "2026-12-02T04:37:33Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Macroom Free Christmas Market",
-      "start": "2026-12-01",
-      "end": "2026-12-02",
-      "location": "West Square, Macroom, Co. Cork",
-      "description": "Tuesday 1 December 2026, 9:00am–4:00pm, at West Square, Macroom. Annual free Christmas market. Market hours are from the IOMST listing (updated 4 November 2026). Cork County Council public notice TRC-164-2026 confirms the date, West Square location and that it is a free Christmas market, but only gives the road-closure window, not the market hours: \n\nThe road closure was a proposed temporary closure, with objections due by 5pm on Wednesday 11 November 2026, so this date remains subject to confirmation. If weather is unsuitable, the listed alternative dates are Tuesday 8 December or Tuesday 15 December 2026 (not entered as separate events).",
-      "url": "https://iomst.ie/event/macroom-christmas-market/",
-      "type": "oneoff",
-      "lat": 51.9047,
-      "lng": -8.959946,
-      "geo_precision": "place"
-    },
     {
       "name": "Michael English Christmas Concert",
       "start": "2026-12-03",
