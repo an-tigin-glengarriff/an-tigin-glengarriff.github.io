@@ -1,0 +1,36 @@
+<style>
+.cal-dots{position:absolute;bottom:14%;left:0;right:0;display:flex;justify-content:center;gap:3px;pointer-events:none}
+.cal-dots .cal-ev,.cal-dots .cal-hol{position:static;margin:0;width:6px;height:6px;border-radius:50%;display:block}
+.cal-hol{background:#1e9e4a}
+.legend i.cal-hol-key{width:8px;height:8px;border-radius:50%;background:#1e9e4a;vertical-align:1px}
+.cal-day.has-info{cursor:pointer}
+.cal-tip{margin:var(--s,8px) 0 0;font-size:.9rem;color:#5f5853;min-height:1.4em}
+.cal-evlist .cal-hol-li{color:#1a7a3c}
+.cal-evlist .cal-hol-li i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#1e9e4a;margin-right:6px;vertical-align:1px}
+button.cal-day{font:inherit;color:inherit;border:0;margin:0;padding:0;width:100%;background:none;cursor:pointer}
+button.cal-day.cal-avail{background:#e3eadb;color:var(--spring)}
+button.cal-day.cal-booked{background:#efe4da;color:#a3896f}
+button.cal-day.cal-past{color:#c8c2bb;background:transparent}
+button.cal-day.cal-unknown{color:#9e9790;background:transparent}
+button.cal-day.cal-today{outline:2px solid var(--dark)}
+button.cal-day.cal-stay{background:var(--spring);color:var(--light)}
+button.cal-day.cal-in{box-shadow:inset 0 0 0 2px var(--dark)}
+button.cal-day:focus-visible{outline:2px solid var(--dark);outline-offset:2px}
+button.cal-day[aria-disabled="true"]{cursor:default}
+.legend i.cal-stay{background:var(--spring);box-shadow:none}
+.stay-now{margin-top:16px}
+.stay-panel{margin-top:var(--l);padding-top:var(--l);border-top:1px solid rgba(39,34,32,.1)}
+.stay-min{margin:0 0 8px;font-weight:700;letter-spacing:-.03em;color:var(--black)}
+.stay-hint,.stay-note{margin:0 0 12px;color:#5f5853;font-size:.95rem}
+.stay-summary{margin:0 0 12px;color:var(--black);font-weight:600}
+.stay-summary:empty{margin:0}
+.stay-error{margin:0 0 12px;font-weight:600;color:var(--black)}
+.stay-error:empty{margin:0}
+.stay-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.stay-book{margin-top:4px}
+button.stay-reset{margin-top:4px;background:var(--spring);color:var(--light);border:0;border-radius:4px;padding:12px 18px;min-height:44px;font:inherit;font-weight:600;cursor:pointer}
+button.stay-reset:hover{background:#3c572b}
+button.stay-reset:focus-visible{outline:2px solid var(--dark);outline-offset:2px}
+.stay-book[hidden],.stay-reset[hidden]{display:none}
+@media (max-width:520px){.cal-dots{bottom:10%;gap:2px}.cal-dots .cal-ev,.cal-dots .cal-hol{width:5px;height:5px}.stay-actions{display:grid}.stay-book,.stay-reset{width:100%;justify-content:space-between;white-space:normal}}
+</style>

@@ -1,0 +1,244 @@
+seo:
+  title: Places to eat · An Tigín Glengarriff
+  description: 'Our favourite places to eat and drink near An Tigín: Glengarriff, Bantry, Beara, Kenmare and West Cork.'
+hero:
+  image: /files/gallery/geri-garnish-glengarriff-from-the-air.jpg
+  image_alt: Glengarriff harbour and village from the air
+  eyebrow: Eat & drink
+  headline: Places to eat.
+groups:
+- title: Glengarriff
+  places:
+  - name: Casey's Hotel
+    url: https://www.google.com/maps/search/?api=1&query=Casey%27s%20Hotel%2C%20Glengarriff
+    description: Village hotel bar & restaurant on Main Street
+    town: Glengarriff
+    lat: 51.7500294
+    lng: -9.5508531
+    link_label: Google Maps
+  - name: Eccles Hotel
+    url: https://www.eccleshotel.com/
+    description: Harbour-front hotel, lovely for breakfast with a view
+    town: Glengarriff
+    lat: 51.7522505
+    lng: -9.5403717
+    link_label: Website
+  - name: The Blue Loo
+    url: https://www.google.com/maps/search/?api=1&query=The%20Blue%20Loo%2C%20Glengarriff
+    description: Village pub with music at weekends and sport on TV
+    town: Glengarriff
+    lat: 51.7500957
+    lng: -9.5522985
+    link_label: Google Maps
+  - name: Harrington's Bar
+    url: https://www.google.com/maps/search/?api=1&query=Bernard%20Harrington%27s%2C%20Glengarriff
+    description: Traditional pub on Main Street in the heart of the village
+    town: Glengarriff
+    lat: 51.7501429
+    lng: -9.5518143
+    link_label: Google Maps
+  - name: Jack's Bar & Restaurant
+    url: https://www.google.com/maps/search/?api=1&query=Jack%27s%20Bar%20%26%20Restaurant%2C%20Glengarriff
+    description: Pub & restaurant on Main Street, open for lunch and dinner
+    town: Glengarriff
+    lat: 51.7498988
+    lng: -9.5520057
+    link_label: Google Maps
+- title: Bantry & Ballylickey
+  places:
+  - name: Manning's Emporium
+    url: https://www.google.com/maps/search/?api=1&query=Manning%27s%20Emporium%2C%20Ballylickey&query_place_id=ChIJ8e6r168LRUgRnKqxTCf_-jI
+    description: Deli & café for brunch or lunch on the Bantry road
+    town: Ballylickey
+    lat: 51.7197721
+    lng: -9.4380385
+    link_label: Google Maps
+  - name: Westlodge Hotel
+    url: https://www.google.com/maps/search/?api=1&query=Westlodge%20Hotel%2C%20Bantry&query_place_id=ChIJY3emWuYKRUgRbJLW0Fp17Mk
+    description: Hotel restaurant on the edge of town (pool & sauna too)
+    town: Bantry
+    lat: 51.6725536
+    lng: -9.4748181
+    link_label: Google Maps
+- title: 'Sheep''s Head: Durrus & Ahakista'
+  places:
+  - name: Blairscove House
+    url: https://www.google.com/maps/search/?api=1&query=Blairscove%20House%2C%20Durrus&query_place_id=ChIJdZr0N8afRUgRc_ZpLz5uHsc
+    description: Country-house restaurant, a special-occasion favourite
+    town: Durrus
+    lat: 51.6087252
+    lng: -9.5388154
+    link_label: Google Maps
+  - name: Heron Gallery Café & Gardens
+    url: https://www.google.com/maps/search/?api=1&query=Heron%20Gallery%20Caf%C3%A9%2C%20Ahakista&query_place_id=ChIJZ4twh76dRUgRb6IxrfkHq4g
+    description: Café with a gallery and gardens to wander
+    town: Ahakista
+    lat: 51.602583
+    lng: -9.629106
+    link_label: Google Maps
+  - name: Ahakista Bar (The Tin Pub)
+    url: https://www.google.com/maps/search/?api=1&query=Ahakista%20Bar&query_place_id=ChIJDf81WKOdRUgR2pLI6iA1gBs
+    description: Small pub by the water, good for a pint
+    town: Ahakista
+    lat: 51.5994829
+    lng: -9.6366856
+    link_label: Google Maps
+- title: Beara
+  places:
+  - name: Josie's Lakeview House
+    url: https://www.google.com/maps/search/?api=1&query=Josie%27s%20Lakeview%20House%2C%20Lauragh&query_place_id=ChIJ-QnffWJ6RUgRscIbw6eH0QY
+    description: Home cooking with lake views; book ahead
+    town: Lauragh
+    lat: 51.7417846
+    lng: -9.7743409
+    link_label: Google Maps
+  - name: Teddy O'Sullivan's
+    url: https://www.google.com/maps/search/?api=1&query=Teddy%20O%27Sullivan%27s%2C%20Kilmakilloge&query_place_id=ChIJQxLSYMt6RUgR-qP8q2Dh5rY
+    description: Pub on the pier for a pint by the sea
+    town: Kilmakilloge, Lauragh
+    lat: 51.7807036
+    lng: -9.8053899
+    link_label: Google Maps
+  - name: Dzogchen Beara café
+    url: https://www.google.com/maps/search/?api=1&query=Dzogchen%20Beara&query_place_id=ChIJzVHMe7-CT0gR-tG0tGZLWww
+    description: Café at the Buddhist centre, with huge cliff-top views
+    town: near Allihies
+    lat: 51.6153522
+    lng: -9.9793529
+    link_label: Google Maps
+- title: Kenmare & around
+  places:
+  - name: Mulcahys
+    url: https://www.google.com/maps/search/?api=1&query=Mulcahys%2C%20Kenmare&query_place_id=ChIJ_TD5LqxsRUgRh3RC-GQj7yc
+    description: Long-running restaurant & bar on Main Street
+    town: Kenmare
+    lat: 51.8795423
+    lng: -9.5820516
+    link_label: Google Maps
+  - name: The Lansdowne
+    url: https://www.google.com/maps/search/?api=1&query=The%20Lansdowne%2C%20Kenmare&query_place_id=ChIJ5S2fXKxsRUgRd2pdLKd6CsM
+    description: Hotel bar & grill in the town centre
+    town: Kenmare
+    lat: 51.8790301
+    lng: -9.5815119
+    link_label: Google Maps
+  - name: The Lime Tree
+    url: https://www.google.com/maps/search/?api=1&query=Lime%20Tree%20Restaurant%2C%20Kenmare&query_place_id=ChIJ1WFcSKxsRUgRbUAqrkmNqiU
+    description: Restaurant in an old stone schoolhouse
+    town: Kenmare
+    lat: 51.8782006
+    lng: -9.5820356
+    link_label: Google Maps
+  - name: Maison Gourmet
+    url: https://www.google.com/maps/search/?api=1&query=Maison%20Gourmet%2C%20Kenmare&query_place_id=ChIJiaezK6xsRUgR60Q8kHm2ipM
+    description: French-style bakery & café
+    town: Kenmare
+    lat: 51.8796329
+    lng: -9.5835776
+    link_label: Google Maps
+  - name: Rookery Lane
+    url: https://www.google.com/maps/search/?api=1&query=Rookery%20Lane%2C%20Kenmare&query_place_id=ChIJU4NIk4dtRUgRTzkO2pGUQqs
+    description: Restaurant & rooms on Bridge Street
+    town: Kenmare
+    lat: 51.8806145
+    lng: -9.5849334
+    link_label: Google Maps
+  - name: Sheen Falls Lodge
+    url: https://www.google.com/maps/search/?api=1&query=Sheen%20Falls%20Lodge%2C%20Kenmare&query_place_id=ChIJT7npDqxsRUgRqKph3nfj6K8
+    description: Luxury hotel dining beside the falls
+    town: Kenmare
+    lat: 51.8745152
+    lng: -9.5638266
+    link_label: Google Maps
+  - name: The Boathouse Bistro
+    url: https://www.google.com/maps/search/?api=1&query=The%20Boathouse%20Bistro%2C%20Dromquinna&query_place_id=ChIJXX0KCnBsRUgR4HRJ5VsSmJ8
+    description: Relaxed lunch or dinner on the water
+    town: Dromquinna, Kenmare
+    lat: 51.8702029
+    lng: -9.6425896
+    link_label: Google Maps
+  - name: Strawberry Field
+    url: https://www.google.com/maps/search/?api=1&query=Strawberry%20Field%2C%20Kenmare&query_place_id=ChIJaYjvgM5rRUgRZkeWFZQ-2mY
+    description: Roadside café famous for its pancakes
+    town: Kenmare–Sneem road
+    lat: 51.91434
+    lng: -9.68546
+    link_label: Google Maps
+- title: Ballydehob
+  places:
+  - name: Bally Bia
+    url: https://www.google.com/maps/search/?api=1&query=Bally%20Bia%2C%20Ballydehob&query_place_id=ChIJjbR2y0qhRUgRA_rBcgEDxyg
+    description: Café on Main Street, eat in or take away
+    town: Ballydehob
+    lat: 51.5625246
+    lng: -9.4621595
+    link_label: Google Maps
+  - name: Restaurant Chestnut
+    url: https://www.google.com/maps/search/?api=1&query=Restaurant%20Chestnut%2C%20Ballydehob&query_place_id=ChIJl3BicfyhRUgRS6xR4dGed0Q
+    description: Tasting-menu restaurant in a former pub
+    town: Ballydehob
+    lat: 51.5625077
+    lng: -9.4606909
+    link_label: Google Maps
+  - name: Antonio's Ristorante Pizzeria
+    url: https://www.google.com/maps/search/?api=1&query=Antonio%27s%20Ristorante%20Pizzeria%2C%20Ballydehob&query_place_id=ChIJ3_EqYfyhRUgRwgbmZ-hWi4U
+    description: Pizza, pasta & gelato
+    town: Ballydehob
+    lat: 51.5626407
+    lng: -9.4626034
+    link_label: Google Maps
+  - name: Artichoke
+    url: https://www.google.com/maps/search/?api=1&query=Artichoke%2C%20Ballydehob&query_place_id=ChIJBSvk5RyhRUgRTCqzvz2OXcU
+    description: Coffee & cakes
+    town: Ballydehob
+    lat: 51.5627428
+    lng: -9.4617287
+    link_label: Google Maps
+  - name: Levis' Corner House
+    url: https://www.google.com/maps/search/?api=1&query=Levis%20Corner%20House%2C%20Ballydehob&query_place_id=ChIJd-eQC9B8Q0gR-uJ2v-7TlEQ
+    description: Characterful pub known for live music
+    town: Ballydehob
+    lat: 51.5626184
+    lng: -9.460365
+    link_label: Google Maps
+- title: Skibbereen, Castletownshend & Baltimore
+  places:
+  - name: The Church Restaurant
+    url: https://www.google.com/maps/search/?api=1&query=The%20Church%20Restaurant%2C%20Skibbereen&query_place_id=ChIJf23kdcClRUgR_CdPxpMid10
+    description: Restaurant in a converted church
+    town: Skibbereen
+    lat: 51.549073
+    lng: -9.2686331
+    link_label: Google Maps
+  - name: Liss Ard Estate
+    url: https://www.google.com/maps/search/?api=1&query=Liss%20Ard%20Estate%2C%20Skibbereen&query_place_id=ChIJWZZauHClRUgRihd4vlyYJk0
+    description: Estate restaurant, plus gardens and the Sky Garden
+    town: Skibbereen
+    lat: 51.5299887
+    lng: -9.2530097
+    link_label: Google Maps
+  - name: Mary Ann's Bar & Restaurant
+    url: https://www.google.com/maps/search/?api=1&query=Mary%20Ann%27s%2C%20Castletownshend&query_place_id=ChIJj7MqKK2vRUgRdLaFlfLZRDw
+    description: Old village pub for food and a pint
+    town: Castletownshend
+    lat: 51.5282841
+    lng: -9.174876
+    link_label: Google Maps
+  - name: Woodcock Smokery
+    url: https://www.google.com/maps/search/?api=1&query=Woodcock%20Smokery%2C%20Castletownshend&query_place_id=ChIJLYfYbfSvRUgReYtP1bLo3KA
+    description: Artisan fish smokery; runs smoking courses
+    town: Castletownshend
+    lat: 51.5264471
+    lng: -9.198346
+    link_label: Google Maps
+  - name: The Algiers Inn
+    url: https://www.google.com/maps/search/?api=1&query=The%20Algiers%20Inn%2C%20Baltimore&query_place_id=ChIJ4_RqLy6jRUgRsCB7bxWgzqQ
+    description: Pub & restaurant in the village
+    town: Baltimore
+    lat: 51.4834446
+    lng: -9.3726455
+    link_label: Google Maps
+intro:
+  heading: Our local favourites.
+  text: Cafés, restaurants and pubs we love, from Glengarriff village to Kenmare and West Cork. Opening hours change with the seasons, so it's worth checking or booking ahead.
+footnote: These links go to external websites and Google Maps. We are not responsible for their content, so please check opening times before you travel.

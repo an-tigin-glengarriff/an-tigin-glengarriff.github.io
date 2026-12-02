@@ -1,0 +1,47 @@
+{%- assign pd = site.data[page.data] -%}
+{%- assign seo = pd.seo -%}
+{%- assign canon = site.url | append: page.url -%}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="{{ canon }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="An Tigín Glengarriff">
+<meta property="og:title" content="{{ seo.title | xml_escape }}">
+<meta property="og:description" content="{{ seo.description | xml_escape }}">
+<meta property="og:url" content="{{ canon }}">
+<meta property="og:image" content="https://an-tigin.ie/files/gallery/opt/og-kayaking-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calm water and mountains at dawn near An Tigín, Glengarriff">
+<meta property="og:locale" content="en_IE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ seo.title | xml_escape }}">
+<meta name="twitter:description" content="{{ seo.description | xml_escape }}">
+<meta name="twitter:image" content="https://an-tigin.ie/files/gallery/opt/og-kayaking-1200x630.jpg">
+<meta name="twitter:image:alt" content="Calm water and mountains at dawn near An Tigín, Glengarriff">
+<title>{{ seo.title | xml_escape }}</title>
+<meta name="description" content="{{ seo.description | xml_escape }}">
+<link rel="preload" href="assets/fonts/rs-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/uncial-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#094730">
+{%- if pd.hero.image %}
+{%- assign hp = pd.hero.image -%}
+{%- assign c1 = hp | slice: 0 -%}{%- if c1 == "/" %}{% assign hp = hp | slice: 1, 1000 %}{% endif -%}
+{%- assign hm = site.data.images[hp] -%}
+{%- if hm.srcset %}
+<link rel="preload" as="image" type="image/webp" imagesrcset="{{ hm.srcset }}" imagesizes="max(100vw,100vh)" fetchpriority="high">
+{%- endif %}
+{%- endif %}
+<link rel="stylesheet" href="assets/style.css">
+{%- if page.head_extra %}
+{% include {{ page.head_extra }} %}
+{%- endif %}
+{%- if page.url == "/" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LodgingBusiness","@id":"https://an-tigin.ie/#cabin","name":"An Tigín Glengarriff","url":"https://an-tigin.ie/","description":{{ seo.description | append: " Adults-only: no children or pets." | jsonify }},"image":["https://an-tigin.ie/files/gallery/opt/og-kayaking-1200x630.jpg"],"telephone":{{ site.data.site.phone_link | jsonify }},"email":{{ site.data.site.email | jsonify }},"address":{"@type":"PostalAddress","addressLocality":"Glengarriff","addressRegion":"Co. Cork","addressCountry":"IE"},"areaServed":"Glengarriff, Bantry Bay and the Beara Peninsula, West Cork","petsAllowed":false,"occupancy":{"@type":"QuantitativeValue","maxValue":2,"unitText":"guests"},"numberOfRooms":1,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Wood-fired barrel sauna","value":true},{"@type":"LocationFeatureSpecification","name":"4G/5G mobile coverage","value":true},{"@type":"LocationFeatureSpecification","name":"Wi-Fi","value":false}],"sameAs":[{{ site.data.site.airbnb_url | jsonify }}]},{"@type":"WebSite","@id":"https://an-tigin.ie/#website","url":"https://an-tigin.ie/","name":"An Tigín Glengarriff","publisher":{"@id":"https://an-tigin.ie/#cabin"},"inLanguage":"en-IE"}]}</script>
+{%- else %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://an-tigin.ie/"},{"@type":"ListItem","position":2,"name":{{ page.crumb | jsonify }},"item":"{{ canon }}"}]}</script>
+{%- endif -%}

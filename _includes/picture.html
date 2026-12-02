@@ -1,0 +1,8 @@
+{%- assign pp = include.src -%}{%- assign c1 = pp | slice: 0 -%}{%- if c1 == "/" -%}{%- assign pp = pp | slice: 1, 1000 -%}{%- endif -%}
+{%- assign pm = site.data.images[pp] -%}
+{%- if include.mode == "hero" -%}{%- capture pa -%}fetchpriority="high" decoding="async"{%- endcapture -%}{%- else -%}{%- capture pa -%}loading="lazy" decoding="async"{%- endcapture -%}{%- endif -%}
+{%- if pm.srcset -%}
+<picture><source type="image/webp" srcset="{{ pm.srcset }}" sizes="{{ include.sizes }}"><img class="{{ include.class }}" src="{{ pp }}" width="{{ pm.w }}" height="{{ pm.h }}" alt="{{ include.alt | xml_escape }}" {% if include.extra %}{{ include.extra }} {% endif %}{{ pa }}></picture>
+{%- else -%}
+<img class="{{ include.class }}" src="{{ pp }}" alt="{{ include.alt | xml_escape }}" {% if include.extra %}{{ include.extra }} {% endif %}{% if include.mode == "hero" %}fetchpriority="high" {% else %}loading="lazy" {% endif %}decoding="async">
+{%- endif -%}

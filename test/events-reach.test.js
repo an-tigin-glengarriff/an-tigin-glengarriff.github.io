@@ -1,3 +1,4 @@
+// Pages are built by Jekyll: run with SITE_DIR=<built _site folder> to test the built HTML.
 var assert = require('assert');
 var fs = require('fs');
 var path = require('path');
@@ -53,7 +54,7 @@ eachLocated('events-tbc.json', tbc.events || []);
 assert.strictEqual(EventsReach.outside({ name: 'no place' }), false);
 assert.strictEqual(EventsReach.inReach({ lat: 51.8985, lng: -8.4756 }), false);
 
-var html = fs.readFileSync(path.join(__dirname, '../events.html'), 'utf8');
+var html = fs.readFileSync(path.join(process.env.SITE_DIR || path.join(__dirname, '..'), 'events.html'), 'utf8');
 assert.ok(html.indexOf('assets/events-reach.js') >= 0);
 assert.ok(html.indexOf('ev-reach') < 0, 'the coverage circle should not be drawn');
 assert.ok(html.indexOf('L.circle(') < 0, 'the coverage circle should not be drawn');

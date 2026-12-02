@@ -1,0 +1,28 @@
+seo:
+  title: The Cabin · An Tigín Glengarriff
+  description: A private, warm and cosy seaside cabin on Bantry Bay.
+hero:
+  image: /files/gallery/morning-sun-view-from-sea-Oct-24-sharp.jpg
+  image_alt: Morning sun over the sea near An Tigín
+  eyebrow: The Cabin
+  headline: A private seaside cabin on Bantry Bay.
+story:
+  eyebrow: Our story
+  heading: We're Geri and Shane.
+  lead: An Tigín is our little off-grid cabin on the Wild Atlantic Way, just 3km from the picturesque village of Glengarriff in Co. Cork.
+  text: It's an idyllic escape from the hustle and bustle of everyday life, a place to unplug and recharge your mind and body. Whether it's a calming swim and a sauna, or simply curling up with a good book, we hope you'll find An Tigín the perfect place to unwind and connect with yourself and nature.
+find:
+  image: /files/gallery/sauna-interior-stove-lake-view.jpg
+  image_alt: Sauna stove with a view of the water
+  eyebrow: Living simply, off-grid
+  heading: What you'll find.
+  intro: 'We take real pride in our eco-friendly approach. There''s no mains electricity or Wi-Fi, but here''s what''s waiting for you:'
+  items:
+  - 4G/5G mobile coverage if you need to stay connected
+  - A portable power bank and LED lighting, plus a spot to charge your devices
+  - Hot water for washing and showering
+  - A composting toilet
+  - 'Simple cooking: a single-ring gas cooker'
+  - Pure well water, naturally free from fluoride and chemicals
+  - A sauna and the sea for a calming swim
+  note: We don't provide kayaks, but there are local guides if you'd like to book a trip with them.

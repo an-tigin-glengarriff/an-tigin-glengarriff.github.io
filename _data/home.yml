@@ -1,0 +1,75 @@
+seo:
+  title: An Tigín Glengarriff · Unplug & Unwind at your off-grid escape
+  description: A warm and cosy off-grid cabin between the mountains and the sea, 3km from Glengarriff on the Wild Atlantic Way.
+hero:
+  image: /files/gallery/kayaking-2024d.jpg
+  image_alt: Kayaking on the calm water near An Tigín
+  eyebrow: |-
+    Off-grid cabin
+    Wild Atlantic Way
+  headline: Unplug & unwind between the
+  headline_end: mountains and the sea.
+  text: A warm and cosy off-grid cabin, just 3km from the picturesque village of Glengarriff.
+intro:
+  heading: An idyllic escape from the hustle and bustle of everyday life.
+  lead: Swim in the calm waters, explore the stunning landscapes, or simply curl up with a good book by the fire.
+  text: An Tigín provides the perfect setting to unplug and recharge your mind and body.
+rail:
+  eyebrow: Life at An Tigín
+  heading: A little cabin, a big landscape.
+  cards:
+  - image: /files/gallery/barrel-sauna-by-the-water.jpg
+    alt: The sauna
+    title: The sauna
+    text: A wood-fired barrel sauna right by the water.
+  - image: /files/gallery/view-from-tigin.jpg
+    alt: The view
+    title: The view
+    text: Mountains and the sea from your doorstep.
+  - image: /files/gallery/fire-at-night.jpg
+    alt: Evenings
+    title: Evenings
+    text: Fire-lit nights under dark West Cork skies.
+  - image: /files/gallery/bed.jpg
+    alt: The bedroom
+    title: The bedroom
+    text: One king-size bed, warm and cosy.
+  - image: /files/gallery/kayaking-2024b.jpg
+    alt: The bay
+    title: The bay
+    text: Calm water for a swim, or a guided kayak trip.
+  - image: /files/gallery/sea-eagle.jpg
+    alt: Wildlife
+    title: Wildlife
+    text: Sea eagles, herons and dolphins in the bay.
+  - image: /files/gallery/glengarriff-woods1.jpg
+    alt: The woods
+    title: The woods
+    text: Glengarriff Nature Reserve, minutes away.
+simple:
+  image: /files/gallery/sauna-interior-wide-lake-view.jpg
+  image_alt: Inside the sauna, looking out over the water
+  eyebrow: Living simply
+  heading: Eco-friendly glamping, like no other.
+  lead: There's no mains electricity or Wi-Fi at An Tigín. Instead, you'll find everything you need to slow right down.
+  features:
+  - title: Off-grid, not roughing it
+    text: 4G/5G coverage, LED lighting, a power bank and a place to charge your devices.
+  - title: Sauna & sea
+    text: Warm up in the sauna, then cool off with a calming swim in the bay.
+  - title: Pure well water
+    text: Drawn from our own well, bored 360 feet into the rock.
+  - title: Simple comforts
+    text: Hot water for showering, a single-ring gas cooker and a composting toilet.
+guests:
+  heading: Loved by our guests.
+  distance: 3 km
+  distance_text: to Glengarriff village, shops, pubs & buses
+getting_here:
+  eyebrow: Getting here
+  heading: Tranquil, but never too far.
+  text: Glengarriff has shops, restaurants, hotels, a pizzeria, a pharmacy and some very inviting pubs, with bus links to Cork City and Killarney. Bantry is 21km away and Cork Airport 85km.
+  text2: We'd recommend having your own transport so you can explore at your own pace.
+closing:
+  eyebrow: Book direct with Geri & Shane
+  heading: Ready to unplug?

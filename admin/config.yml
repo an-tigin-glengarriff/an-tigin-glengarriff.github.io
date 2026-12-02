@@ -8,7 +8,955 @@ backend:
 media_folder: files/gallery
 public_folder: /files/gallery
 
+
+# Each Save goes live on an-tigin.ie about a minute later.
+# Page text lives in _data/*.yml; pages are built by GitHub Pages (Jekyll).
 collections:
+  - name: site
+    label: Site-wide settings
+    files:
+    - label: Contact details, footer and Airbnb numbers
+      name: site
+      file: _data/site.yml
+      fields:
+      - label: Phone number as shown
+        name: phone_display
+        widget: string
+      - label: Phone number for the call button
+        name: phone_link
+        widget: string
+        hint: International format with no spaces, e.g. +353838128308
+      - label: Email
+        name: email
+        widget: string
+      - label: Airbnb listing link
+        name: airbnb_url
+        widget: string
+      - label: Location shown in the footer
+        name: location
+        widget: string
+        hint: Town and county only. No Eircode or full address.
+      - label: Footer "Book direct" text
+        name: footer_text
+        widget: text
+      - label: Copyright line
+        name: copyright
+        widget: string
+      - label: Footer strapline
+        name: footer_strapline
+        widget: string
+      - label: Airbnb numbers (used on Home and The Cabin)
+        name: airbnb_stats
+        widget: object
+        collapsed: false
+        fields:
+        - label: Rating
+          name: rating
+          widget: string
+          hint: e.g. 5.0
+        - label: Number of reviews
+          name: reviews
+          widget: string
+        - label: Years hosting
+          name: years_hosting
+          widget: string
+      - label: '"Come and stay" band (bottom of Cabin, Eat, Walks, Activities pages)'
+        name: band
+        widget: object
+        collapsed: false
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Book direct button
+          name: direct_button
+          widget: string
+        - label: Airbnb button
+          name: airbnb_button
+          widget: string
+  - name: pages
+    label: Pages
+    files:
+    - label: Home page
+      name: home
+      file: _data/home.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Top banner
+        name: hero
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+          hint: Pick one of the gallery photos (they load fastest) or upload a new one.
+        - label: Photo description (for screen readers and Google)
+          name: image_alt
+          widget: string
+        - label: Small heading above
+          name: eyebrow
+          widget: text
+          hint: Each new line starts a new line on the page.
+        - label: Headline
+          name: headline
+          widget: string
+        - label: Headline ending (kept together on one line)
+          name: headline_end
+          widget: string
+        - label: Text under the headline
+          name: text
+          widget: text
+      - label: Intro
+        name: intro
+        widget: object
+        collapsed: false
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Large text
+          name: lead
+          widget: text
+        - label: Smaller text
+          name: text
+          widget: text
+      - label: '"Life at An Tigín" photo cards'
+        name: rail
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Cards
+          name: cards
+          widget: list
+          summary: '{{fields.title}}'
+          fields:
+          - label: Photo
+            name: image
+            widget: image
+            choose_url: false
+          - label: Photo description
+            name: alt
+            widget: string
+          - label: Title
+            name: title
+            widget: string
+          - label: Caption
+            name: text
+            widget: text
+      - label: '"Living simply" section'
+        name: simple
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+        - label: Photo description
+          name: image_alt
+          widget: string
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Large text
+          name: lead
+          widget: text
+        - label: Features
+          name: features
+          widget: list
+          summary: '{{fields.title}}'
+          fields:
+          - label: Title
+            name: title
+            widget: string
+          - label: Text
+            name: text
+            widget: text
+      - label: '"Loved by our guests" section'
+        name: guests
+        widget: object
+        collapsed: false
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Distance figure
+          name: distance
+          widget: string
+          hint: e.g. 3 km
+        - label: Distance text
+          name: distance_text
+          widget: string
+        hint: The rating, review count and years hosting are under Site-wide settings.
+      - label: Getting here
+        name: getting_here
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: text
+          widget: text
+        - label: Second paragraph
+          name: text2
+          widget: text
+      - label: Closing call to action
+        name: closing
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+    - label: The Cabin
+      name: cabin
+      file: _data/cabin.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Top banner
+        name: hero
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+          hint: Pick one of the gallery photos (they load fastest) or upload a new one.
+        - label: Photo description (for screen readers and Google)
+          name: image_alt
+          widget: string
+        - label: Small heading above
+          name: eyebrow
+          widget: string
+        - label: Headline
+          name: headline
+          widget: string
+      - label: Our story
+        name: story
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Large text
+          name: lead
+          widget: text
+        - label: Text
+          name: text
+          widget: text
+      - label: What you'll find
+        name: find
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+        - label: Photo description
+          name: image_alt
+          widget: string
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Intro
+          name: intro
+          widget: text
+        - label: Checklist
+          name: items
+          widget: list
+          field:
+            label: Item
+            name: item
+            widget: string
+        - label: Note under the list
+          name: note
+          widget: text
+    - label: Gallery
+      name: gallery
+      file: _data/gallery.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Small heading
+        name: eyebrow
+        widget: string
+      - label: Heading
+        name: heading
+        widget: string
+      - label: Intro
+        name: intro
+        widget: text
+      - label: Photos
+        name: photos
+        widget: list
+        summary: '{{fields.alt}}'
+        hint: Drag to reorder. New uploads show at full size until optimised versions are made.
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+        - label: Photo description
+          name: alt
+          widget: string
+    - label: Availability page
+      name: availability
+      file: _data/availability.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Top banner
+        name: hero
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+          hint: Pick one of the gallery photos (they load fastest) or upload a new one.
+        - label: Photo description (for screen readers and Google)
+          name: image_alt
+          widget: string
+        - label: Small heading above
+          name: eyebrow
+          widget: string
+        - label: Headline
+          name: headline
+          widget: string
+        - label: Text under the headline
+          name: text
+          widget: text
+      - label: Booking box
+        name: booking
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: lead
+          widget: text
+        - label: Airbnb line
+          name: airbnb_text
+          widget: string
+        hint: Phone, email and Airbnb link are under Site-wide settings. The calendar, minimum stay and adults-only notice are fixed.
+      description: The live calendar itself updates automatically from Airbnb.
+    - label: Contact page
+      name: contact
+      file: _data/contact.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Top banner
+        name: hero
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+          hint: Pick one of the gallery photos (they load fastest) or upload a new one.
+        - label: Photo description (for screen readers and Google)
+          name: image_alt
+          widget: string
+        - label: Small heading above
+          name: eyebrow
+          widget: string
+        - label: Headline
+          name: headline
+          widget: string
+        - label: Text under the headline
+          name: text
+          widget: text
+      - label: Your hosts
+        name: hosts
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: text
+          widget: markdown
+          buttons:
+          - bold
+          - link
+          editor_components: []
+          modes:
+          - rich_text
+          - raw
+          minimal: true
+        hint: Phone, email and Airbnb link are under Site-wide settings.
+      - label: Getting here
+        name: getting_here
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: text
+          widget: text
+        - label: Second paragraph
+          name: text2
+          widget: text
+    - label: Eat page
+      name: eat
+      file: _data/eat.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Top banner
+        name: hero
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+          hint: Pick one of the gallery photos (they load fastest) or upload a new one.
+        - label: Photo description (for screen readers and Google)
+          name: image_alt
+          widget: string
+        - label: Small heading above
+          name: eyebrow
+          widget: string
+        - label: Headline
+          name: headline
+          widget: string
+      - label: Intro
+        name: intro
+        widget: object
+        collapsed: false
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: text
+          widget: text
+      - label: Groups (by area)
+        name: groups
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+        - label: Area heading
+          name: title
+          widget: string
+        - label: Places
+          name: places
+          widget: list
+          summary: '{{fields.name}}'
+          fields:
+          - label: Name
+            name: name
+            widget: string
+          - label: Website or Google Maps link
+            name: url
+            widget: string
+          - label: Short description
+            name: description
+            widget: string
+          - label: Town
+            name: town
+            widget: string
+          - label: Link label in map pop-up
+            name: link_label
+            widget: select
+            options:
+            - Website
+            - Google Maps
+            default: Website
+          - label: Map pin latitude
+            name: lat
+            widget: number
+            value_type: float
+            step: 1.0e-06
+            required: false
+            hint: In Google Maps, right-click the place and click the numbers to copy them. Paste the first number here.
+          - label: Map pin longitude
+            name: lng
+            widget: number
+            value_type: float
+            step: 1.0e-06
+            required: false
+            hint: The second number (starts with -9 or -10). Leave both empty for no map pin.
+      - label: Small print under the list
+        name: footnote
+        widget: text
+    - label: Walks page
+      name: walks
+      file: _data/walks.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Top banner
+        name: hero
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+        - label: Photo description
+          name: image_alt
+          widget: string
+        - label: Headline
+          name: headline
+          widget: string
+      - label: Intro
+        name: intro
+        widget: object
+        collapsed: false
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: text
+          widget: text
+      - label: Groups (by area)
+        name: groups
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+        - label: Area heading
+          name: title
+          widget: string
+        - label: Walks
+          name: walks
+          widget: list
+          summary: '{{fields.name}}'
+          fields:
+          - label: Name
+            name: name
+            widget: string
+          - label: Trail page link
+            name: url
+            widget: string
+          - label: Short description (list)
+            name: description
+            widget: string
+          - label: Source (shown on the right)
+            name: source
+            widget: string
+          - label: Name on the map (optional)
+            name: map_name
+            widget: string
+            required: false
+            hint: Leave empty to use the name above.
+          - label: Map pop-up description
+            name: map_description
+            widget: string
+            required: false
+          - label: Start point latitude
+            name: lat
+            widget: number
+            value_type: float
+            step: 1.0e-06
+            required: false
+            hint: In Google Maps, right-click the start point and click the numbers to copy them. Paste the first number here.
+          - label: Start point longitude
+            name: lng
+            widget: number
+            value_type: float
+            step: 1.0e-06
+            required: false
+            hint: Leave both empty for no map pin.
+      - label: Small print under the list
+        name: footnote
+        widget: text
+    - label: Activities page
+      name: activities
+      file: _data/activities.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Top banner
+        name: hero
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+          hint: Pick one of the gallery photos (they load fastest) or upload a new one.
+        - label: Photo description (for screen readers and Google)
+          name: image_alt
+          widget: string
+        - label: Small heading above
+          name: eyebrow
+          widget: string
+        - label: Headline
+          name: headline
+          widget: string
+      - label: Intro
+        name: intro
+        widget: object
+        collapsed: false
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: text
+          widget: markdown
+          buttons:
+          - bold
+          - link
+          editor_components: []
+          modes:
+          - rich_text
+          - raw
+          minimal: true
+      - label: Groups (by area)
+        name: groups
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+        - label: Area heading
+          name: title
+          widget: string
+        - label: Places
+          name: places
+          widget: list
+          summary: '{{fields.name}}'
+          fields:
+          - label: Name
+            name: name
+            widget: string
+          - label: Website or Google Maps link
+            name: url
+            widget: string
+          - label: Short description
+            name: description
+            widget: string
+          - label: Town or area
+            name: town
+            widget: string
+          - label: Link label in map pop-up
+            name: link_label
+            widget: select
+            options:
+            - Website
+            - Google Maps
+            default: Website
+          - label: Map pin latitude
+            name: lat
+            widget: number
+            value_type: float
+            step: 1.0e-06
+            required: false
+            hint: In Google Maps, right-click the place and click the numbers to copy them. Paste the first number here.
+          - label: Map pin longitude
+            name: lng
+            widget: number
+            value_type: float
+            step: 1.0e-06
+            required: false
+            hint: The second number (starts with -9 or -10). Leave both empty for no map pin.
+          - label: Directions go to (optional "lat,lng")
+            name: directions_to
+            widget: string
+            required: false
+      - label: Small print under the list
+        name: footnote
+        widget: text
+    - label: Events page
+      name: events-page
+      file: _data/events.yml
+      fields:
+      - label: Search & sharing (Google title and description)
+        name: seo
+        widget: object
+        collapsed: true
+        fields:
+        - label: Page title (browser tab and Google)
+          name: title
+          widget: string
+        - label: Description (Google and social shares)
+          name: description
+          widget: text
+          hint: One or two sentences, about 150 characters.
+      - label: Top banner
+        name: hero
+        widget: object
+        collapsed: false
+        fields:
+        - label: Photo
+          name: image
+          widget: image
+          choose_url: false
+          hint: Pick one of the gallery photos (they load fastest) or upload a new one.
+        - label: Photo description (for screen readers and Google)
+          name: image_alt
+          widget: string
+        - label: Small heading above
+          name: eyebrow
+          widget: string
+        - label: Headline
+          name: headline
+          widget: string
+        - label: Text under the headline
+          name: text
+          widget: text
+      - label: Calendar & map intro
+        name: explore
+        widget: object
+        collapsed: false
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: text
+          widget: text
+      - label: Upcoming events section
+        name: upcoming
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text under the list
+          name: text
+          widget: markdown
+          buttons:
+          - bold
+          - link
+          editor_components: []
+          modes:
+          - rich_text
+          - raw
+          minimal: true
+        hint: The upcoming events come automatically from the West Cork Events Google Calendar.
+      - label: Yearly festivals list
+        name: directory
+        widget: object
+        collapsed: false
+        fields:
+        - label: Small heading
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Intro
+          name: text
+          widget: markdown
+          buttons:
+          - bold
+          - link
+          editor_components: []
+          modes:
+          - rich_text
+          - raw
+          minimal: true
+        - label: Groups
+          name: groups
+          widget: list
+          summary: '{{fields.title}}'
+          fields:
+          - label: Group heading
+            name: title
+            widget: string
+          - label: Group intro
+            name: intro
+            widget: markdown
+            buttons:
+            - bold
+            - link
+            editor_components: []
+            modes:
+            - rich_text
+            - raw
+            minimal: true
+          - label: Events
+            name: events
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+            - label: Name
+              name: name
+              widget: string
+            - label: Website
+              name: url
+              widget: string
+            - label: Place
+              name: place
+              widget: string
+            - label: Usual time of year
+              name: when
+              widget: string
+              hint: e.g. usually March
+            - label: Show "in calendar" tag
+              name: in_calendar
+              widget: boolean
+              default: false
+              required: false
+          - label: Sub-groups (e.g. islands)
+            name: subgroups
+            widget: list
+            required: false
+            summary: '{{fields.title}}'
+            fields:
+            - label: Sub-group heading
+              name: title
+              widget: string
+            - label: Events
+              name: events
+              widget: list
+              summary: '{{fields.name}}'
+              fields:
+              - label: Name
+                name: name
+                widget: string
+              - label: Website
+                name: url
+                widget: string
+              - label: Place
+                name: place
+                widget: string
+              - label: Usual time of year
+                name: when
+                widget: string
+                hint: e.g. usually March
+              - label: Show "in calendar" tag
+                name: in_calendar
+                widget: boolean
+                default: false
+                required: false
   - name: events
     label: Events
     files:

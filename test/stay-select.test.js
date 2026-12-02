@@ -1,3 +1,4 @@
+// Pages are built by Jekyll: run with SITE_DIR=<built _site folder> to test the built HTML.
 var assert = require('assert');
 var fs = require('fs');
 var path = require('path');
@@ -203,7 +204,7 @@ assert.strictEqual(Stay.dayLabel('2027-04-14', { booked: true }), 'Wednesday 14 
 assert.strictEqual(Stay.dayLabel('2027-04-15', { role: 'checkin' }), 'Thursday 15 April 2027. Check-in, night 1 of 4.');
 assert.strictEqual(Stay.dayLabel('2027-04-17', { role: 'night', nightIndex: 3 }), 'Saturday 17 April 2027. Night 3 of 4.');
 
-var html = fs.readFileSync(path.join(__dirname, '..', 'calendar.html'), 'utf8');
+var html = fs.readFileSync(path.join(process.env.SITE_DIR || path.join(__dirname, '..'), 'calendar.html'), 'utf8');
 function opts(today, booked) {
   return { today: today, booked: booked || [], feedReady: true };
 }

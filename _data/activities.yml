@@ -1,0 +1,180 @@
+seo:
+  title: Activities · An Tigín Glengarriff
+  description: 'Things to see and do near An Tigín: gardens, beaches, boat trips, heritage sites and outdoor activities around Glengarriff, Beara, Kerry and West Cork.'
+hero:
+  image: /files/gallery/kayaking-2024b.jpg
+  image_alt: Kayaking on Bantry Bay at sunset
+  eyebrow: Things to see & do
+  headline: Activities.
+groups:
+- title: Glengarriff
+  places:
+  - name: Bamboo Park
+    url: https://www.bamboo-park.com/
+    description: Exotic seaside garden of bamboos, palms and tree ferns (seasonal)
+    town: Glengarriff
+    lat: 51.7517814
+    lng: -9.5356407
+    link_label: Website
+  - name: Bantry Bay Charters
+    url: https://bantrybaycharters.ie/
+    description: Boat trips and sea angling on Bantry Bay; book ahead in summer
+    town: Glengarriff Pier
+    lat: 51.7498169
+    lng: -9.5430248
+    link_label: Website
+- title: Bantry & inland
+  places:
+  - name: Bantry House & Garden
+    url: https://www.bantryhouse.com/
+    description: Historic house and terraced gardens above the bay (seasonal)
+    town: Bantry
+    lat: 51.6770972
+    lng: -9.4653245
+    link_label: Website
+  - name: O'Donovan Cycles
+    url: https://www.odonovancycles.ie/
+    description: Bike hire in Bantry town
+    town: Bantry
+    lat: 51.6787301
+    lng: -9.4479688
+    link_label: Website
+  - name: Waterfall Alpaca Farm
+    url: https://westcorkalpacas.com/
+    description: Alpaca walks on a family farm, by appointment only
+    town: Drimoleague
+    lat: 51.6888135
+    lng: -9.2782974
+    link_label: Website
+- title: Beara
+  places:
+  - name: Cashelkeelty Stone Circles
+    url: https://www.google.com/maps/search/?api=1&query=Cashelkeelty%20Stone%20Circle%20car%20park&query_place_id=ChIJf3WOkEJ7RUgRwFRTXSEjxb8
+    description: Bronze Age stone circles, a short uphill walk from the car park
+    town: Lauragh
+    lat: 51.7597055
+    lng: -9.8037529
+    link_label: Google Maps
+  - name: Uragh Stone Circle
+    url: https://www.google.com/maps/search/?api=1&query=Uragh%20Stone%20Circle&query_place_id=ChIJ3eoMaBVuRUgR-kDAkCUptp4
+    description: Stone circle in a dramatic lake-and-mountain setting
+    town: Tuosist
+    lat: 51.8115707
+    lng: -9.6954559
+    link_label: Google Maps
+  - name: 'The Naked Sheep: Alpaca Trekking'
+    url: https://www.thenakedsheep.ie/
+    description: Guided treks with alpacas
+    town: Tuosist
+    lat: 51.8100812
+    lng: -9.7349155
+    link_label: Website
+  - name: Lios Lara Riding Stables
+    url: https://lioslarastables.com/
+    description: Horse riding on the Beara Peninsula
+    town: Castletownbere
+    lat: 51.6536168
+    lng: -9.9601895
+    link_label: Website
+  - name: Dzogchen Beara
+    url: https://www.dzogchenbeara.org/
+    description: Buddhist retreat centre on the cliffs; meditation sessions (book online)
+    town: near Allihies
+    lat: 51.6153522
+    lng: -9.9793529
+    link_label: Website
+  - name: Ballydonegan Beach
+    url: https://www.google.com/maps/search/?api=1&query=Ballydonegan%20Beach%2C%20Allihies&query_place_id=ChIJY7eaXmeBT0gR13iGhfehpcY
+    description: Sandy beach below the old copper-mining village
+    town: Allihies
+    lat: 51.6329527
+    lng: -10.0586276
+    link_label: Google Maps
+  - name: Garinish Beach
+    url: https://www.google.com/maps/search/?api=1&query=Garinish%20Beach%2C%20Beara&query_place_id=ChIJPekb6aiDT0gR1m6mW3nXC38
+    description: Small, sheltered beach near the tip of Beara
+    town: near Dursey Sound
+    lat: 51.6170271
+    lng: -10.1348471
+    link_label: Google Maps
+- title: Kenmare & Kerry
+  places:
+  - name: Bonane Heritage Park
+    url: https://bonaneheritagepark.com/
+    description: Stone circle, ring fort and other ancient sites on a short trail
+    town: Bonane
+    lat: 51.8295633
+    lng: -9.5203851
+    link_label: Website
+  - name: Dromquinna Stables
+    url: https://www.dromquinna-stables.com/
+    description: Horse riding by Kenmare Bay
+    town: Kenmare
+    lat: 51.8745699
+    lng: -9.642586
+    link_label: Website
+  - name: Derrynane House
+    url: https://heritageireland.ie/visit/places-to-visit/daniel-oconnell-house-derrynane-house/
+    description: Daniel O'Connell's ancestral home, with gardens and woodland
+    town: Caherdaniel
+    lat: 51.762446
+    lng: -10.1306684
+    link_label: Website
+  - name: Derrynane Beach
+    url: https://www.google.com/maps/search/?api=1&query=Derrynane%20Beach&query_place_id=ChIJR35wUFmPT0gRlkeiYdYXOU0
+    description: Long sandy beach and dunes beside Derrynane House
+    town: Caherdaniel
+    lat: 51.7598406
+    lng: -10.1373675
+    link_label: Google Maps
+  - name: Kells Bay House & Gardens
+    url: https://www.kellsbay.ie/
+    description: Subtropical gardens with tree ferns and a rope bridge
+    town: Kells, Ring of Kerry
+    lat: 52.0228186
+    lng: -10.0996778
+    link_label: Website
+- title: Sheep's Head & Mizen
+  places:
+  - name: Ahakista Stone Circle
+    url: https://www.google.com/maps/search/?api=1&query=Ahakista%20Stone%20Circle&query_place_id=ChIJ5RAEy6adRUgR1crP4OrHx4M
+    description: Small stone circle in a garden setting by the village
+    town: Ahakista
+    lat: 51.5985911
+    lng: -9.6445169
+    link_label: Google Maps
+  - name: Barleycove Beach
+    url: https://www.google.com/maps/search/?api=1&query=Barleycove%20Beach
+    description: Dune-backed sandy beach near Mizen Head
+    town: near Crookhaven
+    lat: 51.46952
+    lng: -9.77953
+    link_label: Google Maps
+- title: Baltimore & Skibbereen
+  places:
+  - name: Inish Beg Gardens & Trails
+    url: https://www.inishbeg.com/gardens-woodlands/
+    description: Island estate with gardens and woodland trails
+    town: near Baltimore
+    lat: 51.5236654
+    lng: -9.3446866
+    link_label: Website
+  - name: Aquaventures
+    url: https://aquaventures.ie/
+    description: Whale and dolphin watching trips, diving and snorkelling
+    town: Baltimore
+    lat: 51.4845867
+    lng: -9.3689995
+    link_label: Website
+  - name: Fastnet Lighthouse
+    url: https://irishlights.ie/tourism/our-lighthouses/fastnet.aspx
+    description: Ireland's Teardrop, seen on a boat trip from Baltimore or Schull
+    town: off Cape Clear
+    lat: 51.38919
+    lng: -9.60289
+    link_label: Website
+    directions_to: 51.4845867,-9.3689995
+intro:
+  heading: Days out nearby.
+  text: Gardens, beaches, boat trips, stone circles and more, from Glengarriff out to Beara, Kerry and West Cork. For hikes and island loops see the [Walks](walks.html) tab, and for food see [Eat](eat.html). Many places are seasonal, so check opening times before you go.
+footnote: These links go to external websites and Google Maps. We are not responsible for their content, so please check opening times and book ahead where needed.

@@ -1,0 +1,642 @@
+seo:
+  title: Events · An Tigín Glengarriff
+  description: Festivals and events in West Cork, Beara and Kenmare near An Tigín, Glengarriff.
+hero:
+  image: /files/gallery/geri-garnish-glengarriff-from-the-air.jpg
+  image_alt: Garnish Island and Glengarriff harbour from the air
+  eyebrow: Events
+  headline: What's on nearby.
+  text: Festivals, markets and music across West Cork, Beara and Kenmare.
+explore:
+  heading: Calendar & map.
+  text: Pick a month to see what's on and where. Click a pin, a day or an event for details. Updated automatically from our West Cork Events calendar.
+upcoming:
+  eyebrow: Upcoming
+  heading: Upcoming West Cork events
+  text: Planning a stay around an event? [Check our availability](calendar.html).
+directory:
+  eyebrow: Every year
+  heading: Events & festivals in West Cork, Beara & Kenmare
+  text: Links to each event's official page. Months are a guide; check the event's own site for this year's dates. Events marked **in calendar** have confirmed dates in our calendar.
+  groups:
+  - title: West Cork
+    intro: Bantry, Sheep's Head, Mizen, Skibbereen, Baltimore, Clonakilty, Kinsale & Macroom
+    events:
+    - name: Bantry Goes Green – St Patrick's Festival
+      url: https://www.bantry.ie/whats-on/
+      place: Bantry
+      when: usually March
+      in_calendar: true
+    - name: Bantry St Patrick's Day Parade
+      url: https://www.bantry.ie/whats-on/
+      place: Bantry
+      when: usually 17 March
+      in_calendar: true
+    - name: West Cork Rally
+      url: https://www.westcorkrally.com/
+      place: Clonakilty
+      when: usually March
+      in_calendar: false
+    - name: Baltimore Fiddle Fair
+      url: https://www.fiddlefair.com/
+      place: Baltimore
+      when: usually May
+      in_calendar: false
+    - name: Bantry Hospice Golf Classic
+      url: https://www.bantry.ie/whats-on/
+      place: Bantry
+      when: usually May
+      in_calendar: true
+    - name: Fastnet Film Festival
+      url: https://www.fastnetfilmfestival.com/
+      place: Schull
+      when: usually late May
+      in_calendar: true
+    - name: Baltimore Wooden Boat Festival
+      url: https://baltimorewoodenboatfestival.com/
+      place: Baltimore
+      when: usually late May
+      in_calendar: false
+    - name: Bantry Walking Festival
+      url: https://www.bantry.ie/things-to-do/outdoor/walk-hike/
+      place: Bantry & Sheep's Head
+      when: usually June bank holiday
+      in_calendar: false
+    - name: Durrus Festival
+      url: https://www.southernstar.ie/news/durrus-set-for-festival-weekend-4365769
+      place: Durrus
+      when: usually late June
+      in_calendar: false
+    - name: West Cork Chamber Music Festival
+      url: https://www.westcorkmusic.ie/whats-on/chamber-music-programme/
+      place: Bantry
+      when: usually late June – early July
+      in_calendar: true
+    - name: West Cork Fit-Up Theatre Festival
+      url: https://www.bantry.ie/whats-on/
+      place: Venues across West Cork
+      when: usually July – August
+      in_calendar: true
+    - name: West Cork Literary Festival
+      url: https://www.westcorkmusic.ie/whats-on/literary-festival-programme/
+      place: Bantry
+      when: usually July
+      in_calendar: true
+    - name: Wild Atlantic Mizen Cycle
+      url: https://www.bantry.ie/whats-on/
+      place: Bantry
+      when: usually July
+      in_calendar: true
+    - name: Calves Week
+      url: https://shsc.ie/calves-week/calves-week
+      place: Schull
+      when: usually early August
+      in_calendar: false
+    - name: All Ireland Coastal Rowing Championships
+      url: https://www.bantry.ie/whats-on/
+      place: Bantry Bay
+      when: usually August
+      in_calendar: true
+    - name: Ellen Hutchins Festival
+      url: https://www.ellenhutchins.com/
+      place: Bantry & Ballylickey
+      when: usually August
+      in_calendar: true
+    - name: Masters of Tradition
+      url: https://www.westcorkmusic.ie/
+      place: Bantry
+      when: usually August
+      in_calendar: true
+    - name: Bantry Agricultural Show
+      url: https://www.bantryshow.ie/
+      place: Bantry
+      when: usually mid–late August (a Sunday)
+      in_calendar: false
+    - name: A Taste of West Cork Food Festival
+      url: https://tastecork.ie/food-producers/a-taste-of-west-cork
+      place: Skibbereen & across West Cork
+      when: usually September
+      in_calendar: false
+    - name: Drimoleague Singing Festival
+      url: https://drimoleaguesingingfestival.ie/
+      place: Drimoleague
+      when: usually mid–late September
+      in_calendar: false
+    - name: Culture Night
+      url: https://culturenight.ie/
+      place: Bantry, Glengarriff, Bere Island & nationwide
+      when: usually September
+      in_calendar: true
+    - name: Kinsale Gourmet Festival
+      url: https://kinsalegoodfoodcircle.ie/festivals/kinsale-gourmet-festival/
+      place: Kinsale
+      when: usually October
+      in_calendar: false
+    - name: Fastnet Rally
+      url: https://www.bantry.ie/whats-on/
+      place: Bantry
+      when: usually October
+      in_calendar: true
+    - name: Bantry Halloween Festival
+      url: https://www.bantry.ie/whats-on/
+      place: Bantry
+      when: usually 31 October
+      in_calendar: true
+    - name: Clonakilty Waterfront Marathon
+      url: https://runclon.ie/
+      place: Clonakilty
+      when: usually late November
+      in_calendar: false
+    - name: Bantry Christmas lights switch-on
+      url: https://www.corkcoco.ie/en/events/christmas-events-in-cork-county-2025
+      place: Bantry
+      when: usually late November
+      in_calendar: false
+    - name: Clonakilty Christmas Market
+      url: https://www.clonakilty.ie/events
+      place: Clonakilty
+      when: usually December
+      in_calendar: false
+    - name: Black's Christmas Market
+      url: https://www.kinsale.ie/event/blacks-christmas-market/
+      place: Kinsale
+      when: usually December
+      in_calendar: true
+    - name: Bantry New Year's Eve Fireworks
+      url: https://www.bantry.ie/whats-on/
+      place: Bantry
+      when: usually 31 December
+      in_calendar: true
+    subgroups: []
+  - title: Ballydehob
+    intro: '"So many festivals": the village''s own list is at [ballydehob.ie/festivals](https://www.ballydehob.ie/festivals/) (the Fit-Up Theatre Festival also visits)'
+    events:
+    - name: Ballydehob Traditional Music Festival
+      url: https://www.facebook.com/BallydehobTradFestival/
+      place: Ballydehob
+      when: 18–21 March 2027
+      in_calendar: true
+    - name: Ballydehob St Patrick's Day Parade
+      url: https://www.ballydehob.ie/festivals/
+      place: Main Street, Ballydehob
+      when: 17 March
+      in_calendar: true
+    - name: Ballydehob Jazz & Arts Festival
+      url: https://ballydehobjazzfestival.org/
+      place: Ballydehob
+      when: 'usually May bank holiday weekend (2026: 30 Apr – 4 May)'
+      in_calendar: false
+    - name: Ballydehob Country Music Festival
+      url: https://ballydehobcountrymusic.com/
+      place: Ballydehob
+      when: 'usually June bank holiday weekend (2026: 29 May – 1 June)'
+      in_calendar: false
+    - name: Fastnet Maritime & Folk Festival
+      url: https://fastnetmaritime.com/
+      place: Ballydehob
+      when: 18–20 June 2027
+      in_calendar: true
+    - name: Ballydehob Summer & Old Boats Festival
+      url: https://www.ballydehob.ie/festivals/
+      place: Ballydehob & the quay
+      when: 'usually mid-August (2026: 15–23 Aug) · turnip races, Old Boat Gathering'
+      in_calendar: false
+    - name: Vintage & Old-Time Threshing
+      url: https://www.ballydehob.ie/festivals/
+      place: Ballydehob
+      when: usually 1st weekend of October
+      in_calendar: false
+    - name: Ballydehob Christmas Craft & Food Fair
+      url: https://www.ballydehob.ie/festivals/
+      place: Community Hall
+      when: 'usually late November (2025: Sun 30 Nov)'
+      in_calendar: false
+    - name: Weekly Trad Session
+      url: https://www.ballydehob.ie/festivals/
+      place: Rotating village pubs
+      when: Fridays 7–9pm
+      in_calendar: false
+    - name: Scoraicht Night
+      url: https://www.ballydehob.ie/festivals/
+      place: Irish Whip
+      when: last Friday of the month
+      in_calendar: false
+    - name: Ballydehob Car Boot Fair
+      url: https://www.ballydehob.ie/festivals/
+      place: Community Hall
+      when: one Sunday a month, 10am–2pm
+      in_calendar: false
+    subgroups: []
+  - title: Skibbereen & around
+    intro: Skibbereen, Baltimore, Castletownshend, Union Hall, Schull & nearby, from the [Skibbereen Tourist Office events guide](https://skibbereen.ie/festivals-events/). Dates in brackets are last year's; check before you go.
+    events:
+    - name: Bandon Agricultural Show
+      url: https://www.bandonshow.com/
+      place: Bandon
+      when: 'usually mid-May (2026: 17 May)'
+      in_calendar: false
+    - name: Bike Week Skibbereen
+      url: https://skibbereen.ie/festivals-events/
+      place: Skibbereen Showgrounds
+      when: 'usually May (2026: 9–17 May)'
+      in_calendar: false
+    - name: Clonakilty Agricultural Show
+      url: https://www.clonakiltyshow.ie/
+      place: Clonakilty Showgrounds
+      when: 'usually early June (2026: 7 June)'
+      in_calendar: false
+    - name: Leap Horse & Pony Show
+      url: https://skibbereen.ie/festivals-events/
+      place: Keamore, Leap
+      when: 'usually June bank holiday Monday (2026: 1 June)'
+      in_calendar: false
+    - name: Leap Scarecrow Festival
+      url: https://www.leapscarecrowfestival.com/
+      place: Leap Village
+      when: 'usually late October – 1 November (2026: 19 October – 1 November). Next dates not announced.'
+      in_calendar: false
+    - name: Schull Fastnet Triathlon
+      url: https://skibbereen.ie/festivals-events/
+      place: Schull
+      when: 'usually early June (2026: 6 June)'
+      in_calendar: false
+    - name: Bishopsland Agricultural Show
+      url: https://skibbereen.ie/festivals-events/
+      place: Bishopsland
+      when: 'usually mid-June (2026: 14 June)'
+      in_calendar: false
+    - name: Baltimore Pirate Festival
+      url: https://skibbereen.ie/festivals-events/
+      place: Baltimore
+      when: 'usually late June (2026: 19–21 June)'
+      in_calendar: false
+    - name: Clonakilty Old Time Fair
+      url: https://skibbereen.ie/festivals-events/
+      place: Clonakilty
+      when: 'usually early July (2026: 4 July)'
+      in_calendar: false
+    - name: Dunmanway Show
+      url: https://skibbereen.ie/festivals-events/
+      place: Dromleena Lawn, Dunmanway
+      when: 'usually early July (2026: 5 July)'
+      in_calendar: false
+    - name: Run Skibb
+      url: https://skibbereen.ie/festivals-events/
+      place: Skibbereen
+      when: 'usually July (2026: 10–12 July)'
+      in_calendar: false
+    - name: Barryroe Show
+      url: https://skibbereen.ie/festivals-events/
+      place: Barryroe GAA grounds
+      when: 'usually July (2026: 11 July)'
+      in_calendar: false
+    - name: Carbery Agricultural Show
+      url: https://skibbereen.ie/festivals-events/
+      place: Skibbereen Showgrounds
+      when: 'usually mid-July (2026: 16 July)'
+      in_calendar: false
+    - name: Festival by the Sea, Union Hall
+      url: https://skibbereen.ie/festivals-events/
+      place: Union Hall
+      when: 'usually July (2026: 17 July)'
+      in_calendar: false
+    - name: St Barrahane's Church Music Festival
+      url: https://skibbereen.ie/festivals-events/
+      place: Castletownshend
+      when: concerts usually mid-July – late August
+      in_calendar: false
+    - name: Skibbereen Arts Festival
+      url: https://www.skibbereenartsfestival.com/
+      place: Skibbereen
+      when: 'usually late July (2026: 24 July – 2 Aug)'
+      in_calendar: false
+    - name: Schull Agricultural Show
+      url: https://www.schullagrishow.ie/
+      place: Schull
+      when: 'usually late July (2026: 26 July)'
+      in_calendar: false
+    - name: Schull Regatta
+      url: https://skibbereen.ie/festivals-events/
+      place: Schull
+      when: 'usually August (2026: 8–9 Aug)'
+      in_calendar: false
+    - name: Skibbereen Blues, Soul & Roots Festival
+      url: https://skibbereen.ie/festivals-events/
+      place: Skibbereen
+      when: 'usually mid-August (2026: 13–16 Aug)'
+      in_calendar: false
+    - name: Baltimore Regatta
+      url: https://skibbereen.ie/festivals-events/
+      place: Baltimore
+      when: 'usually late August (2026: 26–28 Aug)'
+      in_calendar: false
+    - name: Baltimore Deep Sea Angling Festival
+      url: https://skibbereen.ie/festivals-events/
+      place: Baltimore
+      when: 'usually late August (2026: 27–30 Aug)'
+      in_calendar: false
+    - name: Skibbereen Walking Festival
+      url: https://skibbereen.ie/skibbereen-walking-festival/
+      place: Skibbereen
+      when: usually last weekend of September
+      in_calendar: true
+    - name: Idir Dhá Tíde
+      url: https://skibbereen.ie/festivals-events/
+      place: St Brigid's Church, Union Hall
+      when: 'usually late September (2026: 26–27 Sept)'
+      in_calendar: false
+    - name: Live at St Matthew's
+      url: https://www.liveatstmatthews.com/
+      place: St Matthew's Church, Baltimore
+      when: concerts through the year
+      in_calendar: false
+    subgroups: []
+  - title: Beara
+    intro: Glengarriff, Castletownbere, Allihies, Eyeries & Bere Island — right on our doorstep
+    events:
+    - name: St Patrick's Day in Glengarriff
+      url: https://westcorkcommunity.ie/what-a-week-ahead-2/
+      place: Glengarriff
+      when: usually 17 March
+      in_calendar: false
+    - name: Glengarriff Walking Weekend
+      url: https://visitglengarriff.ie/glengarriff-events-at-a-glance/
+      place: Glengarriff
+      when: usually May
+      in_calendar: false
+    - name: Jim Dowling Uilleann Pipe & Trad Festival
+      url: https://jimdowlingfestival.ie/
+      place: Glengarriff
+      when: usually June
+      in_calendar: false
+    - name: Michael Dwyer Tin Whistle Festival
+      url: https://bearatourism.com/see-more/festivals
+      place: Allihies
+      when: usually June
+      in_calendar: false
+    - name: Eyeries Family Festival
+      url: https://eyeries.ie/about-the-festival
+      place: Eyeries
+      when: usually July
+      in_calendar: true
+    - name: Castletownbere Festival of the Sea
+      url: https://bearatourism.com/see-more/festivals
+      place: Castletownbere
+      when: usually early August
+      in_calendar: true
+    - name: Allihies Family Festival
+      url: https://aceh.ie/festivals/
+      place: Allihies
+      when: usually August
+      in_calendar: false
+    - name: Adrigole & Garnish festivals, Bere Island Regatta
+      url: https://bearatourism.com/see-more/festivals
+      place: Adrigole, Garnish & Bere Island
+      when: usually August
+      in_calendar: false
+    - name: Swim Around Garnish Island
+      url: https://visitglengarriff.ie/glengarriff-events-at-a-glance/
+      place: Glengarriff
+      when: usually August
+      in_calendar: false
+    - name: Tour de Beara Cycle
+      url: https://www.discoverireland.ie/cork/tour-de-beara-cycle-2027
+      place: Glengarriff
+      when: usually September
+      in_calendar: true
+    - name: Allihies Autumn School
+      url: https://acmm.ie/allihies-autumn-school/
+      place: Allihies
+      when: usually October
+      in_calendar: false
+    - name: Glengarriff Christmas Shopping Night
+      url: https://visitglengarriff.ie/glengarriff-events-at-a-glance/
+      place: Glengarriff
+      when: usually December
+      in_calendar: false
+    subgroups: []
+  - title: Islands
+    intro: Bere, Dursey, Cape Clear, Sherkin & Heir — a short ferry hop away (Dursey by cable car). Dates in brackets are last year's; check before you go.
+    events:
+    - name: Summer on the Islands Festival
+      url: https://westcorkislands.com/summer-islands-festival/
+      place: Bere, Dursey, Heir, Cape Clear, Garinish, Sherkin, Long & Whiddy
+      when: usually May – September
+      in_calendar: false
+    - name: Dursey Island Summer Festival
+      url: https://www.durseyisland.ie/dursey-island-summer-festival.html
+      place: Dursey Island
+      when: usually June
+      in_calendar: false
+    - name: Bere Island Family Festival
+      url: https://westcorkislands.com/events/bere-island-festival/
+      place: Bere Island
+      when: usually early August
+      in_calendar: false
+    - name: Heir Island Regatta
+      url: https://heirisland.ie/see-do/activities/heir-island-regatta/
+      place: Heir Island
+      when: usually early August
+      in_calendar: false
+    - name: Bere Island Arts Festival
+      url: https://www.bereislandartsfestival.ie/
+      place: Bere Island
+      when: usually mid-September
+      in_calendar: true
+    subgroups:
+    - title: Cape Clear (Oileán Chléire)
+      events:
+      - name: Cape Clear Lavender Festival
+        url: https://capeclearlavender.com/2026-cape-clear-lavender-festival/
+        place: Cape Clear Island
+        when: 'usually late June (2026: 27–28 June)'
+        in_calendar: false
+      - name: Bobstock Festival
+        url: https://westcorkislands.com/events/bobstock-festival-2025/
+        place: Cape Clear Island
+        when: 'usually early July (2026: 3–4 July)'
+        in_calendar: false
+      - name: Heritage Week on Cape Clear (Seachtain na hOidhreachta)
+        url: https://westcorkislands.com/events/cape-clears-heritage-week-events/
+        place: Cape Clear Island
+        when: 'usually mid-August (2026: 17–21 Aug)'
+        in_calendar: false
+      - name: Cape Clear Island Races (half marathon & 10k)
+        url: https://www.sientries.co.uk/event/the-cape-clear-island-races-2026
+        place: Cape Clear Island
+        when: 'late August (2026: 29 Aug, first year)'
+        in_calendar: false
+      - name: Cape Clear International Storytelling Festival
+        url: https://capeclearstorytelling.com/
+        place: Cape Clear Island
+        when: 'usually early September (2026: 4–6 Sept)'
+        in_calendar: false
+    - title: Sherkin Island
+      events:
+      - name: Sherkin St Patrick's Day Parade
+        url: https://sherkinisland.ie/festivals/
+        place: Jolly Roger, Sherkin
+        when: 17 March
+        in_calendar: true
+      - name: Open Ear Festival
+        url: https://www.openear.ie/
+        place: Sherkin North Shore
+        when: 'usually June bank holiday weekend (2026: 28–31 May)'
+        in_calendar: false
+      - name: Community Art Exhibition & Dancing at the Crossroads
+        url: https://creativeplaceswci.ie/project/sherkin-island-community-exhibition-dancing-at-the-crossroads-and-the-islander-book-the-story-of-us/
+        place: Sherkin Island
+        when: 'usually June (2026: from 5 June; dancing 28 June)'
+        in_calendar: false
+      - name: Sherkin art exhibitions
+        url: https://sherkinisland.ie/events-2/
+        place: Community Hall, Sherkin
+        when: weekly through the summer
+        in_calendar: false
+      - name: Sherkin Do Run Run (4–8 km fun run)
+        url: https://westcorkislands.com/events/sherkin-do-run-run/
+        place: Sherkin Island
+        when: 'usually August (2026: 8 Aug)'
+        in_calendar: false
+      - name: Sherkin Beach Dog Show & Barking Mad Art Exhibition
+        url: https://westcorkislands.com/events/sherkin-island-dog-show/
+        place: Cow Strand, Sherkin
+        when: 'usually September (2026: 19 Sept)'
+        in_calendar: false
+      - name: Sherkin to Baltimore 2k swim
+        url: https://www.swimpro.ie/events/baltimore-wet-weekend-sherkin-2k-2026
+        place: Sherkin pier to Baltimore
+        when: 'usually late September (2026: 26 Sept)'
+        in_calendar: false
+  - title: Markets
+    intro: Weekly & monthly markets in West Cork, Beara & Kenmare — local food, crafts & curios
+    events:
+    - name: Kenmare Market
+      url: https://iomst.ie/markets/kenmare-market/
+      place: The Square, Kenmare
+      when: every Wednesday, 9am–5pm
+      in_calendar: true
+    - name: Kinsale Farmers Market
+      url: https://www.discoverireland.ie/cork/kinsale-farmers-market
+      place: Short Quay, Kinsale
+      when: every Wednesday, 9:30am–2:30pm
+      in_calendar: true
+    - name: Ballydehob Pop-Up Market at Levis'
+      url: https://irishfoodie.ie/events/ballydehob-pop-up-shop/
+      place: Levis' Corner House, Ballydehob
+      when: every Wednesday, 9:30am–12:30pm
+      in_calendar: true
+    - name: Dunmanway Farmers Market
+      url: https://thefamilyedit.ie/listing/dunmanway-farmers-market-cork/
+      place: Market Square, Dunmanway
+      when: every Thursday, 10am–2pm
+      in_calendar: true
+    - name: Castletownbere Market
+      url: https://www.discoverireland.ie/cork/castletownbere-market
+      place: The Square, Castletownbere
+      when: 1st Thursday of the month (most Thursdays in summer), 9:30am–1:30pm
+      in_calendar: true
+    - name: Bantry Market
+      url: https://www.bantry.ie/things-to-do/bantry-market/
+      place: Wolfe Tone Square, Bantry
+      when: every Friday, 9:30am–3pm (biggest on the 1st Friday)
+      in_calendar: true
+    - name: Clonakilty Farmers Market
+      url: https://www.discoverireland.ie/cork/clonakilty-farmers-market
+      place: Emmet Square, Clonakilty
+      when: every Friday, 9am–2pm
+      in_calendar: true
+    - name: Skibbereen Farmers Market
+      url: https://www.discoverireland.ie/cork/skibbereen-farmers-market
+      place: The Fairfield, Skibbereen
+      when: every Saturday, 9:30am–1:30pm
+      in_calendar: true
+    - name: Rosscarbery Farmers Market
+      url: https://www.discoverireland.ie/cork/rosscarbery-farmers-market
+      place: The Square, Rosscarbery
+      when: every Saturday morning
+      in_calendar: true
+    - name: Bandon Farmers Market
+      url: https://www.discoverireland.ie/cork/bandon-farmers-market
+      place: Old Market Garden, Bandon
+      when: every Saturday, 9:30am–1:30pm
+      in_calendar: true
+    - name: Baltimore Community Market
+      url: https://westcorkpeople.ie/health-lifestyle/food-drinks/baltimore-aims-to-increase-local-access-to-fresh-food-with-community-market/
+      place: Community Hall, Baltimore
+      when: every Sunday, 11am–1pm
+      in_calendar: true
+    - name: Schull Country Market
+      url: https://www.schullmarket.ie/
+      place: Pier Road, Schull
+      when: Sundays, Easter – end of September, 10am–2pm
+      in_calendar: true
+    subgroups: []
+  - title: Parkrun
+    intro: Free, timed 5k run, jog or walk every Saturday at 9:30am. Register once at parkrun.ie and bring your barcode.
+    events:
+    - name: Glengarriff parkrun
+      url: https://www.parkrun.ie/glengarriff/
+      place: Glengarriff Nature Reserve, a few minutes from us
+      when: Saturdays 9:30am
+      in_calendar: true
+    - name: Bere Island parkrun
+      url: https://www.parkrun.ie/bereisland/
+      place: GAA pitch, Rerrin
+      when: Saturdays 9:30am
+      in_calendar: true
+    - name: Castlehaven parkrun
+      url: https://www.parkrun.ie/castlehaven/
+      place: Rineen Woods, near Union Hall & Skibbereen
+      when: Saturdays 9:30am
+      in_calendar: true
+    - name: Clonakilty parkrun
+      url: https://www.parkrun.ie/clonakilty/
+      place: The Show Grounds, Clonakilty
+      when: Saturdays 9:30am
+      in_calendar: true
+    - name: Dromleena Lawn junior parkrun (2k, ages 4–14)
+      url: https://www.parkrun.ie/dromleenalawn-juniors/
+      place: Dunmanway
+      when: Sundays 9:30am · no runs since 30 Aug 2026, check its page
+      in_calendar: false
+    subgroups: []
+  - title: Kenmare
+    intro: Over the Caha Pass in Co. Kerry, about 40 minutes away
+    events:
+    - name: Well Well Well Festival
+      url: https://www.kenmare.ie/whats-on
+      place: Kenmare
+      when: usually February
+      in_calendar: true
+    - name: Kenmare St Patrick's Day Parade
+      url: https://www.kenmare.ie/whats-on
+      place: Kenmare
+      when: usually 17 March
+      in_calendar: false
+    - name: Ring of Beara Cycle
+      url: https://ringofbearacyclekenmare.com/
+      place: Kenmare
+      when: usually late May
+      in_calendar: true
+    - name: Kenmare Fair Day
+      url: https://www.lansdownekenmare.com/post/the-story-of-kenmare-fair-day
+      place: Kenmare
+      when: usually 15 August
+      in_calendar: true
+    - name: Kenmare Samhain Festival
+      url: https://www.kenmare.ie/whats-on-1/halloween-samhain-festival
+      place: Kenmare
+      when: usually late October
+      in_calendar: true
+    - name: Design Kenmare
+      url: https://www.designkenmare.com/
+      place: Kenmare
+      when: usually November
+      in_calendar: true
+    - name: Christmas in Kenmare
+      url: https://www.kenmare.ie/whats-on-1/christmas-in-kenmare
+      place: Kenmare
+      when: usually late November – December
+      in_calendar: false
+    subgroups: []

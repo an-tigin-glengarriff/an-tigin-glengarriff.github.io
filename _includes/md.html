@@ -1,0 +1,1 @@
+{{- include.t | markdownify | strip | remove_first: "<p>" | replace: "</p>", "" | replace: "<strong>", "<b>" | replace: "</strong>", "</b>" | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' | strip -}}

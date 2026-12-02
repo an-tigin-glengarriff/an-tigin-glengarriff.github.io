@@ -1,0 +1,198 @@
+seo:
+  title: Walks nearby · An Tigín Glengarriff
+  description: 'Walks near An Tigín: Glengarriff Woods, the Beara Peninsula and beyond, with links to the official trail pages.'
+hero:
+  image: /files/gallery/Caha2.jpg
+  image_alt: The Caha Mountains on the Beara Peninsula
+  headline: Walks nearby.
+groups:
+- title: In & around Glengarriff
+  walks:
+  - name: Glengarriff Woods Nature Reserve trails
+    url: https://www.glengarriffnaturereserve.ie/activities/
+    description: River Walk, Big Meadow, Esknamucky & Lady Bantry's Lookout
+    source: NPWS
+    map_name: ''
+    map_description: Trails 0.5 to 3 km, from the main car park
+    lat: 51.7553
+    lng: -9.56677
+  - name: Beara Way
+    url: https://www.sportireland.ie/outdoors/walking/trails/beara-way
+    description: Long-distance way, passing through Glengarriff
+    source: Sport Ireland
+    map_name: ''
+    map_description: 241.8 km long-distance way, starting in Glengarriff
+    lat: 51.74982
+    lng: -9.55246
+  - name: Barley Lake
+    url: https://visitglengarriff.ie/barley-lake/
+    description: Mountain lake above Glengarriff · from the car park above the lake
+    source: Visit Glengarriff
+    map_name: ''
+    map_description: Mountain lake walk · starts at the small car park above the lake
+    lat: 51.75784
+    lng: -9.6235
+  - name: Blue Pool Park
+    url: https://www.discoverireland.ie/cork/blue-pool
+    description: Shoreside trails & Seal Point in the village
+    source: Discover Ireland
+    map_name: Blue Pool Park, Glengarriff
+    map_description: Shoreside trails & Seal Point · starts at the Blue Pool in the village
+    lat: 51.7490839
+    lng: -9.5485941
+  - name: Garinish Island (Ilnacullin)
+    url: https://heritageireland.ie/places-to-visit/ilnacullin-garinish-island/
+    description: Island garden paths · short ferry from Glengarriff
+    source: OPW Heritage Ireland
+    map_name: ''
+    map_description: Garden paths · pin is the island landing pier; ferries leave from the Blue Pool & Glengarriff pier
+    lat: 51.7371062
+    lng: -9.5458282
+- title: Beara Peninsula
+  walks:
+  - name: 'Ardgroom: Pulleen Loop'
+    url: https://www.sportireland.ie/outdoors/walking/trails/ardgroom-pulleen-loop
+    description: 3.3 km · easy · sea caves
+    source: Sport Ireland
+    map_name: ''
+    map_description: 3.3 km · starts at Cuas Quay
+    lat: 51.75168
+    lng: -9.90347
+  - name: Garinish Loop (Beara)
+    url: https://www.sportireland.ie/outdoors/walking/trails/garinish-loop-beara
+    description: 4.9 km · moderate
+    source: Sport Ireland
+    map_name: ''
+    map_description: 4.9 km · starts at the Dursey cable car car park
+    lat: 51.609706
+    lng: -10.154967
+  - name: 'Allihies: North Engine Loop'
+    url: https://www.sportireland.ie/outdoors/walking/trails/allihies-north-engine-loop
+    description: 7.2 km · moderate · copper mines
+    source: Sport Ireland
+    map_name: ''
+    map_description: 7.2 km · starts in Allihies village
+    lat: 51.63783
+    lng: -10.04786
+  - name: Dursey Island Loop
+    url: https://www.sportireland.ie/outdoors/walking/trails/dursey-island-loop
+    description: 11 km · moderate · via cable car
+    source: Sport Ireland
+    map_name: ''
+    map_description: 11 km · starts at the Dursey Island cable car
+    lat: 51.60774
+    lng: -10.15826
+  - name: Druid's Loop, Bonane
+    url: https://www.sportireland.ie/outdoors/walking/trails/druids-loop-bonane-beara
+    description: 5 km · moderate
+    source: Sport Ireland
+    map_name: ''
+    map_description: 5 km · starts at Molly Gallivan's Visitor Centre
+    lat: 51.8006767
+    lng: -9.5620704
+  - name: Gleninchaquin Park
+    url: https://www.gleninchaquinpark.com/
+    description: Waterfall & valley walks near Kenmare
+    source: Gleninchaquin Park
+    map_name: ''
+    map_description: Waterfall & valley walks · starts at the car park by the waterfall
+    lat: 51.80006
+    lng: -9.65952
+  - name: Beara looped walks guide
+    url: https://explorewestcork.ie/walking/beara-looped-walks
+    description: Directions for loops right around the peninsula
+    source: Explore West Cork
+  - name: Derreen Garden
+    url: https://www.derreengarden.com/
+    description: Woodland garden walks at Lauragh
+    source: Derreen Garden
+    map_name: ''
+    map_description: Woodland garden walks · starts at the garden car park, Lauragh
+    lat: 51.76908
+    lng: -9.7796
+  - name: 'Dunboy Woods: Bullig Bay Loop'
+    url: https://www.sportireland.ie/outdoors/walking/trails/bullig-bay-loop
+    description: 4.2 km · easy · coastal loop by Dunboy Castle
+    source: Sport Ireland
+    map_name: ''
+    map_description: 4.2 km · starts at Dunboy Woods car park
+    lat: 51.630878
+    lng: -9.923939
+  - name: 'Bere Island: Rerrin Loop'
+    url: https://www.sportireland.ie/outdoors/walking/trails/bere-island-rerrin-loop
+    description: 6 km · easy · ferry from Castletownbere
+    source: Sport Ireland
+    map_name: ''
+    map_description: 6 km · starts in Rerrin village (East End ferry)
+    lat: 51.63443
+    lng: -9.81939
+- title: Further afield
+  walks:
+  - name: Gougane Barra Forest Park
+    url: https://www.coillte.ie/site/gougane-barra-forest-park/
+    description: Six forest & mountain trails
+    source: Coillte
+    map_name: ''
+    map_description: Six forest & mountain trails
+    lat: 51.836331
+    lng: -9.327368
+  - name: Whiddy Island Loop
+    url: https://thesheepsheadway.com/trails/western-trails/whiddy_island_loop/
+    description: 7.2 km · ferry from Bantry
+    source: Sheep's Head Way
+    map_name: ''
+    map_description: 7.2 km · starts at the island ferry pier (ferry from Bantry)
+    lat: 51.688931
+    lng: -9.4899525
+  - name: 'Sheep''s Head: Lighthouse Loop'
+    url: https://www.sportireland.ie/outdoors/walking/trails/sheeps-head-lighthouse-loop
+    description: Coastal loop to the lighthouse
+    source: Sport Ireland
+    map_name: ''
+    map_description: 3.7 km · starts at Tooreen car park
+    lat: 51.54599
+    lng: -9.82644
+  - name: Torc Mountain (Kerry)
+    url: https://www.destinationkillarney.ie/walks-and-hikes/torc-mountain/
+    description: Killarney National Park
+    source: Destination Killarney
+    map_name: ''
+    map_description: 535 m summit · starts at the lower Torc Waterfall car park
+    lat: 52.00604
+    lng: -9.50599
+  - name: Mizen Head
+    url: https://mizenhead.ie/
+    description: Cliff paths, 99 steps & the footbridge to the signal station
+    source: Mizen Head
+    map_name: ''
+    map_description: Cliff paths & footbridge · starts at the Visitor Centre
+    lat: 51.4516
+    lng: -9.8110968
+  - name: Three Castle Head
+    url: https://threecastlehead.ie/about-us/
+    description: Cliff walk to Dunlough castle · private farmland, closed Jan–Mar
+    source: Three Castle Head
+  - name: Baltimore Beacon Walk
+    url: https://www.sportireland.ie/outdoors/walking/trails/baltimore-beacon-walk
+    description: 3.2 km · easy · from Baltimore pier
+    source: Sport Ireland
+    map_name: ''
+    map_description: 3.2 km · starts at Baltimore pier
+    lat: 51.48257
+    lng: -9.37452
+  - name: 'Cape Clear Island: Glen Loop'
+    url: https://www.sportireland.ie/outdoors/walking/trails/cape-clear-glen-loop
+    description: 7 km · ferry from Baltimore
+    source: Sport Ireland
+    map_name: ''
+    map_description: 7 km · starts at North Harbour (ferry from Baltimore)
+    lat: 51.43941
+    lng: -9.50458
+  - name: Lough Hyne & Knockomagh Wood
+    url: https://skibbheritage.com/loughhyne-exhibition/walk/
+    description: Nature trail above the marine lake near Skibbereen
+    source: Skibbereen Heritage Centre
+intro:
+  heading: Our favourite routes.
+  text: Glengarriff and the Beara Peninsula are walking country. Here are some of our favourite routes.
+footnote: These links go to external websites (Sport Ireland, NPWS, Coillte and others). We are not responsible for their content, so please check current trail conditions before you set out.

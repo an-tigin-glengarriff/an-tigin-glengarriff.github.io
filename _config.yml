@@ -1,0 +1,16 @@
+# GitHub Pages builds this site with Jekyll (Settings > Pages > Deploy from branch: main /).
+# Page text lives in _data/*.yml and is edited at https://an-tigin.ie/admin/ (Decap CMS).
+url: "https://an-tigin.ie"
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+exclude:
+  - README.md
+  - index.php
+  - test/
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/
+include:
+  - CNAME

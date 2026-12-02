@@ -1,116 +1,20 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="canonical" href="https://an-tigin.ie/events.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="An Tigín Glengarriff">
-<meta property="og:title" content="Events · An Tigín Glengarriff">
-<meta property="og:description" content="Festivals and events in West Cork, Beara and Kenmare near An Tigín, Glengarriff.">
-<meta property="og:url" content="https://an-tigin.ie/events.html">
-<meta property="og:image" content="https://an-tigin.ie/files/gallery/opt/og-kayaking-1200x630.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Calm water and mountains at dawn near An Tigín, Glengarriff">
-<meta property="og:locale" content="en_IE">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Events · An Tigín Glengarriff">
-<meta name="twitter:description" content="Festivals and events in West Cork, Beara and Kenmare near An Tigín, Glengarriff.">
-<meta name="twitter:image" content="https://an-tigin.ie/files/gallery/opt/og-kayaking-1200x630.jpg">
-<meta name="twitter:image:alt" content="Calm water and mountains at dawn near An Tigín, Glengarriff">
-<title>Events · An Tigín Glengarriff</title>
-<meta name="description" content="Festivals and events in West Cork, Beara and Kenmare near An Tigín, Glengarriff.">
-<link rel="preload" href="assets/fonts/rs-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/uncial-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#094730">
-<link rel="preload" as="image" type="image/webp" imagesrcset="files/gallery/opt/geri-garnish-glengarriff-from-the-air-640.webp 640w, files/gallery/opt/geri-garnish-glengarriff-from-the-air-960.webp 960w, files/gallery/opt/geri-garnish-glengarriff-from-the-air-1080.webp 1080w" imagesizes="max(100vw,100vh)" fetchpriority="high">
-<link rel="stylesheet" href="assets/style.css">
-<style>
-.ev-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 var(--m)}
-.ev-chips button{font:inherit;font-size:.85rem;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid rgba(39,34,32,.25);background:#fffefb;color:inherit;cursor:pointer}
-.ev-chips button[aria-pressed="true"]{background:#094730;border-color:#094730;color:#fff}
-.ev-chips__sep{flex:none;width:1px;align-self:stretch;background:rgba(39,34,32,.2);margin:0 2px}
-.ev-chips__break{flex-basis:100%;width:100%;height:0;margin:0;padding:0;border:0;overflow:hidden}
-.ev-chips__dates,.ev-chips__months{display:contents}
-.ev-cal .cal-day.in-filter{background:#e7efe9;box-shadow:inset 0 0 0 2px rgba(9,71,48,.45)}
-.ev-sub{font-size:.95rem;margin:var(--l) 0 6px}
-.ev-tbc{margin-top:var(--xl)}
-.ev-tbc h3{margin:0 0 4px}
-.ev-tbc__cols{column-width:270px;column-gap:var(--xl);margin-top:var(--m)}
-.ev-tbc__town{break-inside:avoid;margin:0 0 var(--m)}
-.ev-tbc__town h4{margin:0 0 4px;font-size:1rem;display:flex;align-items:center;gap:8px}
-.ev-tbc__town h4 button{all:unset;cursor:pointer;font-weight:700}
-.ev-tbc__town h4 button:hover,.ev-tbc__town h4 button:focus-visible{text-decoration:underline}
-.ev-tbc__town h4 span{font:600 .72rem/1 system-ui,sans-serif;background:#7b4bb3;color:#fff;border-radius:9px;padding:3px 7px}
-.ev-tbc ul{list-style:none;margin:0;padding:0}
-.ev-tbc li{display:flex;flex-direction:column;gap:2px;padding:7px 0 7px 12px;border-bottom:1px solid rgba(39,34,32,.08);border-left:3px dashed #7b4bb3}
-.ev-tbc li button{all:unset;cursor:pointer;font-weight:600}
-.ev-tbc li button:hover,.ev-tbc li button:focus-visible{text-decoration:underline}
-.ev-tbc li.active button{color:#094730}
-.ev-tbc li small{color:var(--grey)}
-.ev-tbc li small b{font-weight:600;color:#5d3a8e}
-.ev-tbc li a{font-size:.85rem}
-.ev-pop__it i.tbc,.ev-legend i.tbc,.ev-pop__mix i.tbc{background:#fff;border:2px solid #7b4bb3;box-sizing:border-box}
-.ev-pop__it.tbc small b{color:#5d3a8e;font-weight:600}
-.ev-explore{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:var(--xl);align-items:start}
-@media (max-width:860px){.ev-explore{grid-template-columns:1fr}}
-.ev-cal .cal-day.has-info{cursor:pointer}
-.ev-cal .cal-day.sel{box-shadow:inset 0 0 0 2px #094730}
-.ev-cal .cal-day.in-month{background:#f3efe8}
-.cal-dots{position:absolute;bottom:14%;left:0;right:0;display:flex;justify-content:center;gap:3px;pointer-events:none}
-.cal-dots .cal-ev,.cal-dots .cal-hol{position:static;margin:0;width:6px;height:6px;border-radius:50%;display:block}
-.cal-hol{background:#1e9e4a}
-.legend i.cal-hol-key{width:8px;height:8px;border-radius:50%;background:#1e9e4a;vertical-align:1px}
-.evc-detail{margin-top:var(--m);font-size:.92rem}
-.evc-detail h4{margin:0 0 6px;font-size:1rem}
-.evc-detail p{margin:0 0 10px}
-.evc-detail .hol{color:#1a7a3c;font-weight:600}
-.ev-mlist ul li{flex-direction:column;gap:2px;border-bottom:1px solid rgba(39,34,32,.08)}
-.ev-mlist li button{all:unset;cursor:pointer;font-weight:600}
-.ev-mlist li button:hover,.ev-mlist li button:focus-visible{text-decoration:underline}
-.ev-mlist li.active button{color:#094730}
-.ev-ring{background:none;border:0}.ev-ring svg{display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
-.ev-ring__n{position:absolute;top:-6px;right:-8px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#272220;color:#fff;font:600 11px/18px system-ui,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff}
-.ev-home{background:none;border:0}.ev-home svg{display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4))}
-.ev-pop h4{margin:0 0 2px;font-size:.95rem}.ev-pop__mix{margin:0 0 6px;font-size:.8rem;color:#6b635c;display:flex;flex-wrap:wrap;gap:2px 10px}.ev-pop__mix span{display:inline-flex;align-items:center;gap:4px}.ev-pop__mix i{width:8px;height:8px;border-radius:50%;display:inline-block}.ev-pop ul{list-style:none;margin:0;padding:0}
-.ev-pop__it{display:flex;gap:8px;padding:6px 6px;border-radius:8px;border-bottom:1px solid #eee}.ev-pop__it:last-child{border-bottom:0}
-.ev-pop__it i{flex:none;width:10px;height:10px;border-radius:50%;margin-top:5px;box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px rgba(0,0,0,.15)}
-.ev-pop__it b{display:block}.ev-pop__it small{display:block;color:#6b635c}.ev-pop__it small.loc{font-size:.75rem}
-.ev-pop__it.hl{background:#f4efe6;box-shadow:inset 3px 0 0 #094730}.ev-pop .dir{display:inline-block;margin-top:6px}
-.ev-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:.85rem;margin:0 0 var(--xl)}
-.ev-legend span{display:inline-flex;align-items:center;gap:6px}.ev-legend i{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.2)}
-.ev-legend .rings{width:22px;height:22px;border:0;box-shadow:none;background:radial-gradient(circle,#bf7737 0 4px,#fff 4px 5px,#7b4bb3 5px 7.5px,#fff 7.5px 8.5px,#2e8b57 8.5px 11px,transparent 11px)}
-.ev-legend .home{width:16px;height:16px;border-radius:5px;background:#272220}
-
-#ev-reg li small b{font-weight:600;color:#094730}
-.ev-mlist small{color:var(--grey)}
-.ev-pop b{display:block;margin-bottom:2px}
-@media (max-width:520px){.cal-dots{bottom:10%;gap:2px}.cal-dots .cal-ev,.cal-dots .cal-hol{width:5px;height:5px}.ev-chips{flex-wrap:wrap;overflow:visible;padding-bottom:0}.ev-chips__dates{display:flex;flex:1 0 100%;flex-wrap:wrap;align-items:center;gap:6px;min-width:0}.ev-chips__dates button{flex:none;white-space:nowrap;font-size:12px;padding:6px}.ev-chips__sep{display:none}.ev-chips__months{display:flex;flex:1 0 100%;flex-wrap:wrap;gap:8px;min-width:0}.ev-chips__months button{flex:none}}
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://an-tigin.ie/"},{"@type":"ListItem","position":2,"name":"Events","item":"https://an-tigin.ie/events.html"}]}</script>
-</head>
-<body>
-<header class="header">
-  <div class="wrap">
-    <a class="logo" href="index.html"><span class="brand" lang="ga">An Tigín</span><small>Glengarriff · Co. Cork</small></a>
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><b>Menu</b><span></span></button>
-    <nav class="nav"><a href="index.html">Home</a><a href="about.html">The Cabin</a><a href="events.html" aria-current="page">Events</a><a href="eat.html">Eat</a><div class="nav-group"><a class="nav-parent" href="activities.html" aria-haspopup="true">Activities<span class="caret" aria-hidden="true"></span></a><div class="nav-sub" aria-label="Activities menu"><a href="activities.html">Activities</a><a href="walks.html">Walks</a></div></div><a href="gallery.html">Gallery</a><a href="calendar.html">Availability</a><a href="contact.html">Contact</a><a class="btn btn--dark" href="https://airbnb.com/h/an-tigin" target="_blank" rel="noopener">Book your stay</a></nav>
-  </div>
-</header>
+---
+layout: default
+data: events
+crumb: Events
+head_extra: head-events.html
+---
+{% assign d = site.data.events %}{% assign s = site.data.site %}
+{% include header.html %}
 
 <main>
 <section class="hero page-hero">
-  <picture><source type="image/webp" srcset="files/gallery/opt/geri-garnish-glengarriff-from-the-air-640.webp 640w, files/gallery/opt/geri-garnish-glengarriff-from-the-air-960.webp 960w, files/gallery/opt/geri-garnish-glengarriff-from-the-air-1080.webp 1080w" sizes="max(100vw,100vh)"><img class="hero__img" src="files/gallery/geri-garnish-glengarriff-from-the-air.jpg" width="1080" height="708" alt="Garnish Island and Glengarriff harbour from the air" fetchpriority="high" decoding="async"></picture>
-  <div class="wrap"><span class="eyebrow" style="color:rgba(245,244,239,.8)">Events</span><h1>What's on nearby.</h1><p>Festivals, markets and music across West Cork, Beara and Kenmare.</p></div>
+  {% include picture.html src=d.hero.image alt=d.hero.image_alt class="hero__img" sizes="max(100vw,100vh)" mode="hero" %}
+  <div class="wrap"><span class="eyebrow" style="color:rgba(245,244,239,.8)">{{ d.hero.eyebrow | xml_escape }}</span><h1>{{ d.hero.headline | xml_escape }}</h1><p>{{ d.hero.text | xml_escape }}</p></div>
 </section>
 <section class="section" id="ev-explore">
   <div class="wrap">
-    <div class="intro" style="margin-bottom:var(--xl)"><h2>Calendar &amp; map.</h2><p class="muted" style="margin:0">Pick a month to see what's on and where. Click a pin, a day or an event for details. Updated automatically from our West Cork Events calendar.</p></div>
+    <div class="intro" style="margin-bottom:var(--xl)"><h2>{{ d.explore.heading | xml_escape }}</h2><p class="muted" style="margin:0">{{ d.explore.text | xml_escape }}</p></div>
     <div class="page-search" role="search">
       <label class="page-search__label" for="ev-search">Search events</label>
       <div class="page-search__row">
@@ -147,195 +51,35 @@
 <section class="section bg-paper">
   <div class="wrap">
     <div class="reveal" style="max-width:860px">
-      <span class="eyebrow">Upcoming</span>
-      <h2>Upcoming West Cork events</h2>
+      <span class="eyebrow">{{ d.upcoming.eyebrow | xml_escape }}</span>
+      <h2>{{ d.upcoming.heading | xml_escape }}</h2>
       <ul class="ev-list" id="ev-upcoming"><li class="muted">Loading events…</li></ul>
       <p class="muted" id="ev-upcoming-empty" hidden>No matches.</p>
       <p id="ev-updated" class="muted" style="font-size:.8rem;margin:16px 0 0"></p>
-      <p class="muted" style="margin-top:24px">Planning a stay around an event? <a href="calendar.html">Check our availability</a>.</p>
+      <p class="muted" style="margin-top:24px">{% include md.html t=d.upcoming.text %}</p>
     </div>
   </div>
 </section>
 <section class="section">
   <div class="wrap">
     <div class="reveal" style="margin-bottom:var(--xl)">
-      <span class="eyebrow">Every year</span>
-      <h2>Events &amp; festivals in West Cork, Beara &amp; Kenmare</h2>
-      <p class="lead">Links to each event's official page. Months are a guide; check the event's own site for this year's dates. Events marked <b>in calendar</b> have confirmed dates in our calendar.</p>
+      <span class="eyebrow">{{ d.directory.eyebrow | xml_escape }}</span>
+      <h2>{{ d.directory.heading | xml_escape }}</h2>
+      <p class="lead">{% include md.html t=d.directory.text %}</p>
     </div>
     <div class="ev-groups">
-    <div class="ev-group reveal">
-      <h3>West Cork</h3>
-      <p class="muted">Bantry, Sheep's Head, Mizen, Skibbereen, Baltimore, Clonakilty, Kinsale &amp; Macroom</p>
+{% for g in d.directory.groups %}    <div class="ev-group reveal">
+      <h3>{{ g.title | xml_escape }}</h3>
+      <p class="muted">{% include md.html t=g.intro %}</p>
       <ul class="ev-dir">
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">Bantry Goes Green – St Patrick&#x27;s Festival</a><span class="ev-meta">Bantry · usually March · <b>in calendar</b></span></li>
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">Bantry St Patrick&#x27;s Day Parade</a><span class="ev-meta">Bantry · usually 17 March · <b>in calendar</b></span></li>
-        <li><a href="https://www.westcorkrally.com/" target="_blank" rel="noopener">West Cork Rally</a><span class="ev-meta">Clonakilty · usually March</span></li>
-        <li><a href="https://www.fiddlefair.com/" target="_blank" rel="noopener">Baltimore Fiddle Fair</a><span class="ev-meta">Baltimore · usually May</span></li>
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">Bantry Hospice Golf Classic</a><span class="ev-meta">Bantry · usually May · <b>in calendar</b></span></li>
-        <li><a href="https://www.fastnetfilmfestival.com/" target="_blank" rel="noopener">Fastnet Film Festival</a><span class="ev-meta">Schull · usually late May · <b>in calendar</b></span></li>
-        <li><a href="https://baltimorewoodenboatfestival.com/" target="_blank" rel="noopener">Baltimore Wooden Boat Festival</a><span class="ev-meta">Baltimore · usually late May</span></li>
-        <li><a href="https://www.bantry.ie/things-to-do/outdoor/walk-hike/" target="_blank" rel="noopener">Bantry Walking Festival</a><span class="ev-meta">Bantry &amp; Sheep&#x27;s Head · usually June bank holiday</span></li>
-        <li><a href="https://www.southernstar.ie/news/durrus-set-for-festival-weekend-4365769" target="_blank" rel="noopener">Durrus Festival</a><span class="ev-meta">Durrus · usually late June</span></li>
-        <li><a href="https://www.westcorkmusic.ie/whats-on/chamber-music-programme/" target="_blank" rel="noopener">West Cork Chamber Music Festival</a><span class="ev-meta">Bantry · usually late June – early July · <b>in calendar</b></span></li>
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">West Cork Fit-Up Theatre Festival</a><span class="ev-meta">Venues across West Cork · usually July – August · <b>in calendar</b></span></li>
-        <li><a href="https://www.westcorkmusic.ie/whats-on/literary-festival-programme/" target="_blank" rel="noopener">West Cork Literary Festival</a><span class="ev-meta">Bantry · usually July · <b>in calendar</b></span></li>
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">Wild Atlantic Mizen Cycle</a><span class="ev-meta">Bantry · usually July · <b>in calendar</b></span></li>
-        <li><a href="https://shsc.ie/calves-week/calves-week" target="_blank" rel="noopener">Calves Week</a><span class="ev-meta">Schull · usually early August</span></li>
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">All Ireland Coastal Rowing Championships</a><span class="ev-meta">Bantry Bay · usually August · <b>in calendar</b></span></li>
-        <li><a href="https://www.ellenhutchins.com/" target="_blank" rel="noopener">Ellen Hutchins Festival</a><span class="ev-meta">Bantry &amp; Ballylickey · usually August · <b>in calendar</b></span></li>
-        <li><a href="https://www.westcorkmusic.ie/" target="_blank" rel="noopener">Masters of Tradition</a><span class="ev-meta">Bantry · usually August · <b>in calendar</b></span></li>
-        <li><a href="https://www.bantryshow.ie/" target="_blank" rel="noopener">Bantry Agricultural Show</a><span class="ev-meta">Bantry · usually mid–late August (a Sunday)</span></li>
-        <li><a href="https://tastecork.ie/food-producers/a-taste-of-west-cork" target="_blank" rel="noopener">A Taste of West Cork Food Festival</a><span class="ev-meta">Skibbereen &amp; across West Cork · usually September</span></li>
-        <li><a href="https://drimoleaguesingingfestival.ie/" target="_blank" rel="noopener">Drimoleague Singing Festival</a><span class="ev-meta">Drimoleague · usually mid–late September</span></li>
-        <li><a href="https://culturenight.ie/" target="_blank" rel="noopener">Culture Night</a><span class="ev-meta">Bantry, Glengarriff, Bere Island &amp; nationwide · usually September · <b>in calendar</b></span></li>
-        <li><a href="https://kinsalegoodfoodcircle.ie/festivals/kinsale-gourmet-festival/" target="_blank" rel="noopener">Kinsale Gourmet Festival</a><span class="ev-meta">Kinsale · usually October</span></li>
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">Fastnet Rally</a><span class="ev-meta">Bantry · usually October · <b>in calendar</b></span></li>
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">Bantry Halloween Festival</a><span class="ev-meta">Bantry · usually 31 October · <b>in calendar</b></span></li>
-        <li><a href="https://runclon.ie/" target="_blank" rel="noopener">Clonakilty Waterfront Marathon</a><span class="ev-meta">Clonakilty · usually late November</span></li>
-        <li><a href="https://www.corkcoco.ie/en/events/christmas-events-in-cork-county-2025" target="_blank" rel="noopener">Bantry Christmas lights switch-on</a><span class="ev-meta">Bantry · usually late November</span></li>
-        <li><a href="https://www.clonakilty.ie/events" target="_blank" rel="noopener">Clonakilty Christmas Market</a><span class="ev-meta">Clonakilty · usually December</span></li>
-        <li><a href="https://www.kinsale.ie/event/blacks-christmas-market/" target="_blank" rel="noopener">Black&#x27;s Christmas Market</a><span class="ev-meta">Kinsale · usually December · <b>in calendar</b></span></li>
-        <li><a href="https://www.bantry.ie/whats-on/" target="_blank" rel="noopener">Bantry New Year&#x27;s Eve Fireworks</a><span class="ev-meta">Bantry · usually 31 December · <b>in calendar</b></span></li>
-      </ul>
-    </div>
-    <div class="ev-group reveal">
-      <h3>Ballydehob</h3>
-      <p class="muted">"So many festivals": the village's own list is at <a href="https://www.ballydehob.ie/festivals/" target="_blank" rel="noopener">ballydehob.ie/festivals</a> (the Fit-Up Theatre Festival also visits)</p>
+{% for e in g.events %}        <li><a href="{{ e.url | xml_escape }}" target="_blank" rel="noopener">{{ e.name | xml_escape }}</a><span class="ev-meta">{{ e.place | xml_escape }} · {{ e.when | xml_escape }}{% if e.in_calendar %} · <b>in calendar</b>{% endif %}</span></li>
+{% endfor %}      </ul>
+{% for sg in g.subgroups %}      <h4 class="ev-sub">{{ sg.title | xml_escape }}</h4>
       <ul class="ev-dir">
-        <li><a href="https://www.facebook.com/BallydehobTradFestival/" target="_blank" rel="noopener">Ballydehob Traditional Music Festival</a><span class="ev-meta">Ballydehob · 18–21 March 2027 · <b>in calendar</b></span></li>
-        <li><a href="https://www.ballydehob.ie/festivals/" target="_blank" rel="noopener">Ballydehob St Patrick&#x27;s Day Parade</a><span class="ev-meta">Main Street, Ballydehob · 17 March · <b>in calendar</b></span></li>
-        <li><a href="https://ballydehobjazzfestival.org/" target="_blank" rel="noopener">Ballydehob Jazz &amp; Arts Festival</a><span class="ev-meta">Ballydehob · usually May bank holiday weekend (2026: 30 Apr – 4 May)</span></li>
-        <li><a href="https://ballydehobcountrymusic.com/" target="_blank" rel="noopener">Ballydehob Country Music Festival</a><span class="ev-meta">Ballydehob · usually June bank holiday weekend (2026: 29 May – 1 June)</span></li>
-        <li><a href="https://fastnetmaritime.com/" target="_blank" rel="noopener">Fastnet Maritime &amp; Folk Festival</a><span class="ev-meta">Ballydehob · 18–20 June 2027 · <b>in calendar</b></span></li>
-        <li><a href="https://www.ballydehob.ie/festivals/" target="_blank" rel="noopener">Ballydehob Summer &amp; Old Boats Festival</a><span class="ev-meta">Ballydehob &amp; the quay · usually mid-August (2026: 15–23 Aug) · turnip races, Old Boat Gathering</span></li>
-        <li><a href="https://www.ballydehob.ie/festivals/" target="_blank" rel="noopener">Vintage &amp; Old-Time Threshing</a><span class="ev-meta">Ballydehob · usually 1st weekend of October</span></li>
-        <li><a href="https://www.ballydehob.ie/festivals/" target="_blank" rel="noopener">Ballydehob Christmas Craft &amp; Food Fair</a><span class="ev-meta">Community Hall · usually late November (2025: Sun 30 Nov)</span></li>
-        <li><a href="https://www.ballydehob.ie/festivals/" target="_blank" rel="noopener">Weekly Trad Session</a><span class="ev-meta">Rotating village pubs · Fridays 7–9pm</span></li>
-        <li><a href="https://www.ballydehob.ie/festivals/" target="_blank" rel="noopener">Scoraicht Night</a><span class="ev-meta">Irish Whip · last Friday of the month</span></li>
-        <li><a href="https://www.ballydehob.ie/festivals/" target="_blank" rel="noopener">Ballydehob Car Boot Fair</a><span class="ev-meta">Community Hall · one Sunday a month, 10am–2pm</span></li>
-      </ul>
-    </div>
-    <div class="ev-group reveal">
-      <h3>Skibbereen &amp; around</h3>
-      <p class="muted">Skibbereen, Baltimore, Castletownshend, Union Hall, Schull &amp; nearby, from the <a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Skibbereen Tourist Office events guide</a>. Dates in brackets are last year&#x27;s; check before you go.</p>
-      <ul class="ev-dir">
-        <li><a href="https://www.bandonshow.com/" target="_blank" rel="noopener">Bandon Agricultural Show</a><span class="ev-meta">Bandon · usually mid-May (2026: 17 May)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Bike Week Skibbereen</a><span class="ev-meta">Skibbereen Showgrounds · usually May (2026: 9–17 May)</span></li>
-        <li><a href="https://www.clonakiltyshow.ie/" target="_blank" rel="noopener">Clonakilty Agricultural Show</a><span class="ev-meta">Clonakilty Showgrounds · usually early June (2026: 7 June)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Leap Horse &amp; Pony Show</a><span class="ev-meta">Keamore, Leap · usually June bank holiday Monday (2026: 1 June)</span></li>
-        <li><a href="https://www.leapscarecrowfestival.com/" target="_blank" rel="noopener">Leap Scarecrow Festival</a><span class="ev-meta">Leap Village · usually late October – 1 November (2026: 19 October – 1 November). Next dates not announced.</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Schull Fastnet Triathlon</a><span class="ev-meta">Schull · usually early June (2026: 6 June)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Bishopsland Agricultural Show</a><span class="ev-meta">Bishopsland · usually mid-June (2026: 14 June)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Baltimore Pirate Festival</a><span class="ev-meta">Baltimore · usually late June (2026: 19–21 June)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Clonakilty Old Time Fair</a><span class="ev-meta">Clonakilty · usually early July (2026: 4 July)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Dunmanway Show</a><span class="ev-meta">Dromleena Lawn, Dunmanway · usually early July (2026: 5 July)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Run Skibb</a><span class="ev-meta">Skibbereen · usually July (2026: 10–12 July)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Barryroe Show</a><span class="ev-meta">Barryroe GAA grounds · usually July (2026: 11 July)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Carbery Agricultural Show</a><span class="ev-meta">Skibbereen Showgrounds · usually mid-July (2026: 16 July)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Festival by the Sea, Union Hall</a><span class="ev-meta">Union Hall · usually July (2026: 17 July)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">St Barrahane&#x27;s Church Music Festival</a><span class="ev-meta">Castletownshend · concerts usually mid-July – late August</span></li>
-        <li><a href="https://www.skibbereenartsfestival.com/" target="_blank" rel="noopener">Skibbereen Arts Festival</a><span class="ev-meta">Skibbereen · usually late July (2026: 24 July – 2 Aug)</span></li>
-        <li><a href="https://www.schullagrishow.ie/" target="_blank" rel="noopener">Schull Agricultural Show</a><span class="ev-meta">Schull · usually late July (2026: 26 July)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Schull Regatta</a><span class="ev-meta">Schull · usually August (2026: 8–9 Aug)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Skibbereen Blues, Soul &amp; Roots Festival</a><span class="ev-meta">Skibbereen · usually mid-August (2026: 13–16 Aug)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Baltimore Regatta</a><span class="ev-meta">Baltimore · usually late August (2026: 26–28 Aug)</span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Baltimore Deep Sea Angling Festival</a><span class="ev-meta">Baltimore · usually late August (2026: 27–30 Aug)</span></li>
-        <li><a href="https://skibbereen.ie/skibbereen-walking-festival/" target="_blank" rel="noopener">Skibbereen Walking Festival</a><span class="ev-meta">Skibbereen · usually last weekend of September · <b>in calendar</b></span></li>
-        <li><a href="https://skibbereen.ie/festivals-events/" target="_blank" rel="noopener">Idir Dhá Tíde</a><span class="ev-meta">St Brigid&#x27;s Church, Union Hall · usually late September (2026: 26–27 Sept)</span></li>
-        <li><a href="https://www.liveatstmatthews.com/" target="_blank" rel="noopener">Live at St Matthew&#x27;s</a><span class="ev-meta">St Matthew&#x27;s Church, Baltimore · concerts through the year</span></li>
-      </ul>
-    </div>
-    <div class="ev-group reveal">
-      <h3>Beara</h3>
-      <p class="muted">Glengarriff, Castletownbere, Allihies, Eyeries &amp; Bere Island — right on our doorstep</p>
-      <ul class="ev-dir">
-        <li><a href="https://westcorkcommunity.ie/what-a-week-ahead-2/" target="_blank" rel="noopener">St Patrick&#x27;s Day in Glengarriff</a><span class="ev-meta">Glengarriff · usually 17 March</span></li>
-        <li><a href="https://visitglengarriff.ie/glengarriff-events-at-a-glance/" target="_blank" rel="noopener">Glengarriff Walking Weekend</a><span class="ev-meta">Glengarriff · usually May</span></li>
-        <li><a href="https://jimdowlingfestival.ie/" target="_blank" rel="noopener">Jim Dowling Uilleann Pipe &amp; Trad Festival</a><span class="ev-meta">Glengarriff · usually June</span></li>
-        <li><a href="https://bearatourism.com/see-more/festivals" target="_blank" rel="noopener">Michael Dwyer Tin Whistle Festival</a><span class="ev-meta">Allihies · usually June</span></li>
-        <li><a href="https://eyeries.ie/about-the-festival" target="_blank" rel="noopener">Eyeries Family Festival</a><span class="ev-meta">Eyeries · usually July · <b>in calendar</b></span></li>
-        <li><a href="https://bearatourism.com/see-more/festivals" target="_blank" rel="noopener">Castletownbere Festival of the Sea</a><span class="ev-meta">Castletownbere · usually early August · <b>in calendar</b></span></li>
-        <li><a href="https://aceh.ie/festivals/" target="_blank" rel="noopener">Allihies Family Festival</a><span class="ev-meta">Allihies · usually August</span></li>
-        <li><a href="https://bearatourism.com/see-more/festivals" target="_blank" rel="noopener">Adrigole &amp; Garnish festivals, Bere Island Regatta</a><span class="ev-meta">Adrigole, Garnish &amp; Bere Island · usually August</span></li>
-        <li><a href="https://visitglengarriff.ie/glengarriff-events-at-a-glance/" target="_blank" rel="noopener">Swim Around Garnish Island</a><span class="ev-meta">Glengarriff · usually August</span></li>
-        <li><a href="https://www.discoverireland.ie/cork/tour-de-beara-cycle-2027" target="_blank" rel="noopener">Tour de Beara Cycle</a><span class="ev-meta">Glengarriff · usually September · <b>in calendar</b></span></li>
-        <li><a href="https://acmm.ie/allihies-autumn-school/" target="_blank" rel="noopener">Allihies Autumn School</a><span class="ev-meta">Allihies · usually October</span></li>
-        <li><a href="https://visitglengarriff.ie/glengarriff-events-at-a-glance/" target="_blank" rel="noopener">Glengarriff Christmas Shopping Night</a><span class="ev-meta">Glengarriff · usually December</span></li>
-      </ul>
-    </div>
-    <div class="ev-group reveal">
-      <h3>Islands</h3>
-      <p class="muted">Bere, Dursey, Cape Clear, Sherkin &amp; Heir — a short ferry hop away (Dursey by cable car). Dates in brackets are last year&#x27;s; check before you go.</p>
-      <ul class="ev-dir">
-        <li><a href="https://westcorkislands.com/summer-islands-festival/" target="_blank" rel="noopener">Summer on the Islands Festival</a><span class="ev-meta">Bere, Dursey, Heir, Cape Clear, Garinish, Sherkin, Long &amp; Whiddy · usually May – September</span></li>
-        <li><a href="https://www.durseyisland.ie/dursey-island-summer-festival.html" target="_blank" rel="noopener">Dursey Island Summer Festival</a><span class="ev-meta">Dursey Island · usually June</span></li>
-        <li><a href="https://westcorkislands.com/events/bere-island-festival/" target="_blank" rel="noopener">Bere Island Family Festival</a><span class="ev-meta">Bere Island · usually early August</span></li>
-        <li><a href="https://heirisland.ie/see-do/activities/heir-island-regatta/" target="_blank" rel="noopener">Heir Island Regatta</a><span class="ev-meta">Heir Island · usually early August</span></li>
-        <li><a href="https://www.bereislandartsfestival.ie/" target="_blank" rel="noopener">Bere Island Arts Festival</a><span class="ev-meta">Bere Island · usually mid-September · <b>in calendar</b></span></li>
-      </ul>
-      <h4 class="ev-sub">Cape Clear (Oileán Chléire)</h4>
-      <ul class="ev-dir">
-        <li><a href="https://capeclearlavender.com/2026-cape-clear-lavender-festival/" target="_blank" rel="noopener">Cape Clear Lavender Festival</a><span class="ev-meta">Cape Clear Island · usually late June (2026: 27–28 June)</span></li>
-        <li><a href="https://westcorkislands.com/events/bobstock-festival-2025/" target="_blank" rel="noopener">Bobstock Festival</a><span class="ev-meta">Cape Clear Island · usually early July (2026: 3–4 July)</span></li>
-        <li><a href="https://westcorkislands.com/events/cape-clears-heritage-week-events/" target="_blank" rel="noopener">Heritage Week on Cape Clear (Seachtain na hOidhreachta)</a><span class="ev-meta">Cape Clear Island · usually mid-August (2026: 17–21 Aug)</span></li>
-        <li><a href="https://www.sientries.co.uk/event/the-cape-clear-island-races-2026" target="_blank" rel="noopener">Cape Clear Island Races (half marathon &amp; 10k)</a><span class="ev-meta">Cape Clear Island · late August (2026: 29 Aug, first year)</span></li>
-        <li><a href="https://capeclearstorytelling.com/" target="_blank" rel="noopener">Cape Clear International Storytelling Festival</a><span class="ev-meta">Cape Clear Island · usually early September (2026: 4–6 Sept)</span></li>
-      </ul>
-      <h4 class="ev-sub">Sherkin Island</h4>
-      <ul class="ev-dir">
-        <li><a href="https://sherkinisland.ie/festivals/" target="_blank" rel="noopener">Sherkin St Patrick&#x27;s Day Parade</a><span class="ev-meta">Jolly Roger, Sherkin · 17 March · <b>in calendar</b></span></li>
-        <li><a href="https://www.openear.ie/" target="_blank" rel="noopener">Open Ear Festival</a><span class="ev-meta">Sherkin North Shore · usually June bank holiday weekend (2026: 28–31 May)</span></li>
-        <li><a href="https://creativeplaceswci.ie/project/sherkin-island-community-exhibition-dancing-at-the-crossroads-and-the-islander-book-the-story-of-us/" target="_blank" rel="noopener">Community Art Exhibition &amp; Dancing at the Crossroads</a><span class="ev-meta">Sherkin Island · usually June (2026: from 5 June; dancing 28 June)</span></li>
-        <li><a href="https://sherkinisland.ie/events-2/" target="_blank" rel="noopener">Sherkin art exhibitions</a><span class="ev-meta">Community Hall, Sherkin · weekly through the summer</span></li>
-        <li><a href="https://westcorkislands.com/events/sherkin-do-run-run/" target="_blank" rel="noopener">Sherkin Do Run Run (4–8 km fun run)</a><span class="ev-meta">Sherkin Island · usually August (2026: 8 Aug)</span></li>
-        <li><a href="https://westcorkislands.com/events/sherkin-island-dog-show/" target="_blank" rel="noopener">Sherkin Beach Dog Show &amp; Barking Mad Art Exhibition</a><span class="ev-meta">Cow Strand, Sherkin · usually September (2026: 19 Sept)</span></li>
-        <li><a href="https://www.swimpro.ie/events/baltimore-wet-weekend-sherkin-2k-2026" target="_blank" rel="noopener">Sherkin to Baltimore 2k swim</a><span class="ev-meta">Sherkin pier to Baltimore · usually late September (2026: 26 Sept)</span></li>
-      </ul>
-    </div>
-    <div class="ev-group reveal">
-      <h3>Markets</h3>
-      <p class="muted">Weekly &amp; monthly markets in West Cork, Beara &amp; Kenmare — local food, crafts &amp; curios</p>
-      <ul class="ev-dir">
-        <li><a href="https://iomst.ie/markets/kenmare-market/" target="_blank" rel="noopener">Kenmare Market</a><span class="ev-meta">The Square, Kenmare · every Wednesday, 9am–5pm · <b>in calendar</b></span></li>
-        <li><a href="https://www.discoverireland.ie/cork/kinsale-farmers-market" target="_blank" rel="noopener">Kinsale Farmers Market</a><span class="ev-meta">Short Quay, Kinsale · every Wednesday, 9:30am–2:30pm · <b>in calendar</b></span></li>
-        <li><a href="https://irishfoodie.ie/events/ballydehob-pop-up-shop/" target="_blank" rel="noopener">Ballydehob Pop-Up Market at Levis&#x27;</a><span class="ev-meta">Levis&#x27; Corner House, Ballydehob · every Wednesday, 9:30am–12:30pm · <b>in calendar</b></span></li>
-        <li><a href="https://thefamilyedit.ie/listing/dunmanway-farmers-market-cork/" target="_blank" rel="noopener">Dunmanway Farmers Market</a><span class="ev-meta">Market Square, Dunmanway · every Thursday, 10am–2pm · <b>in calendar</b></span></li>
-        <li><a href="https://www.discoverireland.ie/cork/castletownbere-market" target="_blank" rel="noopener">Castletownbere Market</a><span class="ev-meta">The Square, Castletownbere · 1st Thursday of the month (most Thursdays in summer), 9:30am–1:30pm · <b>in calendar</b></span></li>
-        <li><a href="https://www.bantry.ie/things-to-do/bantry-market/" target="_blank" rel="noopener">Bantry Market</a><span class="ev-meta">Wolfe Tone Square, Bantry · every Friday, 9:30am–3pm (biggest on the 1st Friday) · <b>in calendar</b></span></li>
-        <li><a href="https://www.discoverireland.ie/cork/clonakilty-farmers-market" target="_blank" rel="noopener">Clonakilty Farmers Market</a><span class="ev-meta">Emmet Square, Clonakilty · every Friday, 9am–2pm · <b>in calendar</b></span></li>
-        <li><a href="https://www.discoverireland.ie/cork/skibbereen-farmers-market" target="_blank" rel="noopener">Skibbereen Farmers Market</a><span class="ev-meta">The Fairfield, Skibbereen · every Saturday, 9:30am–1:30pm · <b>in calendar</b></span></li>
-        <li><a href="https://www.discoverireland.ie/cork/rosscarbery-farmers-market" target="_blank" rel="noopener">Rosscarbery Farmers Market</a><span class="ev-meta">The Square, Rosscarbery · every Saturday morning · <b>in calendar</b></span></li>
-        <li><a href="https://www.discoverireland.ie/cork/bandon-farmers-market" target="_blank" rel="noopener">Bandon Farmers Market</a><span class="ev-meta">Old Market Garden, Bandon · every Saturday, 9:30am–1:30pm · <b>in calendar</b></span></li>
-        <li><a href="https://westcorkpeople.ie/health-lifestyle/food-drinks/baltimore-aims-to-increase-local-access-to-fresh-food-with-community-market/" target="_blank" rel="noopener">Baltimore Community Market</a><span class="ev-meta">Community Hall, Baltimore · every Sunday, 11am–1pm · <b>in calendar</b></span></li>
-        <li><a href="https://www.schullmarket.ie/" target="_blank" rel="noopener">Schull Country Market</a><span class="ev-meta">Pier Road, Schull · Sundays, Easter – end of September, 10am–2pm · <b>in calendar</b></span></li>
-      </ul>
-    </div>
-    <div class="ev-group reveal">
-      <h3>Parkrun</h3>
-      <p class="muted">Free, timed 5k run, jog or walk every Saturday at 9:30am. Register once at parkrun.ie and bring your barcode.</p>
-      <ul class="ev-dir">
-        <li><a href="https://www.parkrun.ie/glengarriff/" target="_blank" rel="noopener">Glengarriff parkrun</a><span class="ev-meta">Glengarriff Nature Reserve, a few minutes from us · Saturdays 9:30am · <b>in calendar</b></span></li>
-        <li><a href="https://www.parkrun.ie/bereisland/" target="_blank" rel="noopener">Bere Island parkrun</a><span class="ev-meta">GAA pitch, Rerrin · Saturdays 9:30am · <b>in calendar</b></span></li>
-        <li><a href="https://www.parkrun.ie/castlehaven/" target="_blank" rel="noopener">Castlehaven parkrun</a><span class="ev-meta">Rineen Woods, near Union Hall &amp; Skibbereen · Saturdays 9:30am · <b>in calendar</b></span></li>
-        <li><a href="https://www.parkrun.ie/clonakilty/" target="_blank" rel="noopener">Clonakilty parkrun</a><span class="ev-meta">The Show Grounds, Clonakilty · Saturdays 9:30am · <b>in calendar</b></span></li>
-        <li><a href="https://www.parkrun.ie/dromleenalawn-juniors/" target="_blank" rel="noopener">Dromleena Lawn junior parkrun (2k, ages 4–14)</a><span class="ev-meta">Dunmanway · Sundays 9:30am · no runs since 30 Aug 2026, check its page</span></li>
-      </ul>
-    </div>
-    <div class="ev-group reveal">
-      <h3>Kenmare</h3>
-      <p class="muted">Over the Caha Pass in Co. Kerry, about 40 minutes away</p>
-      <ul class="ev-dir">
-        <li><a href="https://www.kenmare.ie/whats-on" target="_blank" rel="noopener">Well Well Well Festival</a><span class="ev-meta">Kenmare · usually February · <b>in calendar</b></span></li>
-        <li><a href="https://www.kenmare.ie/whats-on" target="_blank" rel="noopener">Kenmare St Patrick&#x27;s Day Parade</a><span class="ev-meta">Kenmare · usually 17 March</span></li>
-        <li><a href="https://ringofbearacyclekenmare.com/" target="_blank" rel="noopener">Ring of Beara Cycle</a><span class="ev-meta">Kenmare · usually late May · <b>in calendar</b></span></li>
-        <li><a href="https://www.lansdownekenmare.com/post/the-story-of-kenmare-fair-day" target="_blank" rel="noopener">Kenmare Fair Day</a><span class="ev-meta">Kenmare · usually 15 August · <b>in calendar</b></span></li>
-        <li><a href="https://www.kenmare.ie/whats-on-1/halloween-samhain-festival" target="_blank" rel="noopener">Kenmare Samhain Festival</a><span class="ev-meta">Kenmare · usually late October · <b>in calendar</b></span></li>
-        <li><a href="https://www.designkenmare.com/" target="_blank" rel="noopener">Design Kenmare</a><span class="ev-meta">Kenmare · usually November · <b>in calendar</b></span></li>
-        <li><a href="https://www.kenmare.ie/whats-on-1/christmas-in-kenmare" target="_blank" rel="noopener">Christmas in Kenmare</a><span class="ev-meta">Kenmare · usually late November – December</span></li>
-      </ul>
-    </div>
-    </div>
+{% for e in sg.events %}        <li><a href="{{ e.url | xml_escape }}" target="_blank" rel="noopener">{{ e.name | xml_escape }}</a><span class="ev-meta">{{ e.place | xml_escape }} · {{ e.when | xml_escape }}{% if e.in_calendar %} · <b>in calendar</b>{% endif %}</span></li>
+{% endfor %}      </ul>
+{% endfor %}    </div>
+{% endfor %}    </div>
     <p class="muted" id="ev-dir-empty" hidden>No matches.</p>
   </div>
 </section>
@@ -643,22 +387,5 @@ Promise.all([fetch('events.json',{cache:'no-store'}).then(function(r){return r.j
 }).catch(function(){document.getElementById('ev-mlist').innerHTML='<li class="muted">Events could not be loaded right now.</li>';});
 })();
 </script>
-<footer class="footer">
-  <div class="wrap">
-    <a class="logo footer__logo" href="index.html"><span class="brand" lang="ga">An Tigín</span><small>Glengarriff · Co. Cork</small></a>
-    <p class="footer__big">Unplug &amp;<br>unwind.</p>
-    <div class="footer__grid">
-      <div>
-        <h3>Book direct</h3>
-        <p style="max-width:34ch;color:#b9b2aa">Call or email Geri &amp; Shane to book your stay at An Tigín, or book online through Airbnb.</p>
-        <div class="btn-row" style="margin-top:16px"><a class="btn btn--white" href="tel:+353838128308">Call 00353 8381 28308</a><a class="btn btn--ghost" href="https://airbnb.com/h/an-tigin" target="_blank" rel="noopener">Airbnb <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
-      </div>
-      <div><h3>Explore</h3><a href="about.html">The Cabin</a><a href="gallery.html">Gallery</a><a href="calendar.html">Availability</a><a href="walks.html">Local walks</a><a href="events.html">Events</a><a href="activities.html">Activities</a></div>
-      <div><h3>Contact</h3><a href="tel:+353838128308">00353 8381 28308</a><a href="mailto:an.tigin.glengarriff@gmail.com">an.tigin.glengarriff@gmail.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Glengarriff%2C+Co.+Cork" target="_blank" rel="noopener">Glengarriff, Co. Cork</a></div>
-    </div>
-    <div class="footer__base"><span>&copy; 2026 An Tigín Glengarriff. All rights reserved.</span><span>Adults-only off-grid retreat on the Wild Atlantic Way</span></div>
-  </div>
-</footer>
+{% include footer.html %}
 <script src="assets/site.js" defer></script>
-</body>
-</html>

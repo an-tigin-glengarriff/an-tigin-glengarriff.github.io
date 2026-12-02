@@ -1,10 +1,11 @@
+// Pages are built by Jekyll: run with SITE_DIR=<built _site folder> to test the built HTML.
 var assert = require('assert');
 var fs = require('fs');
 var path = require('path');
 
 var tbc = JSON.parse(fs.readFileSync(path.join(__dirname, '../events-tbc.json'), 'utf8'));
 var events = JSON.parse(fs.readFileSync(path.join(__dirname, '../events.json'), 'utf8'));
-var html = fs.readFileSync(path.join(__dirname, '../events.html'), 'utf8');
+var html = fs.readFileSync(path.join(process.env.SITE_DIR || path.join(__dirname, '..'), 'events.html'), 'utf8');
 
 var scare = tbc.events.filter(function (e) { return e.name === 'Leap Scarecrow Festival'; });
 assert.strictEqual(scare.length, 1);

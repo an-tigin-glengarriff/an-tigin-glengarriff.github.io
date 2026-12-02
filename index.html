@@ -1,64 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="canonical" href="https://an-tigin.ie/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="An Tigín Glengarriff">
-<meta property="og:title" content="An Tigín Glengarriff · Unplug & Unwind at your off-grid escape">
-<meta property="og:description" content="A warm and cosy off-grid cabin between the mountains and the sea, 3km from Glengarriff on the Wild Atlantic Way.">
-<meta property="og:url" content="https://an-tigin.ie/">
-<meta property="og:image" content="https://an-tigin.ie/files/gallery/opt/og-kayaking-1200x630.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Calm water and mountains at dawn near An Tigín, Glengarriff">
-<meta property="og:locale" content="en_IE">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="An Tigín Glengarriff · Unplug & Unwind at your off-grid escape">
-<meta name="twitter:description" content="A warm and cosy off-grid cabin between the mountains and the sea, 3km from Glengarriff on the Wild Atlantic Way.">
-<meta name="twitter:image" content="https://an-tigin.ie/files/gallery/opt/og-kayaking-1200x630.jpg">
-<meta name="twitter:image:alt" content="Calm water and mountains at dawn near An Tigín, Glengarriff">
-<title>An Tigín Glengarriff · Unplug & Unwind at your off-grid escape</title>
-<meta name="description" content="A warm and cosy off-grid cabin between the mountains and the sea, 3km from Glengarriff on the Wild Atlantic Way.">
-<link rel="preload" href="assets/fonts/rs-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/uncial-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#094730">
-<link rel="preload" as="image" type="image/webp" imagesrcset="files/gallery/opt/kayaking-2024d-640.webp 640w, files/gallery/opt/kayaking-2024d-960.webp 960w, files/gallery/opt/kayaking-2024d-1280.webp 1280w, files/gallery/opt/kayaking-2024d-1600.webp 1600w, files/gallery/opt/kayaking-2024d-1920.webp 1920w" imagesizes="max(100vw,100vh)" fetchpriority="high">
-<link rel="stylesheet" href="assets/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LodgingBusiness","@id":"https://an-tigin.ie/#cabin","name":"An Tigín Glengarriff","url":"https://an-tigin.ie/","description":"A warm and cosy off-grid cabin between the mountains and the sea, 3km from Glengarriff on the Wild Atlantic Way. Adults-only: no children or pets.","image":["https://an-tigin.ie/files/gallery/opt/og-kayaking-1200x630.jpg"],"telephone":"+353838128308","email":"an.tigin.glengarriff@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Glengarriff","addressRegion":"Co. Cork","addressCountry":"IE"},"areaServed":"Glengarriff, Bantry Bay and the Beara Peninsula, West Cork","petsAllowed":false,"occupancy":{"@type":"QuantitativeValue","maxValue":2,"unitText":"guests"},"numberOfRooms":1,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Wood-fired barrel sauna","value":true},{"@type":"LocationFeatureSpecification","name":"4G/5G mobile coverage","value":true},{"@type":"LocationFeatureSpecification","name":"Wi-Fi","value":false}],"sameAs":["https://airbnb.com/h/an-tigin"]},{"@type":"WebSite","@id":"https://an-tigin.ie/#website","url":"https://an-tigin.ie/","name":"An Tigín Glengarriff","publisher":{"@id":"https://an-tigin.ie/#cabin"},"inLanguage":"en-IE"}]}</script>
-</head>
-<body>
-<header class="header">
-  <div class="wrap">
-    <a class="logo" href="index.html"><span class="brand" lang="ga">An Tigín</span><small>Glengarriff · Co. Cork</small></a>
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><b>Menu</b><span></span></button>
-    <nav class="nav"><a href="index.html" aria-current="page">Home</a><a href="about.html">The Cabin</a><a href="events.html">Events</a><a href="eat.html">Eat</a><div class="nav-group"><a class="nav-parent" href="activities.html" aria-haspopup="true">Activities<span class="caret" aria-hidden="true"></span></a><div class="nav-sub" aria-label="Activities menu"><a href="activities.html">Activities</a><a href="walks.html">Walks</a></div></div><a href="gallery.html">Gallery</a><a href="calendar.html">Availability</a><a href="contact.html">Contact</a><a class="btn btn--dark" href="https://airbnb.com/h/an-tigin" target="_blank" rel="noopener">Book your stay</a></nav>
-  </div>
-</header>
+---
+layout: default
+data: home
+---
+{% assign d = site.data.home %}{% assign s = site.data.site %}
+{% include header.html %}
 
 <main>
 <section class="hero">
-  <picture><source type="image/webp" srcset="files/gallery/opt/kayaking-2024d-640.webp 640w, files/gallery/opt/kayaking-2024d-960.webp 960w, files/gallery/opt/kayaking-2024d-1280.webp 1280w, files/gallery/opt/kayaking-2024d-1600.webp 1600w, files/gallery/opt/kayaking-2024d-1920.webp 1920w" sizes="max(100vw,100vh)"><img class="hero__img" src="files/gallery/kayaking-2024d.jpg" width="3056" height="3056" alt="Kayaking on the calm water near An Tigín" fetchpriority="high" decoding="async"></picture>
+  {% include picture.html src=d.hero.image alt=d.hero.image_alt class="hero__img" sizes="max(100vw,100vh)" mode="hero" %}
   <div class="wrap">
-    <span class="eyebrow" style="color:rgba(245,244,239,.8)">Off-grid cabin<br>Wild Atlantic Way</span>
-    <h1>Unplug &amp; unwind between the <span class="nowrap">mountains and the sea.</span></h1>
-    <p>A warm and cosy off-grid cabin, just 3km from the picturesque village of Glengarriff.</p>
-    <div class="btn-row" style="margin-top:28px"><a class="btn btn--white" href="calendar.html">Check availability <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a><a class="btn btn--ghost" href="https://airbnb.com/h/an-tigin" target="_blank" rel="noopener">Book on Airbnb</a></div>
-    <div class="hero__meta"><div><b>★ 5.0</b>100 Airbnb reviews</div><div><b>Superhost</b>Guest Favourite</div><div><b>2 guests</b>1 king bed · 1 bath</div></div>
+    <span class="eyebrow" style="color:rgba(245,244,239,.8)">{{ d.hero.eyebrow | xml_escape | newline_to_br | strip_newlines | replace: "<br />", "<br>" }}</span>
+    <h1>{{ d.hero.headline | xml_escape }} <span class="nowrap">{{ d.hero.headline_end | xml_escape }}</span></h1>
+    <p>{{ d.hero.text | xml_escape }}</p>
+    <div class="btn-row" style="margin-top:28px"><a class="btn btn--white" href="calendar.html">Check availability <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a><a class="btn btn--ghost" href="{{ s.airbnb_url }}" target="_blank" rel="noopener">Book on Airbnb</a></div>
+    <div class="hero__meta"><div><b>★ {{ s.airbnb_stats.rating }}</b>{{ s.airbnb_stats.reviews }} Airbnb reviews</div><div><b>Superhost</b>Guest Favourite</div><div><b>2 guests</b>1 king bed · 1 bath</div></div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap intro reveal">
-    <h2>An idyllic escape from the hustle and bustle of everyday life.</h2>
+    <h2>{{ d.intro.heading | xml_escape }}</h2>
     <div>
-      <p class="lead">Swim in the calm waters, explore the stunning landscapes, or simply curl up with a good book by the fire.</p>
-      <p class="muted">An Tigín provides the perfect setting to unplug and recharge your mind and body.</p>
+      <p class="lead">{{ d.intro.lead | xml_escape }}</p>
+      <p class="muted">{{ d.intro.text | xml_escape }}</p>
       <a class="btn btn--line" href="about.html">About the cabin <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
     </div>
   </div>
@@ -66,31 +30,31 @@
 
 <section class="section bg-sand" style="padding-top:clamp(56px,7vw,110px)">
   <div class="wrap">
-    <div class="rail-head"><div><span class="eyebrow">Life at An Tigín</span><h2>A little cabin, a big landscape.</h2></div>
+    <div class="rail-head"><div><span class="eyebrow">{{ d.rail.eyebrow | xml_escape }}</span><h2>{{ d.rail.heading | xml_escape }}</h2></div>
       <div class="rail-ctrl"><button data-rail="rail1" data-dir="prev" aria-label="Previous">&larr;</button><button data-rail="rail1" data-dir="next" aria-label="Next">&rarr;</button></div></div>
-    <div class="rail" id="rail1"><a class="card" href="gallery.html"><div class="card__img"><img src="files/gallery/opt/thumbs/barrel-sauna-by-the-water.webp" width="640" height="480" alt="The sauna" loading="lazy"></div><h3>The sauna</h3><p>A wood-fired barrel sauna right by the water.</p></a><a class="card" href="gallery.html"><div class="card__img"><img src="files/gallery/opt/thumbs/view-from-tigin.webp" width="640" height="640" alt="The view" loading="lazy"></div><h3>The view</h3><p>Mountains and the sea from your doorstep.</p></a><a class="card" href="gallery.html"><div class="card__img"><img src="files/gallery/opt/thumbs/fire-at-night.webp" width="480" height="640" alt="Evenings" loading="lazy"></div><h3>Evenings</h3><p>Fire-lit nights under dark West Cork skies.</p></a><a class="card" href="gallery.html"><div class="card__img"><img src="files/gallery/opt/thumbs/bed.webp" width="640" height="640" alt="The bedroom" loading="lazy"></div><h3>The bedroom</h3><p>One king-size bed, warm and cosy.</p></a><a class="card" href="gallery.html"><div class="card__img"><img src="files/gallery/opt/thumbs/kayaking-2024b.webp" width="640" height="640" alt="The bay" loading="lazy"></div><h3>The bay</h3><p>Calm water for a swim, or a guided kayak trip.</p></a><a class="card" href="gallery.html"><div class="card__img"><img src="files/gallery/opt/thumbs/sea-eagle.webp" width="288" height="640" alt="Wildlife" loading="lazy"></div><h3>Wildlife</h3><p>Sea eagles, herons and dolphins in the bay.</p></a><a class="card" href="gallery.html"><div class="card__img"><img src="files/gallery/opt/thumbs/glengarriff-woods1.webp" width="640" height="592" alt="The woods" loading="lazy"></div><h3>The woods</h3><p>Glengarriff Nature Reserve, minutes away.</p></a></div>
+    <div class="rail" id="rail1">{% for c in d.rail.cards %}<a class="card" href="gallery.html"><div class="card__img">{% include thumb.html src=c.image alt=c.alt %}</div><h3>{{ c.title | xml_escape }}</h3><p>{{ c.text | xml_escape }}</p></a>{% endfor %}</div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap split">
-    <div class="rounded ratio-45 reveal"><picture><source type="image/webp" srcset="files/gallery/opt/sauna-interior-wide-lake-view-640.webp 640w, files/gallery/opt/sauna-interior-wide-lake-view-960.webp 960w, files/gallery/opt/sauna-interior-wide-lake-view-1200.webp 1200w" sizes="(min-width:900px) 40vw, 100vw"><img class="img-cover" src="files/gallery/sauna-interior-wide-lake-view.jpg" width="1200" height="1600" alt="Inside the sauna, looking out over the water" loading="lazy" decoding="async"></picture></div>
+    <div class="rounded ratio-45 reveal">{% include picture.html src=d.simple.image alt=d.simple.image_alt class="img-cover" sizes="(min-width:900px) 40vw, 100vw" mode="lazy" %}</div>
     <div class="reveal">
-      <span class="eyebrow">Living simply</span>
-      <h2>Eco-friendly glamping, like no other.</h2>
-      <p class="lead">There's no mains electricity or Wi-Fi at An Tigín. Instead, you'll find everything you need to slow right down.</p>
-      <div class="features features--2"><div class="feature reveal"><div class="dot bg-spring"></div><h3>Off-grid, not roughing it</h3><p>4G/5G coverage, LED lighting, a power bank and a place to charge your devices.</p></div><div class="feature reveal"><div class="dot bg-summer"></div><h3>Sauna &amp; sea</h3><p>Warm up in the sauna, then cool off with a calming swim in the bay.</p></div><div class="feature reveal"><div class="dot bg-autumn"></div><h3>Pure well water</h3><p>Drawn from our own well, bored 360 feet into the rock.</p></div><div class="feature reveal"><div class="dot bg-winter"></div><h3>Simple comforts</h3><p>Hot water for showering, a single-ring gas cooker and a composting toilet.</p></div></div>
+      <span class="eyebrow">{{ d.simple.eyebrow | xml_escape }}</span>
+      <h2>{{ d.simple.heading | xml_escape }}</h2>
+      <p class="lead">{{ d.simple.lead | xml_escape }}</p>
+      <div class="features features--2">{% assign dots = "bg-spring,bg-summer,bg-autumn,bg-winter" | split: "," %}{% for f in d.simple.features %}{% assign di = forloop.index0 | modulo: 4 %}<div class="feature reveal"><div class="dot {{ dots[di] }}"></div><h3>{{ f.title | xml_escape }}</h3><p>{{ f.text | xml_escape }}</p></div>{% endfor %}</div>
     </div>
   </div>
 </section>
 
 <section class="section bg-dark">
   <div class="wrap">
-    <div class="intro" style="margin-bottom:var(--xl)"><h2>Loved by our guests.</h2><p class="muted" style="margin:0">Airbnb Guest Favourite, with 3 years of hosting.</p></div>
+    <div class="intro" style="margin-bottom:var(--xl)"><h2>{{ d.guests.heading | xml_escape }}</h2><p class="muted" style="margin:0">Airbnb Guest Favourite, with {{ s.airbnb_stats.years_hosting }} years of hosting.</p></div>
     <div class="stats">
-      <div class="stat reveal"><b class="c-autumn">★ 5.0</b>from 100 guest reviews on Airbnb</div>
+      <div class="stat reveal"><b class="c-autumn">★ {{ s.airbnb_stats.rating }}</b>from {{ s.airbnb_stats.reviews }} guest reviews on Airbnb</div>
       <div class="stat reveal"><b class="c-summer">Superhost</b>Airbnb Guest Favourite</div>
-      <div class="stat reveal"><b class="c-spring">3 km</b>to Glengarriff village, shops, pubs &amp; buses</div>
+      <div class="stat reveal"><b class="c-spring">{{ d.guests.distance | xml_escape }}</b>{{ d.guests.distance_text | xml_escape }}</div>
     </div>
   </div>
 </section>
@@ -98,10 +62,10 @@
 <section class="section">
   <div class="wrap narrow">
     <div class="reveal">
-      <span class="eyebrow">Getting here</span>
-      <h2>Tranquil, but never too far.</h2>
-      <p>Glengarriff has shops, restaurants, hotels, a pizzeria, a pharmacy and some very inviting pubs, with bus links to Cork City and Killarney. Bantry is 21km away and Cork Airport 85km.</p>
-      <p class="muted">We'd recommend having your own transport so you can explore at your own pace.</p>
+      <span class="eyebrow">{{ d.getting_here.eyebrow | xml_escape }}</span>
+      <h2>{{ d.getting_here.heading | xml_escape }}</h2>
+      <p>{{ d.getting_here.text | xml_escape }}</p>
+      <p class="muted">{{ d.getting_here.text2 | xml_escape }}</p>
       <div class="notice" style="margin-top:28px"><div><b>Adults-only retreat.</b> We're unable to accommodate children or pets. Thanks for your understanding.</div></div>
     </div>
   </div>
@@ -109,28 +73,11 @@
 
 <section class="section bg-sand band">
   <div class="wrap reveal">
-    <span class="eyebrow">Book direct with Geri &amp; Shane</span>
-    <h2>Ready to unplug?</h2>
+    <span class="eyebrow">{{ d.closing.eyebrow | xml_escape }}</span>
+    <h2>{{ d.closing.heading | xml_escape }}</h2>
     <div class="btn-row" style="justify-content:center"><a class="btn btn--dark" href="calendar.html">Check availability <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a><a class="btn btn--white" href="contact.html" style="border-color:rgba(39,34,32,.2)">Contact us</a></div>
   </div>
 </section>
 </main>
-<footer class="footer">
-  <div class="wrap">
-    <a class="logo footer__logo" href="index.html"><span class="brand" lang="ga">An Tigín</span><small>Glengarriff · Co. Cork</small></a>
-    <p class="footer__big">Unplug &amp;<br>unwind.</p>
-    <div class="footer__grid">
-      <div>
-        <h3>Book direct</h3>
-        <p style="max-width:34ch;color:#b9b2aa">Call or email Geri &amp; Shane to book your stay at An Tigín, or book online through Airbnb.</p>
-        <div class="btn-row" style="margin-top:16px"><a class="btn btn--white" href="tel:+353838128308">Call 00353 8381 28308</a><a class="btn btn--ghost" href="https://airbnb.com/h/an-tigin" target="_blank" rel="noopener">Airbnb <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
-      </div>
-      <div><h3>Explore</h3><a href="about.html">The Cabin</a><a href="gallery.html">Gallery</a><a href="calendar.html">Availability</a><a href="walks.html">Local walks</a><a href="events.html">Events</a><a href="activities.html">Activities</a></div>
-      <div><h3>Contact</h3><a href="tel:+353838128308">00353 8381 28308</a><a href="mailto:an.tigin.glengarriff@gmail.com">an.tigin.glengarriff@gmail.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Glengarriff%2C+Co.+Cork" target="_blank" rel="noopener">Glengarriff, Co. Cork</a></div>
-    </div>
-    <div class="footer__base"><span>&copy; 2026 An Tigín Glengarriff. All rights reserved.</span><span>Adults-only off-grid retreat on the Wild Atlantic Way</span></div>
-  </div>
-</footer>
+{% include footer.html %}
 <script src="assets/site.js" defer></script>
-</body>
-</html>

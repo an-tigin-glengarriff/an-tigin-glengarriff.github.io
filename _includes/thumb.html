@@ -1,0 +1,4 @@
+{%- assign pp = include.src -%}{%- assign c1 = pp | slice: 0 -%}{%- if c1 == "/" -%}{%- assign pp = pp | slice: 1, 1000 -%}{%- endif -%}
+{%- assign pm = site.data.images[pp] -%}
+{%- if pm.thumb -%}<img src="{{ pm.thumb.src }}" width="{{ pm.thumb.w }}" height="{{ pm.thumb.h }}" alt="{{ include.alt | xml_escape }}" loading="lazy">
+{%- else -%}<img src="{{ pp }}" alt="{{ include.alt | xml_escape }}" loading="lazy">{%- endif -%}

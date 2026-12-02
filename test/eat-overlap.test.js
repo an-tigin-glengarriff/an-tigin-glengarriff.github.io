@@ -1,3 +1,4 @@
+// Pages are built by Jekyll: run with SITE_DIR=<built _site folder> to test the built HTML.
 var assert = require('assert');
 var fs = require('fs');
 var path = require('path');
@@ -60,7 +61,7 @@ function groupOf(groups, name) {
   return found;
 }
 
-var html = fs.readFileSync(path.join(__dirname, '../eat.html'), 'utf8');
+var html = fs.readFileSync(path.join(process.env.SITE_DIR || path.join(__dirname, '..'), 'eat.html'), 'utf8');
 var start = html.indexOf('var pins=');
 var end = html.indexOf('];', start);
 assert.ok(start > 0 && end > start, 'pins array not found');
