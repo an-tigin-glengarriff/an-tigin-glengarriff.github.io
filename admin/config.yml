@@ -3,7 +3,7 @@ backend:
   repo: an-tigin-glengarriff/an-tigin-glengarriff.github.io
   branch: main
   base_url: https://api.netlify.com
-  site_domain: an-tigin-glengarriff.netlify.app
+  site_domain: an-tigin.ie
 
 media_folder: files/gallery
 public_folder: /files/gallery
