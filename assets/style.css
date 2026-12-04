@@ -185,6 +185,7 @@ p{margin:0 0 var(--m)}
 .footer__grid a{display:block;text-decoration:none;padding:4px 0}
 .footer__grid a:hover{text-decoration:underline}
 .footer__base{margin-top:var(--xxl);display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--m);color:var(--grey);font-size:.85rem}
+.footer__reg{flex-basis:100%}
 @media (max-width:760px){.footer__grid{grid-template-columns:1fr}}
 
 /* preview banner */
