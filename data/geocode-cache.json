@@ -390,6 +390,12 @@
     "matched": "The Lansdowne, Kenmare",
     "precision": "place"
   },
+  "The Maritime Hotel, The Quay, Bantry": {
+    "lat": 51.680082,
+    "lng": -9.45724,
+    "matched": "The Maritime Hotel, The Quay, Bantry",
+    "precision": "place"
+  },
   "The Maritime Hotel, The Quay, Bantry, Co. Cork": {
     "lat": 51.680082,
     "lng": -9.45724,

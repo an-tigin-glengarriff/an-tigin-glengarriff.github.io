@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:02:41Z",
+  "updated": "2026-12-04T06:15:05Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -281,6 +281,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "The Invisible Load: The pressures you can't see",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "location": "Celtic Ross Hotel, Rosscarbery",
+      "description": "Source:",
+      "url": "https://www.eventbrite.ie/d/ireland--skibbereen/events/",
+      "type": "oneoff",
+      "lat": 51.576019,
+      "lng": -9.028768,
+      "geo_precision": "place"
+    },
+    {
       "name": "Mamma Mia - The Live Experience",
       "start": "2027-01-30",
       "end": "2027-01-30",
@@ -327,6 +339,18 @@
       "lat": 51.705737,
       "lng": -8.522982,
       "geo_precision": "town"
+    },
+    {
+      "name": "An Evening with Spirit & Rose O'Driscoll, Psychic Medium",
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "location": "The Maritime Hotel, The Quay, Bantry",
+      "description": "Source:",
+      "url": "https://www.eventbrite.ie/d/ireland--bantry/events/",
+      "type": "oneoff",
+      "lat": 51.680082,
+      "lng": -9.45724,
+      "geo_precision": "place"
     },
     {
       "name": "Bantry Goes Green – St Patrick's Festival",
