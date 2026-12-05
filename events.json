@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:26:35Z",
+  "updated": "2026-12-05T06:18:31Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -197,6 +197,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Christmas by Candlelight",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "location": "St Patrick's Church, Kenmare",
+      "description": "Source:",
+      "url": "https://www.eventbrite.ie/d/ireland--kenmare/events/",
+      "type": "oneoff",
+      "lat": 51.877067,
+      "lng": -9.58298,
+      "geo_precision": "place"
+    },
+    {
       "name": "Christmas in Kinsale: The Matinée",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -254,6 +266,18 @@
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Let's Talk Health Women's Wellness Breakfast",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "location": "The Brehon Hotel & Spa, Killarney",
+      "description": "Source:",
+      "url": "https://www.eventbrite.ie/d/ireland--kenmare/events/",
+      "type": "oneoff",
+      "lat": 52.059575,
+      "lng": -9.505322,
       "geo_precision": "town"
     },
     {

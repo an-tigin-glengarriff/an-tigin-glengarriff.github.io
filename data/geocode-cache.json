@@ -372,6 +372,18 @@
     "matched": "St Patrick's Church, Bandon",
     "precision": "place"
   },
+  "St Patrick's Church, Kenmare": {
+    "lat": 51.877067,
+    "lng": -9.58298,
+    "matched": "St Patrick's Church, Kenmare",
+    "precision": "place"
+  },
+  "The Brehon Hotel & Spa, Killarney": {
+    "lat": 52.059575,
+    "lng": -9.505322,
+    "matched": "Killarney",
+    "precision": "town"
+  },
   "The Fairfield, Bridge Street, Skibbereen": {
     "lat": 51.549199,
     "lng": -9.268946,
