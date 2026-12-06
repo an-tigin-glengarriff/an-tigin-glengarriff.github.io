@@ -108,6 +108,12 @@
     "matched": "Carnegie Arts Centre, Kenmare",
     "precision": "place"
   },
+  "Carnegie Arts Centre, Shelbourne Street, Kenmare": {
+    "lat": 51.879086,
+    "lng": -9.580588,
+    "matched": "Carnegie Arts Centre, Shelbourne Street, Kenmare",
+    "precision": "place"
+  },
   "Castletownbere, Beara": {
     "lat": 51.651416,
     "lng": -9.910493,
