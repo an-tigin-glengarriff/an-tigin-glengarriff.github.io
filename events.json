@@ -1,33 +1,9 @@
 {
-  "updated": "2026-12-06T06:21:25Z",
+  "updated": "2026-12-07T03:34:38Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Éigse Dhiarmuid Uí Shúilleabháin 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-07",
-      "location": "Cúil Aodha and Baile Mhúirne, Gaeltacht Mhúscraí, Co. Cork",
-      "description": "Friday 4 December to Sunday 6 December 2026 in Cúil Aodha and Baile Mhúirne, Gaeltacht Mhúscraí. Official 2026 programme:\n\nFriday 4 December: reception 8:30pm, official opening 9:00pm, Áras Éamonn Mac Suibhne, Cúil Aodha, opened by Colm Mac Con Iomaire. End time is not stated.\n\nSaturday 5 December: memorial walk 9:30am, Barr an Chuma; workshops 10:00am–12:30pm at Ionad Cultúrtha an Dochtúir Ó Loingsigh and Coláiste Ghobnatan; youth session 12:30pm, Óstán Ghobnatan; lecture 2:00pm, Ionad Cultúrtha, by Cormac Ó hAodha; gala concert 8:00pm, Áras Éamonn Mac Suibhne. End times for the opening, lecture and gala are not stated. A 2026 online ticket link for the gala was not published on the programme post.\n\nSunday 6 December: Éigse Mass 11:00am, Séipéal Ghobnatan, Cúil Aodha, broadcast live on RTÉ Raidió na Gaeltachta; recital 12:00pm, Sean-Teampall Reilig Ghobnatan, Baile Bhuirne, with Hammy Hamilton and the Ora Quartet. End times are not stated.",
-      "url": "https://www.eigse.ie/eigse-dhiarmuid-ui-shuilleabhain-2026-postaer-agus-clar-na-bliana-seolta/",
-      "type": "oneoff",
-      "lat": 51.92817,
-      "lng": -9.21821,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Liam Ó Maonlaí",
-      "start": "2026-12-06",
-      "end": "2026-12-07",
-      "location": "Connolly's of Leap, Main Street, Kilmacabea, Leap, County Cork, P81 AK20",
-      "description": "Sunday 6 December 2026 at Connolly's of Leap. A solo concert by Liam Ó Maonlaí. Doors at 7:00pm. Tickets €27.50 plus booking fee (€29 as listed on the venue page). Show start time after doors is not stated on the event page.",
-      "url": "https://connollysofleap.com/ticket/liam-o-maonlai-sunday-6th-december-2026/",
-      "type": "oneoff",
-      "lat": 51.581063,
-      "lng": -9.143339,
-      "geo_precision": "town"
-    },
     {
       "name": "Stars of Irish Country Christmas Concert",
       "start": "2026-12-08",
@@ -788,7 +764,7 @@
       "name": "Baltimore Community Market",
       "rule": "every Sunday",
       "times": "11am–1pm",
-      "next": "2026-12-06",
+      "next": "2026-12-13",
       "months": [
         1,
         2,
