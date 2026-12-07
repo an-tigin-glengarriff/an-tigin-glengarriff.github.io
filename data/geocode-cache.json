@@ -156,6 +156,12 @@
     "matched": "Baltimore",
     "precision": "town"
   },
+  "Connolly's of Leap, Leap, Co. Cork": {
+    "lat": 51.581007,
+    "lng": -9.143788,
+    "matched": "Connolly's of Leap, Leap, Co. Cork",
+    "precision": "place"
+  },
   "Connolly's of Leap, Main Street, Kilmacabea, Leap, County Cork, P81 AK20": {
     "lat": 51.581063,
     "lng": -9.143339,
@@ -172,6 +178,12 @@
     "lat": 51.92817,
     "lng": -9.21821,
     "matched": "Coolea",
+    "precision": "town"
+  },
+  "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork": {
+    "lat": 51.623216,
+    "lng": -8.891407,
+    "matched": "Clonakilty",
     "precision": "town"
   },
   "Eccles Hotel, Glengarriff": {
@@ -235,6 +247,12 @@
     "precision": "town"
   },
   "Levis' Corner House, Main Street, Ballydehob": {
+    "lat": 51.562193,
+    "lng": -9.460739,
+    "matched": "Ballydehob",
+    "precision": "town"
+  },
+  "Levis' Corner House, Main Street, Ballydehob, Co. Cork": {
     "lat": 51.562193,
     "lng": -9.460739,
     "matched": "Ballydehob",
