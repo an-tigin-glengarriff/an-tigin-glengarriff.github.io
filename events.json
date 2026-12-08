@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:08:00Z",
+  "updated": "2026-12-08T06:20:31Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -38,6 +38,18 @@
       "type": "oneoff",
       "lat": 51.879086,
       "lng": -9.580588,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Dunmanway Carol Singing",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "location": "Sports Hall, Dunmanway, Co. Cork",
+      "description": "Carol singing. Source:",
+      "url": "https://www.corkcoco.ie/en/events/christmas-events-in-cork-county-2026",
+      "type": "oneoff",
+      "lat": 51.724373,
+      "lng": -9.109717,
       "geo_precision": "place"
     },
     {
@@ -86,6 +98,30 @@
       "type": "oneoff",
       "lat": 51.680082,
       "lng": -9.45724,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Christmas Panto: Santa's Sooty Christmas (10am)",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "location": "Carnegie Arts Centre, Kenmare",
+      "description": "Children's Christmas panto, €8. Source:",
+      "url": "https://www.carnegieartskenmare.ie/events/",
+      "type": "oneoff",
+      "lat": 51.879086,
+      "lng": -9.580588,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Christmas Panto: Santa's Sooty Christmas (12pm)",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "location": "Carnegie Arts Centre, Kenmare",
+      "description": "Children's Christmas panto, €8. Source:",
+      "url": "https://www.carnegieartskenmare.ie/events/",
+      "type": "oneoff",
+      "lat": 51.879086,
+      "lng": -9.580588,
       "geo_precision": "place"
     },
     {
@@ -161,6 +197,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Glór Nollaig Neidin – A Christmas Celebration in Voice & Music (Kenmare)",
+      "start": "2026-12-12",
+      "end": "2026-12-14",
+      "location": "St Patrick's Church & Holy Cross, Kenmare",
+      "description": "Christmas celebration in voice and music, 12 and 13 December, 4:00pm. Source:",
+      "url": "https://www.kenmare.ie/whats-on-1/a-christmas-celebration-in-voice-music",
+      "type": "oneoff",
+      "lat": 51.879101,
+      "lng": -9.583952,
+      "geo_precision": "town"
+    },
+    {
       "name": "Lewis Doyle (Connolly's of Leap)",
       "start": "2026-12-12",
       "end": "2026-12-13",
@@ -194,6 +242,18 @@
       "type": "oneoff",
       "lat": 51.562193,
       "lng": -9.460739,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Ballingeary Christmas Craft Fair",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "location": "Ballingeary, Co. Cork",
+      "description": "Christmas craft fair. Source:",
+      "url": "https://www.corkcoco.ie/en/events/christmas-events-in-cork-county-2026",
+      "type": "oneoff",
+      "lat": 51.85045,
+      "lng": -9.23303,
       "geo_precision": "town"
     },
     {
@@ -389,6 +449,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Sound Waves Kinsale Wishes you a Swingin' Christmas",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "location": "Kinsale Community School, Kinsale, Co. Cork",
+      "description": "Acoustic Christmas songs performed by Sound Waves Kinsale. Source:",
+      "url": "https://www.eventbrite.ie/e/sound-waves-kinsale-wishes-you-a-swingin-christmas-tickets-2004700450011",
+      "type": "oneoff",
+      "lat": 51.704192,
+      "lng": -8.529788,
+      "geo_precision": "place"
+    },
+    {
       "name": "Ger Wolfe and The Ferns (Levis', Ballydehob)",
       "start": "2026-12-20",
       "end": "2026-12-21",
@@ -422,6 +494,30 @@
       "type": "oneoff",
       "lat": 51.581007,
       "lng": -9.143788,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Seanchoíche – Storytelling (Kenmare)",
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "location": "The Lansdowne, Kenmare",
+      "description": "Storytelling night. Source:",
+      "url": "https://www.lansdownekenmare.com/upcoming-event/seancho%C3%ADche-%7C-storytelling",
+      "type": "oneoff",
+      "lat": 51.879053,
+      "lng": -9.581521,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Carol Singing with The Wild Atlantic Play Youth Choir (Kenmare)",
+      "start": "2026-12-22",
+      "end": "2026-12-23",
+      "location": "The Lansdowne, Kenmare",
+      "description": "Carol singing with the Wild Atlantic Play youth choir. Source:",
+      "url": "https://www.lansdownekenmare.com/upcoming-event/childrens-carol-singing",
+      "type": "oneoff",
+      "lat": 51.879053,
+      "lng": -9.581521,
       "geo_precision": "place"
     },
     {
@@ -581,6 +677,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "New Year's Eve with Liam O'Maonlaí (Kenmare)",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "location": "The Lansdowne, Kenmare",
+      "description": "New Year's Eve performance by Liam O'Maonlaí. Source:",
+      "url": "https://www.lansdownekenmare.com/upcoming-event/liam-o'maonla%C3%AD",
+      "type": "oneoff",
+      "lat": 51.879053,
+      "lng": -9.581521,
+      "geo_precision": "place"
+    },
+    {
       "name": "New Year's Eve – The Animal Party (Leap)",
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -614,6 +722,18 @@
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "2027 Visioning Retreat Day (Kilcrohane)",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "location": "Kilcrohane, Co. Cork",
+      "description": "Half-day retreat: yoga, vision board, ritual and lunch. Source:",
+      "url": "https://www.eventbrite.com/e/2027-visioning-retreat-day-yoga-vision-board-ritual-lunch-registration-1999262008486",
+      "type": "oneoff",
+      "lat": 51.581054,
+      "lng": -9.703189,
       "geo_precision": "town"
     },
     {
@@ -689,6 +809,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Paddy Casey (Coachford)",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "location": "Paddy Mac's, Main Street, Coachford, Co. Cork, P12 T448",
+      "description": "Live music. Source:",
+      "url": "https://www.eventbrite.ie/e/paddy-casey-tickets-1990912553040",
+      "type": "oneoff",
+      "lat": 51.909189,
+      "lng": -8.787247,
+      "geo_precision": "place"
+    },
+    {
       "name": "Mamma Mia - The Live Experience",
       "start": "2027-01-30",
       "end": "2027-01-30",
@@ -737,6 +869,42 @@
       "geo_precision": "town"
     },
     {
+      "name": "Let Loose – Ireland's Ultimate Girlie Day Party (Bantry)",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "location": "Live by the Bay, The Maritime Hotel, The Quay, Bantry",
+      "description": "Day party. Doors 1:30pm, show 2:00pm. Source:",
+      "url": "https://blog.themaritime.ie/event/let-loose/",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "An Evening with John Coghlan, formerly of Status Quo (Kenmare)",
+      "start": "2027-02-13",
+      "end": "2027-02-14",
+      "location": "The Lansdowne, Kenmare",
+      "description": "An evening of stories and rock history. Doors 7pm. Source:",
+      "url": "https://www.lansdownekenmare.com/upcoming-event/an-evening-with-john-coghlan-formerly-of-status-quo",
+      "type": "oneoff",
+      "lat": 51.879053,
+      "lng": -9.581521,
+      "geo_precision": "place"
+    },
+    {
+      "name": "OFFSPRING (A Modern Frankenstein) (Skibbereen)",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "location": "Skibbereen Town Hall, The Square, Skibbereen, Co. Cork",
+      "description": "Dance-theatre by Emily Terndrup, presented by Uillinn: West Cork Arts Centre. Source:",
+      "url": "https://www.eventbrite.ie/e/offspring-a-modern-frankenstein-tickets-2005970106588",
+      "type": "oneoff",
+      "lat": 51.5493,
+      "lng": -9.265804,
+      "geo_precision": "place"
+    },
+    {
       "name": "The Lionel Richie Experience",
       "start": "2027-02-13",
       "end": "2027-02-13",
@@ -746,6 +914,18 @@
       "type": "oneoff",
       "lat": 51.633273,
       "lng": -8.699558,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Music at the Park: John Spillane",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "location": "Park Hotel Kenmare, Shelbourne Street, Kenmare",
+      "description": "Live music at Park Hotel Kenmare. Source:",
+      "url": "https://www.eventbrite.ie/e/music-at-the-park-john-spillane-tickets-2005918106053",
+      "type": "oneoff",
+      "lat": 51.877817,
+      "lng": -9.58048,
       "geo_precision": "place"
     },
     {
@@ -761,6 +941,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Comedy: Bad Teacher (Kenmare)",
+      "start": "2027-02-26",
+      "end": "2027-02-26",
+      "location": "Carnegie Arts Centre, Shelbourne Street, Kenmare",
+      "description": "Comedy with Julie Jay. Source:",
+      "url": "https://www.carnegieartskenmare.ie/events/",
+      "type": "oneoff",
+      "lat": 51.879086,
+      "lng": -9.580588,
+      "geo_precision": "place"
+    },
+    {
       "name": "Dave McCabe (The Zutons)",
       "start": "2027-02-26",
       "end": "2027-02-26",
@@ -771,6 +963,18 @@
       "lat": 51.705737,
       "lng": -8.522982,
       "geo_precision": "town"
+    },
+    {
+      "name": "Glory Days – The Ultimate Bruce Springsteen Tribute (Bantry)",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "location": "Westlodge Hotel, Bantry, Co. Cork",
+      "description": "Bruce Springsteen tribute concert. Source:",
+      "url": "https://www.eventbrite.ie/e/glory-days-the-ultimate-bruce-springsteen-tribute-tickets-2005967149744",
+      "type": "oneoff",
+      "lat": 51.672228,
+      "lng": -9.474958,
+      "geo_precision": "place"
     },
     {
       "name": "Niall McCabe (Connolly's of Leap)",
@@ -809,6 +1013,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "West Cork Rally",
+      "start": "2027-03-12",
+      "end": "2027-03-15",
+      "location": "Clonakilty, Co. Cork",
+      "description": "50th anniversary West Cork Rally, 12–14 March 2027, based in Clonakilty. Source:",
+      "url": "https://www.westcorkrally.com/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Bantry Goes Green – St Patrick's Festival",
       "start": "2027-03-13",
       "end": "2027-03-18",
@@ -818,6 +1034,18 @@
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Niamh Bury (Levis', Ballydehob)",
+      "start": "2027-03-13",
+      "end": "2027-03-14",
+      "location": "Levis' Corner House, Main Street, Ballydehob, Co. Cork",
+      "description": "Live event at Levis' Corner House, 8:00pm. Times/tickets:",
+      "url": "https://leviscornerhouse.com/events/niamh-bury/",
+      "type": "oneoff",
+      "lat": 51.562193,
+      "lng": -9.460739,
       "geo_precision": "town"
     },
     {
@@ -867,6 +1095,30 @@
       "lat": 51.562193,
       "lng": -9.460739,
       "geo_precision": "town"
+    },
+    {
+      "name": "Curtisy (Connolly's of Leap)",
+      "start": "2027-03-26",
+      "end": "2027-03-27",
+      "location": "Connolly's of Leap, Leap, Co. Cork",
+      "description": "Live event at Connolly's of Leap. Doors 7:30pm. Times/tickets:",
+      "url": "https://connollysofleap.com/ticket/curtisy-friday-26th-march-2027/",
+      "type": "oneoff",
+      "lat": 51.581007,
+      "lng": -9.143788,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Seckou Keita (Connolly's of Leap)",
+      "start": "2027-03-27",
+      "end": "2027-03-28",
+      "location": "Connolly's of Leap, Leap, Co. Cork",
+      "description": "Live event at Connolly's of Leap. Doors 7:30pm. Times/tickets:",
+      "url": "https://connollysofleap.com/ticket/seckou-keita-saturday-27th-march-2027/",
+      "type": "oneoff",
+      "lat": 51.581007,
+      "lng": -9.143788,
+      "geo_precision": "place"
     },
     {
       "name": "Bantry Hospice Golf Classic",

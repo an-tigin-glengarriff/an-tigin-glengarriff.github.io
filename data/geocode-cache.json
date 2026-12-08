@@ -17,6 +17,12 @@
     "matched": "Ballydehob",
     "precision": "town"
   },
+  "Ballingeary, Co. Cork": {
+    "lat": 51.85045,
+    "lng": -9.23303,
+    "matched": "Ballingeary",
+    "precision": "town"
+  },
   "Ballydehob Community Hall & village pubs, Ballydehob, Co. Cork": {
     "lat": 51.562193,
     "lng": -9.460739,
@@ -150,6 +156,12 @@
     "matched": "Clonakilty Library",
     "precision": "place"
   },
+  "Clonakilty, Co. Cork": {
+    "lat": 51.623216,
+    "lng": -8.891407,
+    "matched": "Clonakilty",
+    "precision": "town"
+  },
   "Community Hall, Baltimore": {
     "lat": 51.483321,
     "lng": -9.373205,
@@ -245,6 +257,18 @@
     "lng": -9.583952,
     "matched": "Kenmare",
     "precision": "town"
+  },
+  "Kilcrohane, Co. Cork": {
+    "lat": 51.581054,
+    "lng": -9.703189,
+    "matched": "Kilcrohane",
+    "precision": "town"
+  },
+  "Kinsale Community School, Kinsale, Co. Cork": {
+    "lat": 51.704192,
+    "lng": -8.529788,
+    "matched": "Kinsale Community School, Kinsale, Co. Cork",
+    "precision": "place"
   },
   "Levis' Corner House, Main Street, Ballydehob": {
     "lat": 51.562193,
@@ -360,6 +384,18 @@
     "matched": "Skibbereen Town Hall, Skibbereen, Co. Cork",
     "precision": "place"
   },
+  "Skibbereen Town Hall, The Square, Skibbereen, Co. Cork": {
+    "lat": 51.5493,
+    "lng": -9.265804,
+    "matched": "Skibbereen Town Hall, The Square, Skibbereen, Co. Cork",
+    "precision": "place"
+  },
+  "Sports Hall, Dunmanway, Co. Cork": {
+    "lat": 51.724373,
+    "lng": -9.109717,
+    "matched": "Sports Hall, Dunmanway, Co. Cork",
+    "precision": "place"
+  },
   "St Brendan's Church, Bantry": {
     "lat": 51.67977,
     "lng": -9.45236,
@@ -389,6 +425,12 @@
     "lng": -9.263679,
     "matched": "St Patrick's Cathedral, North Street, Skibbereen",
     "precision": "place"
+  },
+  "St Patrick's Church & Holy Cross, Kenmare": {
+    "lat": 51.879101,
+    "lng": -9.583952,
+    "matched": "Kenmare",
+    "precision": "town"
   },
   "St Patrick's Church, Bandon": {
     "lat": 51.743194,
@@ -479,6 +521,12 @@
     "lat": 51.672228,
     "lng": -9.474958,
     "matched": "Westlodge Hotel, Bantry",
+    "precision": "place"
+  },
+  "Westlodge Hotel, Bantry, Co. Cork": {
+    "lat": 51.672228,
+    "lng": -9.474958,
+    "matched": "Westlodge Hotel, Bantry, Co. Cork",
     "precision": "place"
   },
   "Wolfe Tone Square & Bantry House, Bantry": {
@@ -707,6 +755,12 @@
     "lat": 51.879101,
     "lng": -9.583952,
     "matched": "Kenmare",
+    "precision": "town"
+  },
+  "town:Kilcrohane": {
+    "lat": 51.581054,
+    "lng": -9.703189,
+    "matched": "Kilcrohane",
     "precision": "town"
   },
   "town:Kilmichael": {
