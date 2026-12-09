@@ -108,6 +108,12 @@
     "matched": "Kinsale",
     "precision": "town"
   },
+  "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork": {
+    "lat": 51.904971,
+    "lng": -8.95992,
+    "matched": "Macroom",
+    "precision": "town"
+  },
   "Carnegie Arts Centre, Kenmare": {
     "lat": 51.879086,
     "lng": -9.580588,
@@ -185,6 +191,12 @@
     "lng": -8.699558,
     "matched": "Courtmacsherry Hotel, Courtmacsherry",
     "precision": "place"
+  },
+  "Creedon's Hotel, Carrigleigh, Inchigeelagh, Co. Cork": {
+    "lat": 51.86066,
+    "lng": -9.08291,
+    "matched": "Inchigeelagh",
+    "precision": "town"
   },
   "Cúil Aodha and Baile Mhúirne, Gaeltacht Mhúscraí, Co. Cork": {
     "lat": 51.92817,
@@ -270,6 +282,12 @@
     "matched": "Kinsale Community School, Kinsale, Co. Cork",
     "precision": "place"
   },
+  "Kinsale, Co. Cork": {
+    "lat": 51.705737,
+    "lng": -8.522982,
+    "matched": "Kinsale",
+    "precision": "town"
+  },
   "Levis' Corner House, Main Street, Ballydehob": {
     "lat": 51.562193,
     "lng": -9.460739,
@@ -293,6 +311,12 @@
     "lng": -9.461766,
     "matched": "Main Street, Ballydehob, Co. Cork",
     "precision": "place"
+  },
+  "Marino Church, Bantry, Co. Cork": {
+    "lat": 51.67977,
+    "lng": -9.45236,
+    "matched": "Bantry",
+    "precision": "town"
   },
   "Marino Church, Wolfe Tone Square, Bantry, Co. Cork": {
     "lat": 51.67977,
@@ -328,6 +352,12 @@
     "lat": 51.909189,
     "lng": -8.787247,
     "matched": "Paddy Mac's, Coachford",
+    "precision": "place"
+  },
+  "Park Hotel Kenmare, Kenmare, Co. Kerry": {
+    "lat": 51.877817,
+    "lng": -9.58048,
+    "matched": "Park Hotel Kenmare, Kenmare, Co. Kerry",
     "precision": "place"
   },
   "Park Hotel Kenmare, Shelbourne Street, Kenmare": {
@@ -400,6 +430,12 @@
     "lat": 51.67977,
     "lng": -9.45236,
     "matched": "Bantry",
+    "precision": "town"
+  },
+  "St Catherine's Cultural Centre, Kinsale, Co. Cork": {
+    "lat": 51.705737,
+    "lng": -8.522982,
+    "matched": "Kinsale",
     "precision": "town"
   },
   "St Catherine's Cultural Centre, Kinsale, County Cork": {
