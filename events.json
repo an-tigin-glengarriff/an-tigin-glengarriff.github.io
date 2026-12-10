@@ -1,81 +1,9 @@
 {
-  "updated": "2026-12-09T06:25:08Z",
+  "updated": "2026-12-10T06:19:34Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Film: Primetime (Macroom)",
-      "start": "2026-12-09",
-      "end": "2026-12-10",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "IFI@BrieryGap cinema screening, 7:30pm show start (doors 7:00pm). End time is not stated. Source:",
-      "url": "https://www.brierygap.ie/events/primetime",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christmas Panto: Santa's Sooty Christmas (10am)",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "location": "Carnegie Arts Centre, Kenmare",
-      "description": "Children's Christmas panto, €8. Source:",
-      "url": "https://www.carnegieartskenmare.ie/events/month/2026-12/",
-      "type": "oneoff",
-      "lat": 51.879086,
-      "lng": -9.580588,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Christmas Panto: Santa's Sooty Christmas (12pm)",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "location": "Carnegie Arts Centre, Kenmare",
-      "description": "Children's Christmas panto, €8. Source:",
-      "url": "https://www.carnegieartskenmare.ie/events/month/2026-12/",
-      "type": "oneoff",
-      "lat": 51.879086,
-      "lng": -9.580588,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Dunmanway Carol Singing",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "location": "Sports Hall, Dunmanway, Co. Cork",
-      "description": "Carol singing. Source:",
-      "url": "https://www.corkcoco.ie/en/events/christmas-events-in-cork-county-2026",
-      "type": "oneoff",
-      "lat": 51.724373,
-      "lng": -9.109717,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Film: Hen (Kenmare)",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "location": "Carnegie Arts Centre, Shelbourne Street, Kenmare",
-      "description": "Source:",
-      "url": "https://www.carnegieartskenmare.ie/events/",
-      "type": "oneoff",
-      "lat": 51.879086,
-      "lng": -9.580588,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Stormy Thursday w/ David Christy Jones & John Noonan (Clonakilty)",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Live event at De Barra's Folk Club. Times/tickets:",
-      "url": "https://debarra.ie/shows/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
     {
       "name": "Bassbin – 30 Years (Connolly's of Leap)",
       "start": "2026-12-11",
@@ -134,6 +62,18 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Evan Crowley (De Barra's, Clonakilty)",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live music at De Barra's. Source:",
+      "url": "https://debarra.ie/shows/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -374,6 +314,18 @@
       "type": "oneoff",
       "lat": 51.547823,
       "lng": -9.266211,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Christmas Kundalini (Bantry)",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "location": "Bantry Holistic Centre, Bantry, Co. Cork",
+      "description": "Christmas Kundalini session. Source:",
+      "url": "https://www.eventbrite.ie/d/ireland--bantry/events/",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
       "geo_precision": "town"
     },
     {
@@ -974,6 +926,18 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Bantry Macra Dinner Dance",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Westlodge Hotel & Pondlodge Cottages, Bantry, Co. Cork",
+      "description": "Bantry Macra Dinner Dance. Source:",
+      "url": "https://www.eventbrite.ie/d/ireland--bantry/events/",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
       "geo_precision": "town"
     },
     {
@@ -1852,7 +1816,7 @@
       "name": "Ballydehob Pop-Up Market at Levis'",
       "rule": "every Wednesday",
       "times": "9:30am–12:30pm",
-      "next": "2026-12-09",
+      "next": "2026-12-16",
       "months": [
         1,
         2,
@@ -2160,7 +2124,7 @@
       "name": "Kenmare Market",
       "rule": "every Wednesday",
       "times": "9am–5pm",
-      "next": "2026-12-09",
+      "next": "2026-12-16",
       "months": [
         1,
         2,
@@ -2188,7 +2152,7 @@
       "name": "Kinsale Farmers Market",
       "rule": "every Wednesday",
       "times": "9:30am–2:30pm",
-      "next": "2026-12-09",
+      "next": "2026-12-16",
       "months": [
         1,
         2,

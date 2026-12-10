@@ -83,6 +83,12 @@
     "matched": "Bantry Bay Golf Club",
     "precision": "place"
   },
+  "Bantry Holistic Centre, Bantry, Co. Cork": {
+    "lat": 51.67977,
+    "lng": -9.45236,
+    "matched": "Bantry",
+    "precision": "town"
+  },
   "Bantry House & St Brendan's Church, Bantry": {
     "lat": 51.67977,
     "lng": -9.45236,
