@@ -210,6 +210,12 @@
     "matched": "Coolea",
     "precision": "town"
   },
+  "De Barra's Folk Club, 55 Pearse Street, Clonakilty": {
+    "lat": 51.623216,
+    "lng": -8.891407,
+    "matched": "Clonakilty",
+    "precision": "town"
+  },
   "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork": {
     "lat": 51.623216,
     "lng": -8.891407,
