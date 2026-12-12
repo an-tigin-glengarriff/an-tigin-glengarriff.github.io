@@ -1,69 +1,9 @@
 {
-  "updated": "2026-12-11T06:19:28Z",
+  "updated": "2026-12-12T06:17:16Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Bassbin – 30 Years (Connolly's of Leap)",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Live event at Connolly's of Leap. Times/tickets:",
-      "url": "https://connollysofleap.com/events/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Christmas Panto: Snow White (7:30pm) (Macroom)",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Christmas panto by Lee Valley Entertainers and Briery Gap. Friday 11 December 2026, 7:30pm. Other performances: Sat 12 Dec 2:30pm, Sun 13 Dec 2:30pm, Fri 18 Dec 7:30pm, Sat 19 Dec 2:30pm & 7:30pm, Sun 20 Dec 2:30pm & 7:30pm. Source:",
-      "url": "https://www.brierygap.ie/events/christmas-panto-snow-white",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Lisa Hannigan (Levis', Ballydehob)",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "location": "Levis' Corner House, Main Street, Ballydehob, Co. Cork",
-      "description": "Live event at Levis' Corner House. Times/tickets:",
-      "url": "https://leviscornerhouse.com/listings/",
-      "type": "oneoff",
-      "lat": 51.562193,
-      "lng": -9.460739,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Nathan Carter Christmas Concert",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "location": "Bandon GAA Club, New Road, Bandon, County Cork",
-      "description": "Friday 11 December 2026 at Bandon GAA Club, New Road, Bandon. Organised by Bailiú na Banndan. Doors at 7:00pm; concert 8:00pm–10:30pm. The official Eventbrite listing shows this concert as sold out. Ticket price is not stated on the event page.",
-      "url": "https://www.eventbrite.ie/e/nathan-carter-christmas-concert-tickets-1986482175662",
-      "type": "oneoff",
-      "lat": 51.746171,
-      "lng": -8.73693,
-      "geo_precision": "town"
-    },
-    {
-      "name": "The Weaving",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "location": "Ionad Cultúrtha an Dochtúir Ó Loingsigh, Baile Mhúirne, Co. Cork, P12 X239",
-      "description": "Friday 11 December 2026, 8:00pm, at Ionad Cultúrtha an Dochtúir Ó Loingsigh, Baile Mhúirne. Méabh Ní Bheaglaoich, Owen Spafford and Cáit Ní Riain. Tickets €15/€20. End time is not stated.",
-      "url": "https://www.ionadculturtha.ie/events/the-weaving-11-12-2026/",
-      "type": "oneoff",
-      "lat": 51.94558,
-      "lng": -9.17066,
-      "geo_precision": "town"
-    },
     {
       "name": "Christmas Panto: Snow White (2:30pm) (Macroom)",
       "start": "2026-12-12",
@@ -87,18 +27,6 @@
       "lat": 51.625183,
       "lng": -8.885788,
       "geo_precision": "place"
-    },
-    {
-      "name": "Duke Special – Songs from the Deep Forest (Clonakilty)",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Live event at De Barra's Folk Club. Times/tickets:",
-      "url": "https://debarra.ie/shows/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
     },
     {
       "name": "Glór Nollaig Neidin – A Christmas Celebration in Voice & Music (Kenmare)",
@@ -711,6 +639,18 @@
       "lat": 51.581007,
       "lng": -9.143788,
       "geo_precision": "place"
+    },
+    {
+      "name": "Love At The Five And Prine (De Barra's, Clonakilty)",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live music at De Barra's Folk Club, Tue 29 Dec 2026, 7:00pm–10:00pm, tickets €20. Source:",
+      "url": "https://debarra.ie/shows/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
     },
     {
       "name": "Jimmy MacCarthy with Declan Sinnott & The Electric Horsemen (Macroom)",
@@ -1888,7 +1828,7 @@
       "name": "Bantry Market",
       "rule": "every Friday",
       "times": "9:30am–3pm",
-      "next": "2026-12-11",
+      "next": "2026-12-18",
       "months": [
         1,
         2,
@@ -2000,7 +1940,7 @@
       "name": "Clonakilty Farmers Market",
       "rule": "every Friday",
       "times": "9am–2pm",
-      "next": "2026-12-11",
+      "next": "2026-12-18",
       "months": [
         1,
         2,
