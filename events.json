@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:43:28Z",
+  "updated": "2026-12-14T06:26:57Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -101,6 +101,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "QueerVibes Bantry",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "location": "Bridge Street Community Café, Bridge Street, Bantry, Co. Cork",
+      "description": "Social café for LGBTI+ people (18+) to connect, chat and make new friends. Free. Meets on the third Thursday of each month, 5–7pm. Source:",
+      "url": "https://www.eventbrite.com/e/queervibes-bantry-tickets-2003667157405",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
       "name": "Stormy Thursday w/ David Christy Jones & John Noonan (De Barra's, Clonakilty)",
       "start": "2026-12-17",
       "end": "2026-12-17",
@@ -171,6 +183,18 @@
       "lat": 51.680082,
       "lng": -9.45724,
       "geo_precision": "place"
+    },
+    {
+      "name": "Qualiphaunt (De Barra's, Clonakilty)",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Open-stage night for new and upcoming local musicians with the Qualiphaunt house band, led by Seamus Poillot. Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/qualiphaunt-9/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
     },
     {
       "name": "Arveene (Connolly's of Leap)",
@@ -353,6 +377,30 @@
       "geo_precision": "place"
     },
     {
+      "name": "Christmas in Harmony Concert (Bandon)",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "location": "Bandon Grammar School, Clancool More, Bandon, Co. Cork",
+      "description": "Festive evening of music. Reception with refreshments from 6:30pm, performance starts 7:15pm. €15. Source:",
+      "url": "https://www.eventbrite.com/e/christmas-in-harmony-concert-tickets-2005912168293",
+      "type": "oneoff",
+      "lat": 51.746171,
+      "lng": -8.73693,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Film: Die Hard (Macroom)",
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
+      "description": "IFI@BrieryGap cinema screening, 7:30pm show start (doors 7:00pm). End time is not stated. Cert 16. Source:",
+      "url": "https://www.brierygap.ie/events/die-hard",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
       "name": "Seanchoíche – Storytelling (Kenmare)",
       "start": "2026-12-21",
       "end": "2026-12-22",
@@ -389,6 +437,30 @@
       "geo_precision": "town"
     },
     {
+      "name": "Film: Die Hard (Macroom)",
+      "start": "2026-12-22",
+      "end": "2026-12-23",
+      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
+      "description": "IFI@BrieryGap cinema screening, 7:30pm show start (doors 7:00pm). End time is not stated. Cert 16. Source:",
+      "url": "https://www.brierygap.ie/events/die-hard",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Film: The Muppet Christmas Carol (Macroom)",
+      "start": "2026-12-22",
+      "end": "2026-12-23",
+      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
+      "description": "Cinema screening, 3pm show start (doors 2:30pm). End time is not stated. Cert G. Source:",
+      "url": "https://www.brierygap.ie/events/the-muppet-christmas-carol",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
       "name": "Julie + Dáithí (Levis', Ballydehob)",
       "start": "2026-12-22",
       "end": "2026-12-23",
@@ -410,6 +482,18 @@
       "type": "oneoff",
       "lat": 51.623216,
       "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Film: The Muppet Christmas Carol (Macroom)",
+      "start": "2026-12-23",
+      "end": "2026-12-24",
+      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
+      "description": "Cinema screening, 12pm show start (doors 11:30am). End time is not stated. Cert G. Source:",
+      "url": "https://www.brierygap.ie/events/the-muppet-christmas-carol",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
       "geo_precision": "town"
     },
     {
@@ -569,6 +653,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "DeBarra's New Year's Eve Bash (Clonakilty)",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "New Year's Eve party at De Barra's with DJ, tickets only from 7:30pm. Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/new-years-eve-bash/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Let's Go Mexico NYE Party (Levis', Ballydehob)",
       "start": "2026-12-31",
       "end": "2027-01-01",
@@ -638,6 +734,18 @@
       "type": "oneoff",
       "lat": 51.562193,
       "lng": -9.460739,
+      "geo_precision": "town"
+    },
+    {
+      "name": "John Spillane and the Band of Wrens (De Barra's, Clonakilty)",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/john-spillane-and-the-band-of-wrens-37/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -833,6 +941,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Tim Wheeler (Ash) Solo Acoustic (De Barra's, Clonakilty)",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/tim-wheeler-ash-solo-acoustic/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Dominic Kirwan (Bantry)",
       "start": "2027-01-29",
       "end": "2027-01-30",
@@ -893,6 +1013,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Chuck Ragan (US) (De Barra's, Clonakilty)",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/chuck-ragan-us/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Imbolc Disco with Mockie Ah (Ballydehob)",
       "start": "2027-01-31",
       "end": "2027-02-01",
@@ -902,6 +1034,42 @@
       "type": "oneoff",
       "lat": 51.562193,
       "lng": -9.460739,
+      "geo_precision": "town"
+    },
+    {
+      "name": "John Spillane and the Band of Wrens (De Barra's, Clonakilty)",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/john-spillane-and-the-band-of-wrens-38/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "An Evening of Music at Rathbarry Church (Castlefreke)",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "location": "Rathbarry Church, Milltown, Castlefreke, Co. Cork",
+      "description": "Evening of West Cork musical talent in support of Rathbarry National School. Doors 7pm. €28. Source:",
+      "url": "https://www.eventbrite.ie/e/an-evening-of-music-at-rathbarry-church-tickets-2004820909308",
+      "type": "oneoff",
+      "lat": 51.567765,
+      "lng": -8.979079,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Pilgrims (De Barra's, Clonakilty)",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Paul Noonan and Brian Crosby, voice and piano. Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/pilgrims/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -965,6 +1133,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Comedy: Julie Jay – Bad Teacher (De Barra's, Clonakilty)",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/comedy-julie-jay-bad-teacher/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "An Evening with John Coghlan, formerly of Status Quo (Kenmare)",
       "start": "2027-02-13",
       "end": "2027-02-14",
@@ -1013,6 +1193,30 @@
       "geo_precision": "town"
     },
     {
+      "name": "Comedy: Shane Daniel Byrne – Baby This Time (De Barra's, Clonakilty)",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/comedy-shane-daniel-byrne-baby-this-time/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Aoife Scott (De Barra's, Clonakilty)",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/aoife-scott-3/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Music at the Park: John Spillane",
       "start": "2027-02-19",
       "end": "2027-02-19",
@@ -1058,6 +1262,18 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "The Wran (De Barra's, Clonakilty)",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/the-wran/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -1169,6 +1385,30 @@
       "geo_precision": "place"
     },
     {
+      "name": "The Littlest Yak (Macroom)",
+      "start": "2027-03-03",
+      "end": "2027-03-04",
+      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
+      "description": "Musical adaptation of the children's book by LAStheatre, shows at 11am and 2pm, about 45 minutes. Recommended age 3–7. Source:",
+      "url": "https://www.brierygap.ie/events/the-littlest-yak",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "John Spillane and the Band of Wrens (De Barra's, Clonakilty)",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/john-spillane-and-the-band-of-wrens-39/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Louise Morrissey (Macroom)",
       "start": "2027-03-06",
       "end": "2027-03-07",
@@ -1265,6 +1505,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Myles Gaffney Live (Macroom)",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "location": "Murray's Bar, Macroom, Co. Cork",
+      "description": "Irish folk artist Myles Gaffney. Source:",
+      "url": "https://www.eventbrite.ie/e/myles-gaffney-live-tickets-2004776893656",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
       "name": "Niamh Bury (Levis', Ballydehob)",
       "start": "2027-03-13",
       "end": "2027-03-14",
@@ -1335,6 +1587,18 @@
       "lat": 51.877817,
       "lng": -9.58048,
       "geo_precision": "place"
+    },
+    {
+      "name": "Scullion (De Barra's, Clonakilty)",
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Source:",
+      "url": "https://debarra.ie/event/scullion-3/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
     },
     {
       "name": "Curtisy (Connolly's of Leap)",

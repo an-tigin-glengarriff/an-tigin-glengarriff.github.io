@@ -47,6 +47,12 @@
     "matched": "Bandon",
     "precision": "town"
   },
+  "Bandon Grammar School, Clancool More, Bandon, Co. Cork": {
+    "lat": 51.746171,
+    "lng": -8.73693,
+    "matched": "Bandon",
+    "precision": "town"
+  },
   "Bandon Library, South Main Street, Bandon, County Cork": {
     "lat": 51.746171,
     "lng": -8.73693,
@@ -112,6 +118,12 @@
     "lat": 51.705737,
     "lng": -8.522982,
     "matched": "Kinsale",
+    "precision": "town"
+  },
+  "Bridge Street Community Café, Bridge Street, Bantry, Co. Cork": {
+    "lat": 51.67977,
+    "lng": -9.45236,
+    "matched": "Bantry",
     "precision": "town"
   },
   "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork": {
@@ -342,6 +354,12 @@
     "matched": "Market Square, Dunmanway",
     "precision": "place"
   },
+  "Murray's Bar, Macroom, Co. Cork": {
+    "lat": 51.904971,
+    "lng": -8.95992,
+    "matched": "Macroom",
+    "precision": "town"
+  },
   "O'Donovan Rossa GAA Ground, Rossa Road, Skibbereen": {
     "lat": 51.547823,
     "lng": -9.266211,
@@ -388,6 +406,12 @@
     "lat": 51.527103,
     "lng": -9.546943,
     "matched": "Schull",
+    "precision": "town"
+  },
+  "Rathbarry Church, Milltown, Castlefreke, Co. Cork": {
+    "lat": 51.567765,
+    "lng": -8.979079,
+    "matched": "Castlefreke",
     "precision": "town"
   },
   "Rerrin, Bere Island, Beara": {
