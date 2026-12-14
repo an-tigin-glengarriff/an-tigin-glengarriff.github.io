@@ -1,57 +1,9 @@
 {
-  "updated": "2026-12-13T06:19:13Z",
+  "updated": "2026-12-14T05:43:28Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Glór Nollaig Neidin – A Christmas Celebration in Voice & Music (Kenmare)",
-      "start": "2026-12-12",
-      "end": "2026-12-14",
-      "location": "St Patrick's Church & Holy Cross, Kenmare",
-      "description": "Christmas celebration in voice and music, 12 and 13 December, 4:00pm. Source:",
-      "url": "https://www.kenmare.ie/whats-on-1/a-christmas-celebration-in-voice-music",
-      "type": "oneoff",
-      "lat": 51.879101,
-      "lng": -9.583952,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Black's Christmas Market",
-      "start": "2026-12-13",
-      "end": "2026-12-14",
-      "location": "Black's Brewery & Distillery, Kinsale",
-      "description": "Free festive market with local makers, artisan food and live music (1–7pm).",
-      "url": "https://www.kinsale.ie/event/blacks-christmas-market/",
-      "type": "oneoff",
-      "lat": 51.705737,
-      "lng": -8.522982,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christmas Panto: Snow White (2:30pm) (Macroom)",
-      "start": "2026-12-13",
-      "end": "2026-12-14",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Christmas panto, Sunday 13 December 2026, 2:30pm. Source:",
-      "url": "https://www.brierygap.ie/events/christmas-panto-snow-white",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Crónán (Connolly's of Leap) – 2pm & 7pm shows",
-      "start": "2026-12-13",
-      "end": "2026-12-14",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Live event at Connolly's of Leap. Times/tickets:",
-      "url": "https://connollysofleap.com/events/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
     {
       "name": "Film: Donnie Darko (Macroom)",
       "start": "2026-12-14",
@@ -1712,7 +1664,7 @@
       "name": "Baltimore Community Market",
       "rule": "every Sunday",
       "times": "11am–1pm",
-      "next": "2026-12-13",
+      "next": "2026-12-20",
       "months": [
         1,
         2,
