@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T02:04:26Z",
+  "updated": "2026-12-15T06:39:34Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -11,6 +11,18 @@
       "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty",
       "description": "Source:",
       "url": "https://debarra.ie/shows/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Ciorcal Cainte (De Barra's, Clonakilty)",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/ciorcal-cainte-2/2026-12-16/",
       "type": "oneoff",
       "lat": 51.623216,
       "lng": -8.891407,
@@ -57,8 +69,8 @@
       "start": "2026-12-17",
       "end": "2026-12-17",
       "location": "Bantry Holistic Centre, Bantry, Co. Cork",
-      "description": "Christmas Kundalini session. Source:",
-      "url": "https://www.eventbrite.ie/d/ireland--bantry/events/",
+      "description": "Christmas Kundalini session, 7:00pm–8:30pm. Source:",
+      "url": "https://www.eventbrite.co.uk/e/christmas-kundalini-tickets-2006007334939",
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,
@@ -197,6 +209,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Carol Singing with The Wild Atlantic Play Youth Choir (Kenmare)",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "location": "The Lansdowne, Kenmare",
+      "description": "Carol singing with the Wild Atlantic Play youth choir. Saturday 19 December, 3:00pm. Source:",
+      "url": "https://www.kenmare.ie/whats-on-1/childrens-carol-singing",
+      "type": "oneoff",
+      "lat": 51.879053,
+      "lng": -9.581521,
+      "geo_precision": "place"
+    },
+    {
       "name": "Christmas Panto: Snow White (2:30pm) (Macroom)",
       "start": "2026-12-19",
       "end": "2026-12-20",
@@ -231,6 +255,18 @@
       "lat": 51.877067,
       "lng": -9.58298,
       "geo_precision": "place"
+    },
+    {
+      "name": "Christmas in Kinsale (evening show)",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "location": "St Multose Church, Church Lane, Kinsale, Co. Cork",
+      "description": "Evening show by Anglo-Irish Productions: song, music and Irish dance. Starts 8pm; end time not stated. Source:",
+      "url": "https://www.eventbrite.ie/e/christmas-in-kinsale-tickets-1978174222350",
+      "type": "oneoff",
+      "lat": 51.705737,
+      "lng": -8.522982,
+      "geo_precision": "town"
     },
     {
       "name": "Christmas in Kinsale: The Matinée",
@@ -329,6 +365,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Fáilte Abhaile An Gheimhridh: The Listening Project #12 (Skibbereen)",
+      "start": "2026-12-20",
+      "end": "2026-12-21",
+      "location": "Skibbereen Town Hall, Skibbereen, Co. Cork",
+      "description": "Lisa Hannigan / Shimmer Boy / Muiris. 8:00pm; end time not stated. Source:",
+      "url": "https://www.thelisteningproject.ie/events/",
+      "type": "oneoff",
+      "lat": 51.5493,
+      "lng": -9.265804,
+      "geo_precision": "place"
+    },
+    {
       "name": "Ger Wolfe and The Ferns (Levis', Ballydehob)",
       "start": "2026-12-20",
       "end": "2026-12-21",
@@ -351,6 +399,18 @@
       "lat": 51.703314,
       "lng": -8.520559,
       "geo_precision": "place"
+    },
+    {
+      "name": "Traditional Irish Session w/ The DeBarra's Fireside Orchestra (Clonakilty)",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/traditional-irish-session-w-the-debarras-fireside-orchestra-2/2026-12-20/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
     },
     {
       "name": "Two Tone Buffalo (Connolly's of Leap)",
@@ -401,16 +461,16 @@
       "geo_precision": "place"
     },
     {
-      "name": "Carol Singing with The Wild Atlantic Play Youth Choir (Kenmare)",
-      "start": "2026-12-22",
-      "end": "2026-12-23",
-      "location": "The Lansdowne, Kenmare",
-      "description": "Carol singing with the Wild Atlantic Play youth choir. Source:",
-      "url": "https://www.lansdownekenmare.com/upcoming-event/childrens-carol-singing",
+      "name": "Traditional Irish Session w/ na Ceoltóirí Samhna (De Barra's, Clonakilty)",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/traditional-irish-session-w-na-ceoltoiri-samhna/2026-12-21/",
       "type": "oneoff",
-      "lat": 51.879053,
-      "lng": -9.581521,
-      "geo_precision": "place"
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
     },
     {
       "name": "Carol-aoke w/ The Fynches (Clonakilty)",
@@ -473,6 +533,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Christopher Luke (De Barra's, Clonakilty)",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/christopher-luke-16/2026-12-23/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Film: The Muppet Christmas Carol (Macroom)",
       "start": "2026-12-23",
       "end": "2026-12-24",
@@ -483,6 +555,18 @@
       "lat": 51.904971,
       "lng": -8.95992,
       "geo_precision": "town"
+    },
+    {
+      "name": "Breakfast with Santa (Kinsale)",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "location": "The Blue Haven, Kinsale, Co. Cork",
+      "description": "Christmas Eve breakfast with Santa at The Blue Haven. Listed 8:00am–11:00am. Source:",
+      "url": "https://www.kinsale.ie/event/35641/",
+      "type": "oneoff",
+      "lat": 51.706448,
+      "lng": -8.523125,
+      "geo_precision": "place"
     },
     {
       "name": "Flashdance – The Over 30s Club (Leap)",
@@ -531,6 +615,18 @@
       "lat": 51.581007,
       "lng": -9.143788,
       "geo_precision": "place"
+    },
+    {
+      "name": "Traditional Irish Session w/ The DeBarra's Fireside Orchestra (Clonakilty)",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/traditional-irish-session-w-the-debarras-fireside-orchestra-2/2026-12-27/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
     },
     {
       "name": "Dolly – Annual Cover Night fundraiser (Ballydehob)",
@@ -599,6 +695,30 @@
       "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
       "description": "Live music at De Barra's Folk Club, Tue 29 Dec 2026, 7:00pm–10:00pm, tickets €20. Source:",
       "url": "https://debarra.ie/shows/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Christopher Luke (De Barra's, Clonakilty)",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/christopher-luke-16/2026-12-30/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Ciorcal Cainte (De Barra's, Clonakilty)",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/ciorcal-cainte-2/2026-12-30/",
       "type": "oneoff",
       "lat": 51.623216,
       "lng": -8.891407,
@@ -737,6 +857,30 @@
       "geo_precision": "town"
     },
     {
+      "name": "Traditional Irish Session w/ The DeBarra's Fireside Orchestra (Clonakilty)",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/traditional-irish-session-w-the-debarras-fireside-orchestra-2/2027-01-03/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Christopher Luke (De Barra's, Clonakilty)",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/christopher-luke-16/2027-01-06/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Jimmy MacCarthy with Declan Sinnott & The Electric Horsemen (Macroom)",
       "start": "2027-01-06",
       "end": "2027-01-07",
@@ -747,6 +891,30 @@
       "lat": 51.904971,
       "lng": -8.95992,
       "geo_precision": "town"
+    },
+    {
+      "name": "Stormy Thursday w/ David Christy Jones & John Noonan (De Barra's, Clonakilty)",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/stormy-thursday-w-david-christy-jones-john-noonan-6/2027-01-07/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Celine Byrne's Christmas Celebration (Bantry)",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "location": "The Maritime Hotel, The Quay, Bantry",
+      "description": "Postponed from Friday 11 December 2026 to Friday 8 January 2027, 8:30pm. Live by the Bay lists 8 January 2027, doors 7:30pm. Source:",
+      "url": "https://www.themaritime.ie/live-by-the-bay.htm",
+      "type": "oneoff",
+      "lat": 51.680082,
+      "lng": -9.45724,
+      "geo_precision": "place"
     },
     {
       "name": "Pull Hard – Cornelius O'Sullivan (Bantry)",
@@ -770,6 +938,18 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Bingo Loco (Bantry)",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "Live by the Bay, The Maritime Hotel, The Quay, Bantry, Co. Cork",
+      "description": "Doors 6:00pm, show 7:30pm–10:30pm. Source:  and",
+      "url": "https://eu.bingoloco.com/bantry",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
       "geo_precision": "town"
     },
     {
@@ -809,6 +989,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Christopher Luke (De Barra's, Clonakilty)",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/christopher-luke-16/2027-01-13/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Chris Kent: That's All I Need Now!",
       "start": "2027-01-15",
       "end": "2027-01-15",
@@ -842,6 +1034,18 @@
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Christopher Luke (De Barra's, Clonakilty)",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/christopher-luke-16/2027-01-20/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -921,12 +1125,24 @@
       "start": "2027-01-24",
       "end": "2027-01-24",
       "location": "Celtic Ross Hotel, Rosscarbery",
-      "description": "Source:",
-      "url": "https://www.eventbrite.ie/d/ireland--skibbereen/events/",
+      "description": "Sunday 24 January 2027, 9:30am–12:30pm. Source:",
+      "url": "https://www.eventbrite.com/e/the-invisible-load-the-pressures-you-cant-see-tickets-2005629072546",
       "type": "oneoff",
       "lat": 51.576019,
       "lng": -9.028768,
       "geo_precision": "place"
+    },
+    {
+      "name": "Christopher Luke (De Barra's, Clonakilty)",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/christopher-luke-16/2027-01-27/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
     },
     {
       "name": "Tim Wheeler (Ash) Solo Acoustic (De Barra's, Clonakilty)",
@@ -938,6 +1154,18 @@
       "type": "oneoff",
       "lat": 51.623216,
       "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Bandon Brigid's Festival",
+      "start": "2027-01-29",
+      "end": "2027-02-01",
+      "location": "Bandon, Co. Cork",
+      "description": "Imbolc and St Brigid's festival of story, art, music, drama, film and ideas. 29–31 January 2027. Source:",
+      "url": "https://www.purecork.ie/whats-on/11191421/bandon-brigids-festival",
+      "type": "oneoff",
+      "lat": 51.746171,
+      "lng": -8.73693,
       "geo_precision": "town"
     },
     {
@@ -975,6 +1203,18 @@
       "lat": 51.909189,
       "lng": -8.787247,
       "geo_precision": "place"
+    },
+    {
+      "name": "Beatles 1967 Walking Tour (Kinsale)",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "location": "Kinsale Tourist Information Centre, Pier Road, Kinsale, Co. Cork",
+      "description": "Guided walking tour with Barry & Steve, during the Kinsale Beatles Festival. Source:",
+      "url": "https://www.eventbrite.ie/e/beatles-1967-walking-tour-with-barry-steve-tickets-2004779288820",
+      "type": "oneoff",
+      "lat": 51.705737,
+      "lng": -8.522982,
+      "geo_precision": "town"
     },
     {
       "name": "Iarla Ó Lionáird with Cormac McCarthy and Caoimhín Ó Raghallaigh (Macroom)",
@@ -1022,6 +1262,18 @@
       "type": "oneoff",
       "lat": 51.562193,
       "lng": -9.460739,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Christopher Luke (De Barra's, Clonakilty)",
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Source:",
+      "url": "https://debarra.ie/event/christopher-luke-16/2027-02-03/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -1166,6 +1418,18 @@
       "type": "oneoff",
       "lat": 51.633273,
       "lng": -8.699558,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Active Agers wellness day (Rosscarbery)",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "location": "Celtic Ross Hotel, Rosscarbery, Co. Cork",
+      "description": "Wellness day for older adults. Source:",
+      "url": "https://www.eventbrite.ie/e/active-agers-wellness-day-feb-14th-2027-tickets-2004915318689",
+      "type": "oneoff",
+      "lat": 51.576019,
+      "lng": -9.028768,
       "geo_precision": "place"
     },
     {
@@ -1445,6 +1709,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "David McSavage: Says I To You (Bantry)",
+      "start": "2027-03-12",
+      "end": "2027-03-12",
+      "location": "Live by the Bay, The Maritime Hotel, The Quay, Bantry, Co. Cork",
+      "description": "Stand-up comedy. The comedian's site gives 8:00pm and about 60 minutes; the venue lists doors at 7:30pm. Source:",
+      "url": "https://davidmcsavage.ie/shows/mar-12-maritime-hotel-bantry",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
       "name": "Vibrant Rhythms with Carlotta Dalia and Giuseppe Gibboni (Bantry)",
       "start": "2027-03-12",
       "end": "2027-03-12",
@@ -1515,6 +1791,18 @@
       "lat": 51.562193,
       "lng": -9.460739,
       "geo_precision": "town"
+    },
+    {
+      "name": "Kinsale St Patrick's Maritime Parade",
+      "start": "2027-03-16",
+      "end": "2027-03-17",
+      "location": "Kinsale Harbour, Kinsale, Co. Cork",
+      "description": "Parade of lit boats on Kinsale Harbour. Listed from 7:00pm; festivities from 7:30pm, fireworks about 8:00pm. Source:",
+      "url": "https://www.purecork.ie/whats-on/11192373/kinsale-st-patricks-maritime-parade",
+      "type": "oneoff",
+      "lat": 51.688985,
+      "lng": -8.501846,
+      "geo_precision": "place"
     },
     {
       "name": "Ballydehob St Patrick's Day Parade",

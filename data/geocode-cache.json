@@ -59,6 +59,12 @@
     "matched": "Bandon",
     "precision": "town"
   },
+  "Bandon, Co. Cork": {
+    "lat": 51.746171,
+    "lng": -8.73693,
+    "matched": "Bandon",
+    "precision": "town"
+  },
   "Bantry": {
     "lat": 51.67977,
     "lng": -9.45236,
@@ -154,6 +160,12 @@
     "lat": 51.576019,
     "lng": -9.028768,
     "matched": "Celtic Ross Hotel, Rosscarbery",
+    "precision": "place"
+  },
+  "Celtic Ross Hotel, Rosscarbery, Co. Cork": {
+    "lat": 51.576019,
+    "lng": -9.028768,
+    "matched": "Celtic Ross Hotel, Rosscarbery, Co. Cork",
     "precision": "place"
   },
   "Celtic Ross Hotel, Rosscarbery, County Cork, P85 WF86": {
@@ -306,6 +318,18 @@
     "matched": "Kinsale Community School, Kinsale, Co. Cork",
     "precision": "place"
   },
+  "Kinsale Harbour, Kinsale, Co. Cork": {
+    "lat": 51.688985,
+    "lng": -8.501846,
+    "matched": "Kinsale Harbour, Kinsale, Co. Cork",
+    "precision": "place"
+  },
+  "Kinsale Tourist Information Centre, Pier Road, Kinsale, Co. Cork": {
+    "lat": 51.705737,
+    "lng": -8.522982,
+    "matched": "Kinsale",
+    "precision": "town"
+  },
   "Kinsale, Co. Cork": {
     "lat": 51.705737,
     "lng": -8.522982,
@@ -325,6 +349,12 @@
     "precision": "town"
   },
   "Live by the Bay, The Maritime Hotel, The Quay, Bantry": {
+    "lat": 51.67977,
+    "lng": -9.45236,
+    "matched": "Bantry",
+    "precision": "town"
+  },
+  "Live by the Bay, The Maritime Hotel, The Quay, Bantry, Co. Cork": {
     "lat": 51.67977,
     "lng": -9.45236,
     "matched": "Bantry",
@@ -492,6 +522,12 @@
     "matched": "Kinsale",
     "precision": "town"
   },
+  "St Multose Church, Church Lane, Kinsale, Co. Cork": {
+    "lat": 51.705737,
+    "lng": -8.522982,
+    "matched": "Kinsale",
+    "precision": "town"
+  },
   "St Patrick's Cathedral, North Street, Skibbereen": {
     "lat": 51.552035,
     "lng": -9.263679,
@@ -514,6 +550,12 @@
     "lat": 51.877067,
     "lng": -9.58298,
     "matched": "St Patrick's Church, Kenmare",
+    "precision": "place"
+  },
+  "The Blue Haven, Kinsale, Co. Cork": {
+    "lat": 51.706448,
+    "lng": -8.523125,
+    "matched": "The Blue Haven, Kinsale, Co. Cork",
     "precision": "place"
   },
   "The Brehon Hotel & Spa, Killarney": {
