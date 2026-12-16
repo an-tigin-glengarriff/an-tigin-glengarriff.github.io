@@ -11,6 +11,18 @@
     "matched": "Actons Hotel, Kinsale",
     "precision": "place"
   },
+  "Ahamilla Sports Complex, Clonakilty, Co. Cork": {
+    "lat": 51.623216,
+    "lng": -8.891407,
+    "matched": "Clonakilty",
+    "precision": "town"
+  },
+  "Allihies, Beara, Co. Cork": {
+    "lat": 51.641369,
+    "lng": -10.04444,
+    "matched": "Allihies",
+    "precision": "town"
+  },
   "An Sanctoir, Bawnaknockane, Ballydehob": {
     "lat": 51.562193,
     "lng": -9.460739,
@@ -126,6 +138,12 @@
     "matched": "Kinsale",
     "precision": "town"
   },
+  "Bridge Lane, Bandon, Co. Cork": {
+    "lat": 51.745123,
+    "lng": -8.735613,
+    "matched": "Bridge Lane, Bandon, Co. Cork",
+    "precision": "place"
+  },
   "Bridge Street Community Café, Bridge Street, Bantry, Co. Cork": {
     "lat": 51.67977,
     "lng": -9.45236,
@@ -136,6 +154,12 @@
     "lat": 51.904971,
     "lng": -8.95992,
     "matched": "Macroom",
+    "precision": "town"
+  },
+  "Broadstrand, Courtmacsherry, Co. Cork": {
+    "lat": 51.63334,
+    "lng": -8.700087,
+    "matched": "Courtmacsherry",
     "precision": "town"
   },
   "Carnegie Arts Centre, Kenmare": {
@@ -174,6 +198,12 @@
     "matched": "Celtic Ross Hotel, Rosscarbery",
     "precision": "place"
   },
+  "Chapel Hill School of Art, Chapel Hill, Macroom, Co. Cork": {
+    "lat": 51.904971,
+    "lng": -8.95992,
+    "matched": "Macroom",
+    "precision": "town"
+  },
   "Church of Christ Our Light, Ballincollig, Co. Cork": {
     "lat": 51.88962,
     "lng": -8.60588,
@@ -186,10 +216,22 @@
     "matched": "Clonakilty Community College",
     "precision": "place"
   },
+  "Clonakilty Community Resource Centre, 21 Western Road, Clonakilty, Co. Cork": {
+    "lat": 51.623216,
+    "lng": -8.891407,
+    "matched": "Clonakilty",
+    "precision": "town"
+  },
   "Clonakilty Library, Kent Street, Clonakilty, County Cork": {
     "lat": 51.622479,
     "lng": -8.889563,
     "matched": "Clonakilty Library",
+    "precision": "place"
+  },
+  "Clonakilty Park Hotel, Clonakilty, Co. Cork": {
+    "lat": 51.61633,
+    "lng": -8.895601,
+    "matched": "Clonakilty Park Hotel, Clonakilty, Co. Cork",
     "precision": "place"
   },
   "Clonakilty, Co. Cork": {
@@ -227,6 +269,12 @@
     "lng": -9.08291,
     "matched": "Inchigeelagh",
     "precision": "town"
+  },
+  "Creedon's Hotel, Inchigeelagh, Co. Cork": {
+    "lat": 51.84218,
+    "lng": -9.126656,
+    "matched": "Creedon's Hotel, Inchigeelagh, Co. Cork",
+    "precision": "place"
   },
   "Cúil Aodha and Baile Mhúirne, Gaeltacht Mhúscraí, Co. Cork": {
     "lat": 51.92817,
@@ -268,6 +316,12 @@
     "lat": 51.632369,
     "lng": -9.81755,
     "matched": "parkrun.ie start",
+    "precision": "place"
+  },
+  "Glandore, Co. Cork": {
+    "lat": 51.56575,
+    "lng": -9.119708,
+    "matched": "Glandore, Co. Cork",
     "precision": "place"
   },
   "Glengarriff Nature Reserve (amenity area), Kenmare Road, Glengarriff, Co. Cork": {
@@ -336,6 +390,18 @@
     "matched": "Kinsale",
     "precision": "town"
   },
+  "Leap Inn Bar & Restaurant, Leap, Co. Cork": {
+    "lat": 51.581063,
+    "lng": -9.143339,
+    "matched": "Leap",
+    "precision": "town"
+  },
+  "Leap village, Leap, Co. Cork": {
+    "lat": 51.581063,
+    "lng": -9.143339,
+    "matched": "Leap",
+    "precision": "town"
+  },
   "Levis' Corner House, Main Street, Ballydehob": {
     "lat": 51.562193,
     "lng": -9.460739,
@@ -358,6 +424,12 @@
     "lat": 51.67977,
     "lng": -9.45236,
     "matched": "Bantry",
+    "precision": "town"
+  },
+  "Lough Hyne, near Skibbereen, Co. Cork": {
+    "lat": 51.547823,
+    "lng": -9.266211,
+    "matched": "Skibbereen",
     "precision": "town"
   },
   "Main Street, Ballydehob, Co. Cork": {
@@ -389,6 +461,12 @@
     "lng": -8.95992,
     "matched": "Macroom",
     "precision": "town"
+  },
+  "O'Donovan Rossa GAA Club, Skibbereen, Co. Cork": {
+    "lat": 51.554498,
+    "lng": -9.271806,
+    "matched": "O'Donovan Rossa GAA Club, Skibbereen, Co. Cork",
+    "precision": "place"
   },
   "O'Donovan Rossa GAA Ground, Rossa Road, Skibbereen": {
     "lat": 51.547823,
@@ -455,6 +533,12 @@
     "lng": -9.170294,
     "matched": "parkrun.ie start",
     "precision": "place"
+  },
+  "Samara Centre, Casement Park, Clonakilty, Co. Cork": {
+    "lat": 51.623216,
+    "lng": -8.891407,
+    "matched": "Clonakilty",
+    "precision": "town"
   },
   "Schull": {
     "lat": 51.527103,
@@ -552,11 +636,23 @@
     "matched": "St Patrick's Church, Kenmare",
     "precision": "place"
   },
+  "The Alley Garden Bistro Bar, O'Donovan's Hotel, Clonakilty, Co. Cork": {
+    "lat": 51.623216,
+    "lng": -8.891407,
+    "matched": "Clonakilty",
+    "precision": "town"
+  },
   "The Blue Haven, Kinsale, Co. Cork": {
     "lat": 51.706448,
     "lng": -8.523125,
     "matched": "The Blue Haven, Kinsale, Co. Cork",
     "precision": "place"
+  },
+  "The Blue Room, upstairs at Fishy Fishy, Crowleys Quay, Kinsale, Co. Cork": {
+    "lat": 51.705737,
+    "lng": -8.522982,
+    "matched": "Kinsale",
+    "precision": "town"
   },
   "The Brehon Hotel & Spa, Killarney": {
     "lat": 52.059575,
@@ -619,6 +715,12 @@
     "precision": "place"
   },
   "Venues across West Cork (incl. Glengarriff hall, Whiddy Island)": null,
+  "Weir Street, Bandon, Co. Cork": {
+    "lat": 51.74516,
+    "lng": -8.739605,
+    "matched": "Weir Street, Bandon, Co. Cork",
+    "precision": "place"
+  },
   "West Square, Macroom, Co. Cork": {
     "lat": 51.9047,
     "lng": -8.959946,
@@ -659,6 +761,12 @@
     "lat": 51.94489,
     "lng": -8.80768,
     "matched": "Aghabullogue",
+    "precision": "town"
+  },
+  "town:Allihies": {
+    "lat": 51.641369,
+    "lng": -10.04444,
+    "matched": "Allihies",
     "precision": "town"
   },
   "town:Ballincollig": {

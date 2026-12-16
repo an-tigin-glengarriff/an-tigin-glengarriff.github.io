@@ -1,33 +1,9 @@
 {
-  "updated": "2026-12-15T06:39:34Z",
+  "updated": "2026-12-16T06:49:42Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Christopher Luke (De Barra's, Clonakilty)",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty",
-      "description": "Source:",
-      "url": "https://debarra.ie/shows/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Ciorcal Cainte (De Barra's, Clonakilty)",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Source:",
-      "url": "https://debarra.ie/event/ciorcal-cainte-2/2026-12-16/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
     {
       "name": "Film: Donnie Darko (Macroom)",
       "start": "2026-12-16",
@@ -146,6 +122,18 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Comedy Night at The Blue Room (Kinsale)",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "location": "The Blue Room, upstairs at Fishy Fishy, Crowleys Quay, Kinsale, Co. Cork",
+      "description": "Live stand-up comedy from Rebel Comedy Club with Paul Crowley and Dave Savage. Doors 8:15pm, show starts 9pm.\nSource:",
+      "url": "https://www.eventbrite.ie/e/comedy-night-at-the-blue-room-kinsale-with-paul-crowley-and-dave-savage-tickets-2006011016952",
+      "type": "oneoff",
+      "lat": 51.705737,
+      "lng": -8.522982,
       "geo_precision": "town"
     },
     {
@@ -305,6 +293,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Leap Lights Up (Leap)",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "location": "Leap village, Leap, Co. Cork",
+      "description": "Festive weekend in Leap: children's entertainment Sat 3:30–5:30pm at Connolly's of Leap, Christmas market 12–5pm in Leap Parish Hall, lights parade 6pm.\nSource:",
+      "url": "https://www.96fm.ie/local/diary/event/leap-lights-up/",
+      "type": "oneoff",
+      "lat": 51.581063,
+      "lng": -9.143339,
+      "geo_precision": "town"
+    },
+    {
       "name": "Mick Flannery (solo) Matinee – sold out (Clonakilty)",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -339,6 +339,18 @@
       "lat": 51.704192,
       "lng": -8.529788,
       "geo_precision": "place"
+    },
+    {
+      "name": "Upended Comedy at the Leap Inn (Leap)",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "location": "Leap Inn Bar & Restaurant, Leap, Co. Cork",
+      "description": "Stand-up comedy night with headliner Martin Angolo and guests. Doors 8pm, show starts 8:30pm.\nSource:",
+      "url": "https://fienta.com/upended-comedy-the-leap-inn",
+      "type": "oneoff",
+      "lat": 51.581063,
+      "lng": -9.143339,
+      "geo_precision": "town"
     },
     {
       "name": "Christmas Panto: Snow White (2:30pm) (Macroom)",
@@ -386,6 +398,18 @@
       "type": "oneoff",
       "lat": 51.562193,
       "lng": -9.460739,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Leap Lights Up (Leap)",
+      "start": "2026-12-20",
+      "end": "2026-12-21",
+      "location": "Leap village, Leap, Co. Cork",
+      "description": "Second day of Leap Lights Up: Christmas market 12–5pm in Leap Parish Hall, children's entertainment 2:30–4:30pm at Connolly's of Leap, lights parade 5pm.\nSource:",
+      "url": "https://www.96fm.ie/local/diary/event/leap-lights-up/",
+      "type": "oneoff",
+      "lat": 51.581063,
+      "lng": -9.143339,
       "geo_precision": "town"
     },
     {
@@ -557,6 +581,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Lunchtime Sea Dip & Lunch for Remote & Hybrid Workers (Lough Hyne)",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "location": "Lough Hyne, near Skibbereen, Co. Cork",
+      "description": "Grow Remote lunchtime sea dip at Lough Hyne, followed by lunch at Ludgate, for remote and hybrid workers in West Cork.\nSource:",
+      "url": "https://www.eventbrite.ie/e/lunchtime-sea-dip-lunch-for-remote-hybrid-workers-in-west-cork-tickets-1981924099333",
+      "type": "oneoff",
+      "lat": 51.547823,
+      "lng": -9.266211,
+      "geo_precision": "town"
+    },
+    {
       "name": "Breakfast with Santa (Kinsale)",
       "start": "2026-12-24",
       "end": "2026-12-24",
@@ -567,6 +603,42 @@
       "lat": 51.706448,
       "lng": -8.523125,
       "geo_precision": "place"
+    },
+    {
+      "name": "Broadstrand Christmas Day Swim (Courtmacsherry)",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "location": "Broadstrand, Courtmacsherry, Co. Cork",
+      "description": "Annual Christmas Day swim, 12 noon. The 51st Broadstrand Christmas Swim, in aid of COPE/Horizons and the Children's Cystic Fibrosis Unit at CUH.\nSource:",
+      "url": "https://allevents.in/clonakilty/broadstrand-christmas-day-swim-2026/200031186792735",
+      "type": "yearly",
+      "lat": 51.63334,
+      "lng": -8.700087,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Glengarriff parkrun – Christmas Day",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "location": "Glengarriff Nature Reserve (amenity area), Kenmare Road, Glengarriff, Co. Cork",
+      "description": "Extra Christmas Day parkrun, 9:30am start, weather permitting.\nSource:",
+      "url": "https://www.parkrun.ie/glengarriff/news/",
+      "type": "oneoff",
+      "lat": 51.755548,
+      "lng": -9.566904,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Clonakilty GAA St Stephen's Day Family Fun Run/Walk",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "location": "Ahamilla Sports Complex, Clonakilty, Co. Cork",
+      "description": "Family fun run/walk on St Stephen's Day, 12 noon.\nSource:",
+      "url": "https://x.com/clongaa/status/2130746437025894698",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
     },
     {
       "name": "Flashdance – The Over 30s Club (Leap)",
@@ -821,6 +893,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Castlehaven parkrun – New Year's Day",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "location": "Rineen Woods, Union Hall, Co. Cork",
+      "description": "Traditional New Year's Day parkrun, 9:30am.\nSource:",
+      "url": "https://www.parkrun.ie/castlehaven/news/",
+      "type": "oneoff",
+      "lat": 51.551575,
+      "lng": -9.170294,
+      "geo_precision": "place"
+    },
+    {
       "name": "Ger O'Donnell and Trevor Sexton (Inchigeelagh)",
       "start": "2027-01-01",
       "end": "2027-01-01",
@@ -831,6 +915,30 @@
       "lat": 51.86066,
       "lng": -9.08291,
       "geo_precision": "town"
+    },
+    {
+      "name": "Glandore New Year's Day Swim",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "location": "Glandore, Co. Cork",
+      "description": "Annual Glandore New Year's Day swim, 12 noon, with refreshments afterwards at Glandore Harbour Yacht Club.\nSource:",
+      "url": "https://allevents.in/cork/glandore-annual-new-years-day-swim/200031203651921",
+      "type": "yearly",
+      "lat": 51.56575,
+      "lng": -9.119708,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Glengarriff parkrun – New Year's Day",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "location": "Glengarriff Nature Reserve (amenity area), Kenmare Road, Glengarriff, Co. Cork",
+      "description": "Extra New Year's Day parkrun, 9:30am start, weather permitting.\nSource:",
+      "url": "https://www.parkrun.ie/glengarriff/news/",
+      "type": "oneoff",
+      "lat": 51.755548,
+      "lng": -9.566904,
+      "geo_precision": "place"
     },
     {
       "name": "John Blek (Levis', Ballydehob)",
@@ -953,6 +1061,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "The Afterglow (Clonakilty)",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "The Alley Garden Bistro Bar, O'Donovan's Hotel, Clonakilty, Co. Cork",
+      "description": "Over-30s ladies' night, a 'Little Women's Christmas'.\nSource:",
+      "url": "https://www.eventbrite.ie/e/the-afterglow-tickets-2005209344127",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Theatre: An tÉalú (Macroom)",
       "start": "2027-01-09",
       "end": "2027-01-10",
@@ -1019,6 +1139,18 @@
       "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
       "description": "Friday 15 January 2027, 8:00pm show start (doors 7:30pm). End time is not stated. Source:",
       "url": "https://www.brierygap.ie/events/carducci-quartet",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Art of Process: Reggio-Inspired Creative Workshop for Early Years (Macroom)",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Chapel Hill School of Art, Chapel Hill, Macroom, Co. Cork",
+      "description": "Seasonal, open-ended art and imaginary play workshop inspired by Reggio Emilia.\nSource:",
+      "url": "https://www.eventbrite.ie/e/art-of-process-reggio-inspired-creative-workshop-for-early-years-tickets-2006010750154",
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
@@ -1119,6 +1251,18 @@
       "lat": 51.904971,
       "lng": -8.95992,
       "geo_precision": "town"
+    },
+    {
+      "name": "Clonakilty 5 Mile Run 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-25",
+      "location": "Clonakilty Park Hotel, Clonakilty, Co. Cork",
+      "description": "Road race, start 10am.\nSource:",
+      "url": "https://eventmaster.ie/event/b9A7t9AHjr",
+      "type": "oneoff",
+      "lat": 51.61633,
+      "lng": -8.895601,
+      "geo_precision": "place"
     },
     {
       "name": "The Invisible Load: The pressures you can't see",
@@ -1289,6 +1433,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "QueerVibes Clonakilty",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "location": "Clonakilty Community Resource Centre, 21 Western Road, Clonakilty, Co. Cork",
+      "description": "Social café for LGBTI+ people, 5–7pm.\nSource:",
+      "url": "https://www.eventbrite.com/e/queervibes-clonakilty-tickets-2003666062129",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "An Evening of Music at Rathbarry Church (Castlefreke)",
       "start": "2027-02-05",
       "end": "2027-02-05",
@@ -1445,6 +1601,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Noreen McCarthy Memorial 5 & 10 Mile Road Races (Skibbereen)",
+      "start": "2027-02-14",
+      "end": "2027-02-15",
+      "location": "O'Donovan Rossa GAA Club, Skibbereen, Co. Cork",
+      "description": "Skibbereen AC road races, 1pm.\nSource:",
+      "url": "https://eventmaster.ie/event/eEEWcrKF8x",
+      "type": "oneoff",
+      "lat": 51.554498,
+      "lng": -9.271806,
+      "geo_precision": "place"
+    },
+    {
       "name": "Comedy: Shane Daniel Byrne – Baby This Time (De Barra's, Clonakilty)",
       "start": "2027-02-18",
       "end": "2027-02-18",
@@ -1598,6 +1766,18 @@
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Dry Stone Walling Workshop (Allihies)",
+      "start": "2027-02-27",
+      "end": "2027-03-01",
+      "location": "Allihies, Beara, Co. Cork",
+      "description": "Two-day dry stone walling workshop, 9:30am–4:30pm each day.\nSource:",
+      "url": "https://www.eventbrite.ie/e/dry-stone-walling-cork-tickets-2006401039520",
+      "type": "oneoff",
+      "lat": 51.641369,
+      "lng": -10.04444,
       "geo_precision": "town"
     },
     {
@@ -2123,6 +2303,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Broadstrand Christmas Day Swim (Courtmacsherry)",
+      "start": "2027-12-25",
+      "end": "2027-12-26",
+      "location": "Broadstrand, Courtmacsherry, Co. Cork",
+      "description": "Annual Christmas Day swim, 12 noon. The 51st Broadstrand Christmas Swim, in aid of COPE/Horizons and the Children's Cystic Fibrosis Unit at CUH.\nSource:",
+      "url": "https://allevents.in/clonakilty/broadstrand-christmas-day-swim-2026/200031186792735",
+      "type": "yearly",
+      "lat": 51.63334,
+      "lng": -8.700087,
+      "geo_precision": "town"
+    },
+    {
       "name": "Bantry New Year's Eve Fireworks",
       "start": "2027-12-31",
       "end": "2028-01-01",
@@ -2132,6 +2324,18 @@
       "type": "yearly",
       "lat": 51.681033,
       "lng": -9.45467,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Glandore New Year's Day Swim",
+      "start": "2028-01-01",
+      "end": "2028-01-02",
+      "location": "Glandore, Co. Cork",
+      "description": "Annual Glandore New Year's Day swim, 12 noon, with refreshments afterwards at Glandore Harbour Yacht Club.\nSource:",
+      "url": "https://allevents.in/cork/glandore-annual-new-years-day-swim/200031203651921",
+      "type": "yearly",
+      "lat": 51.56575,
+      "lng": -9.119708,
       "geo_precision": "place"
     },
     {
@@ -2229,6 +2433,34 @@
       "geo_precision": "town"
     },
     {
+      "name": "Bandon Country Market",
+      "rule": "every Friday & Saturday",
+      "times": "8am–1:30pm",
+      "next": "2026-12-18",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "location": "Weir Street, Bandon, Co. Cork",
+      "description": "Locally sourced produce and crafts, Fridays and Saturdays 8am–1:30pm.\nSource:",
+      "url": "https://whatsoninwestcork.ie/event/bandon-country-market/",
+      "rrule": "FREQ=WEEKLY;BYDAY=FR,SA",
+      "type": "weekly",
+      "lat": 51.74516,
+      "lng": -8.739605,
+      "geo_precision": "place"
+    },
+    {
       "name": "Bandon Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
@@ -2255,6 +2487,34 @@
       "lat": 51.746171,
       "lng": -8.73693,
       "geo_precision": "town"
+    },
+    {
+      "name": "Bandon Fish Market",
+      "rule": "every Friday",
+      "times": "8am–2pm",
+      "next": "2026-12-18",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "location": "Bridge Lane, Bandon, Co. Cork",
+      "description": "Weekly fresh fish market, Fridays 8am–2pm.\nSource:",
+      "url": "https://whatsoninwestcork.ie/event/bandon-fish-market/",
+      "rrule": "FREQ=WEEKLY;BYDAY=FR",
+      "type": "weekly",
+      "lat": 51.745123,
+      "lng": -8.735613,
+      "geo_precision": "place"
     },
     {
       "name": "Bantry Market",
@@ -2397,6 +2657,34 @@
       "geo_precision": "place"
     },
     {
+      "name": "Clonakilty Open Mic",
+      "rule": "1st Sunday of the month",
+      "times": "5:30pm–8pm",
+      "next": "2027-01-03",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "location": "Samara Centre, Casement Park, Clonakilty, Co. Cork",
+      "description": "Monthly music open mic, first Sunday of the month, 5:30–8pm. All ages welcome.\nSource:",
+      "url": "https://www.eventbrite.com/e/clonakilty-open-mic-tickets-1993735830539",
+      "rrule": "FREQ=MONTHLY;BYDAY=1SU",
+      "type": "monthly",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Clonakilty parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
@@ -2481,6 +2769,34 @@
       "geo_precision": "place"
     },
     {
+      "name": "Inchigeelagh Farmers Market",
+      "rule": "last Saturday of the month",
+      "times": "",
+      "next": "2026-12-26",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "location": "Creedon's Hotel, Inchigeelagh, Co. Cork",
+      "description": "Farmers market on the last Saturday of each month.\nSource:",
+      "url": "https://www.discoverireland.ie/cork/inchigeelagh-farmers-market",
+      "rrule": "FREQ=MONTHLY;BYDAY=-1SA",
+      "type": "monthly",
+      "lat": 51.84218,
+      "lng": -9.126656,
+      "geo_precision": "place"
+    },
+    {
       "name": "Kenmare Market",
       "rule": "every Wednesday",
       "times": "9am–5pm",
@@ -2535,6 +2851,34 @@
       "lat": 51.705594,
       "lng": -8.522953,
       "geo_precision": "place"
+    },
+    {
+      "name": "QueerVibes Bantry",
+      "rule": "3rd Thursday of the month",
+      "times": "5pm–7pm",
+      "next": "2027-01-21",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "location": "Bridge Street Community Café, Bridge Street, Bantry, Co. Cork",
+      "description": "Social café for LGBTI+ people (18+), third Thursday of every month, 5–7pm.\nSource:",
+      "url": "https://www.eventbrite.com/e/queervibes-bantry-tickets-2003667071147",
+      "rrule": "FREQ=MONTHLY;BYDAY=3TH",
+      "type": "monthly",
+      "lat": 51.67977,
+      "lng": -9.45236,
+      "geo_precision": "town"
     },
     {
       "name": "Rosscarbery Farmers Market",
