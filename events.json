@@ -1,57 +1,9 @@
 {
-  "updated": "2026-12-16T06:49:42Z",
+  "updated": "2026-12-17T01:26:55Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Film: Donnie Darko (Macroom)",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "IFI@BrieryGap cinema screening, Wednesday 16 December 2026, 7:30pm show start (doors 7:00pm). End time is not stated. Source:",
-      "url": "https://www.brierygap.ie/events/donnie-darko",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Holly Hughes: I Want to Speak to Your Manager (Leap)",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Live event at Connolly's of Leap. Times/tickets:",
-      "url": "https://connollysofleap.com/events/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Skibbereen Christmas Market",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "location": "O'Donovan Rossa GAA Ground, Rossa Road, Skibbereen",
-      "description": "Indoor and outdoor winter market with food, car boot sale and local arts and crafts. Source:",
-      "url": "https://www.southernstar.ie/news/festive-fun-planned-for-skibbereen-christmas-market-on-december-16-4381621",
-      "type": "oneoff",
-      "lat": 51.547823,
-      "lng": -9.266211,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christmas Kundalini (Bantry)",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "location": "Bantry Holistic Centre, Bantry, Co. Cork",
-      "description": "Christmas Kundalini session, 7:00pm–8:30pm. Source:",
-      "url": "https://www.eventbrite.co.uk/e/christmas-kundalini-tickets-2006007334939",
-      "type": "oneoff",
-      "lat": 51.67977,
-      "lng": -9.45236,
-      "geo_precision": "town"
-    },
     {
       "name": "Film: André Rieu: Let It Snow (Macroom)",
       "start": "2026-12-17",
@@ -62,42 +14,6 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Film: The Devil Wears Prada 2 (Kenmare)",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "location": "Carnegie Arts Centre, Shelbourne Street, Kenmare",
-      "description": "Source:",
-      "url": "https://www.carnegieartskenmare.ie/events/",
-      "type": "oneoff",
-      "lat": 51.879086,
-      "lng": -9.580588,
-      "geo_precision": "place"
-    },
-    {
-      "name": "QueerVibes Bantry",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "location": "Bridge Street Community Café, Bridge Street, Bantry, Co. Cork",
-      "description": "Social café for LGBTI+ people (18+) to connect, chat and make new friends. Free. Meets on the third Thursday of each month, 5–7pm. Source:",
-      "url": "https://www.eventbrite.com/e/queervibes-bantry-tickets-2003667157405",
-      "type": "oneoff",
-      "lat": 51.67977,
-      "lng": -9.45236,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Stormy Thursday w/ David Christy Jones & John Noonan (De Barra's, Clonakilty)",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty",
-      "description": "Source:",
-      "url": "https://debarra.ie/shows/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -2380,7 +2296,7 @@
       "name": "Ballydehob Pop-Up Market at Levis'",
       "rule": "every Wednesday",
       "times": "9:30am–12:30pm",
-      "next": "2026-12-16",
+      "next": "2026-12-23",
       "months": [
         1,
         2,
@@ -2800,7 +2716,7 @@
       "name": "Kenmare Market",
       "rule": "every Wednesday",
       "times": "9am–5pm",
-      "next": "2026-12-16",
+      "next": "2026-12-23",
       "months": [
         1,
         2,
@@ -2828,7 +2744,7 @@
       "name": "Kinsale Farmers Market",
       "rule": "every Wednesday",
       "times": "9:30am–2:30pm",
-      "next": "2026-12-16",
+      "next": "2026-12-23",
       "months": [
         1,
         2,
