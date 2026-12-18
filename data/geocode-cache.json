@@ -29,6 +29,12 @@
     "matched": "Ballydehob",
     "precision": "town"
   },
+  "An Sanctoir, P81 XF34 Ballydehob, Co. Cork": {
+    "lat": 51.572398,
+    "lng": -9.451935,
+    "matched": "An Sanctoir, P81 XF34 Ballydehob, Co. Cork",
+    "precision": "place"
+  },
   "Ballingeary, Co. Cork": {
     "lat": 51.85045,
     "lng": -9.23303,
