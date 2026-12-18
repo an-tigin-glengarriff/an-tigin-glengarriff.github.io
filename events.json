@@ -1,33 +1,9 @@
 {
-  "updated": "2026-12-17T06:26:28Z",
+  "updated": "2026-12-18T00:45:03Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Film: André Rieu: Let It Snow (Macroom)",
-      "start": "2026-12-17",
-      "end": "2026-12-18",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Cinema screening of André Rieu's 2026 Christmas concert, Thursday 17 December 2026, 7:30pm show start (doors 7:00pm). End time is not stated. Source:",
-      "url": "https://www.brierygap.ie/events/andre-rieu-let-it-snow",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Susan O'Neill (Connolly's of Leap)",
-      "start": "2026-12-17",
-      "end": "2026-12-18",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Live event at Connolly's of Leap. Times/tickets:",
-      "url": "https://connollysofleap.com/events/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
     {
       "name": "Christmas Panto: Snow White (7:30pm) (Macroom)",
       "start": "2026-12-18",
@@ -38,66 +14,6 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Comedy Night at The Blue Room (Kinsale)",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "location": "The Blue Room, upstairs at Fishy Fishy, Crowleys Quay, Kinsale, Co. Cork",
-      "description": "Live stand-up comedy from Rebel Comedy Club with Paul Crowley and Dave Savage. Doors 8:15pm, show starts 9pm.\nSource:",
-      "url": "https://www.eventbrite.ie/e/comedy-night-at-the-blue-room-kinsale-with-paul-crowley-and-dave-savage-tickets-2006011016952",
-      "type": "oneoff",
-      "lat": 51.705737,
-      "lng": -8.522982,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Handel's Messiah (Bandon)",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "location": "St Patrick's Church, Bandon",
-      "description": "Handel's Messiah, doors 7:40pm. Source:",
-      "url": "https://www.eventbrite.ie/e/handels-messiah-tickets-2003703676635",
-      "type": "oneoff",
-      "lat": 51.743194,
-      "lng": -8.736518,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Music at the Park: Susan O'Neill",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "location": "Park Hotel Kenmare, Shelbourne Street, Kenmare",
-      "description": "Live music at Park Hotel Kenmare. Source:",
-      "url": "https://www.parkkenmare.com/whats-on/music-at-the-park-susan-oneill-18th-december-2026",
-      "type": "oneoff",
-      "lat": 51.877817,
-      "lng": -9.58048,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Phil Coulter: Gold & Silver Days (Bantry)",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "location": "The Maritime Hotel, The Quay, Bantry",
-      "description": "Live by the Bay. Doors 8.30pm. Source:",
-      "url": "https://blog.themaritime.ie/events/category/live-by-the-bay/",
-      "type": "oneoff",
-      "lat": 51.680082,
-      "lng": -9.45724,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Qualiphaunt (De Barra's, Clonakilty)",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Open-stage night for new and upcoming local musicians with the Qualiphaunt house band, led by Seamus Poillot. Live event at De Barra's Folk Club. Source:",
-      "url": "https://debarra.ie/event/qualiphaunt-9/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -2716,7 +2632,7 @@
       "name": "Dunmanway Farmers Market",
       "rule": "every Thursday",
       "times": "10am–2pm",
-      "next": "2026-12-17",
+      "next": "2026-12-24",
       "months": [
         1,
         2,
