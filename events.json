@@ -1,21 +1,9 @@
 {
-  "updated": "2026-12-18T06:30:45Z",
+  "updated": "2026-12-19T02:17:21Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Christmas Panto: Snow White (7:30pm) (Macroom)",
-      "start": "2026-12-18",
-      "end": "2026-12-19",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Christmas panto, Friday 18 December 2026, 7:30pm. Source:",
-      "url": "https://www.brierygap.ie/events/christmas-panto-snow-white",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
     {
       "name": "Arveene (Connolly's of Leap)",
       "start": "2026-12-19",
@@ -65,36 +53,12 @@
       "geo_precision": "town"
     },
     {
-      "name": "Christmas by Candlelight",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "St Patrick's Church, Kenmare",
-      "description": "Source:",
-      "url": "https://www.eventbrite.ie/d/ireland--kenmare/events/",
-      "type": "oneoff",
-      "lat": 51.877067,
-      "lng": -9.58298,
-      "geo_precision": "place"
-    },
-    {
       "name": "Christmas in Kinsale (evening show)",
       "start": "2026-12-19",
       "end": "2026-12-20",
       "location": "St Multose Church, Church Lane, Kinsale, Co. Cork",
       "description": "Evening show by Anglo-Irish Productions: song, music and Irish dance. Starts 8pm; end time not stated. Source:",
       "url": "https://www.eventbrite.ie/e/christmas-in-kinsale-tickets-1978174222350",
-      "type": "oneoff",
-      "lat": 51.705737,
-      "lng": -8.522982,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christmas in Kinsale: The Matinée",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "St Multose Church, Church Lane, Kinsale",
-      "description": "Christmas show (matinée, doors 3pm). Evening show at 8pm is sold out. Source:",
-      "url": "https://www.eventbrite.ie/e/christmas-in-kinsale-the-matinee-tickets-2003562291749",
       "type": "oneoff",
       "lat": 51.705737,
       "lng": -8.522982,
@@ -122,54 +86,6 @@
       "type": "oneoff",
       "lat": 51.5493,
       "lng": -9.265804,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Leap Lights Up (Leap)",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "Leap village, Leap, Co. Cork",
-      "description": "Festive weekend in Leap: children's entertainment Sat 3:30–5:30pm at Connolly's of Leap, Christmas market 12–5pm in Leap Parish Hall, lights parade 6pm.\nSource:",
-      "url": "https://www.96fm.ie/local/diary/event/leap-lights-up/",
-      "type": "oneoff",
-      "lat": 51.581063,
-      "lng": -9.143339,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Mick Flannery (solo) Matinee – sold out (Clonakilty)",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Live event at De Barra's Folk Club. Times/tickets:",
-      "url": "https://debarra.ie/shows/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Mick Flannery (solo) – sold out (Clonakilty)",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Live event at De Barra's Folk Club. Times/tickets:",
-      "url": "https://debarra.ie/shows/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Sound Waves Kinsale Wishes you a Swingin' Christmas",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "location": "Kinsale Community School, Kinsale, Co. Cork",
-      "description": "Acoustic Christmas songs performed by Sound Waves Kinsale. Source:",
-      "url": "https://www.eventbrite.ie/e/sound-waves-kinsale-wishes-you-a-swingin-christmas-tickets-2004700450011",
-      "type": "oneoff",
-      "lat": 51.704192,
-      "lng": -8.529788,
       "geo_precision": "place"
     },
     {
@@ -2412,7 +2328,7 @@
       "name": "Bandon Country Market",
       "rule": "every Friday & Saturday",
       "times": "8am–1:30pm",
-      "next": "2026-12-18",
+      "next": "2026-12-19",
       "months": [
         1,
         2,
@@ -2468,7 +2384,7 @@
       "name": "Bandon Fish Market",
       "rule": "every Friday",
       "times": "8am–2pm",
-      "next": "2026-12-18",
+      "next": "2026-12-25",
       "months": [
         1,
         2,
@@ -2496,7 +2412,7 @@
       "name": "Bantry Market",
       "rule": "every Friday",
       "times": "9:30am–3pm",
-      "next": "2026-12-18",
+      "next": "2026-12-25",
       "months": [
         1,
         2,
@@ -2608,7 +2524,7 @@
       "name": "Clonakilty Farmers Market",
       "rule": "every Friday",
       "times": "9am–2pm",
-      "next": "2026-12-18",
+      "next": "2026-12-25",
       "months": [
         1,
         2,
