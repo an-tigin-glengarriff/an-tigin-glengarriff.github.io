@@ -1,105 +1,9 @@
 {
-  "updated": "2026-12-19T02:17:21Z",
+  "updated": "2026-12-20T01:58:46Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Arveene (Connolly's of Leap)",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Live event at Connolly's of Leap. Times/tickets:",
-      "url": "https://connollysofleap.com/events/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Carol Singing with The Wild Atlantic Play Youth Choir (Kenmare)",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "location": "The Lansdowne, Kenmare",
-      "description": "Carol singing with the Wild Atlantic Play youth choir. Saturday 19 December, 3:00pm. Source:",
-      "url": "https://www.kenmare.ie/whats-on-1/childrens-carol-singing",
-      "type": "oneoff",
-      "lat": 51.879053,
-      "lng": -9.581521,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Christmas Panto: Snow White (2:30pm) (Macroom)",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Christmas panto, Saturday 19 December 2026, 2:30pm. A second performance is at 7:30pm. Source:",
-      "url": "https://www.brierygap.ie/events/christmas-panto-snow-white",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christmas Panto: Snow White (7:30pm) (Macroom)",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Christmas panto, Saturday 19 December 2026, 7:30pm. An earlier performance is at 2:30pm. Source:",
-      "url": "https://www.brierygap.ie/events/christmas-panto-snow-white",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christmas in Kinsale (evening show)",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "location": "St Multose Church, Church Lane, Kinsale, Co. Cork",
-      "description": "Evening show by Anglo-Irish Productions: song, music and Irish dance. Starts 8pm; end time not stated. Source:",
-      "url": "https://www.eventbrite.ie/e/christmas-in-kinsale-tickets-1978174222350",
-      "type": "oneoff",
-      "lat": 51.705737,
-      "lng": -8.522982,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Clare Sands",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "location": "Ionad Cultúrtha an Dochtúir Ó Loingsigh, Baile Mhúirne, Co. Cork, P12 X239",
-      "description": "Saturday 19 December 2026, 8:00pm, at Ionad Cultúrtha an Dochtúir Ó Loingsigh, Baile Mhúirne. Clare Sands is joined by Stephen Loughran, Cian McGrory, David Ryan and Laura McFadden. Tickets €15/€20. End time is not stated. Official details are in the venue's Autumn 2026 brochure and events listing.",
-      "url": "https://www.ionadculturtha.ie/wp-content/uploads/2026/08/2026_Autumn_Brochure.pdf",
-      "type": "oneoff",
-      "lat": 51.94558,
-      "lng": -9.17066,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Fáilte Abhaile An Geimhridh: The Listening Project #11 (Skibbereen)",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "location": "Skibbereen Town Hall, Skibbereen, Co. Cork",
-      "description": "Saturday 19 December 2026, 7:30pm. Trá Pháidín, Rita Lynn and Djackulate. Tickets €25 / €12.50 youth. End time is not stated. Source:",
-      "url": "https://ie.powertik.com/events/tra-phaidin-rita-lynn-djackulate-lp-11",
-      "type": "oneoff",
-      "lat": 51.5493,
-      "lng": -9.265804,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Upended Comedy at the Leap Inn (Leap)",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "location": "Leap Inn Bar & Restaurant, Leap, Co. Cork",
-      "description": "Stand-up comedy night with headliner Martin Angolo and guests. Doors 8pm, show starts 8:30pm.\nSource:",
-      "url": "https://fienta.com/upended-comedy-the-leap-inn",
-      "type": "oneoff",
-      "lat": 51.581063,
-      "lng": -9.143339,
-      "geo_precision": "town"
-    },
     {
       "name": "Christmas Panto: Snow White (2:30pm) (Macroom)",
       "start": "2026-12-20",
@@ -171,18 +75,6 @@
       "lat": 51.703314,
       "lng": -8.520559,
       "geo_precision": "place"
-    },
-    {
-      "name": "Traditional Irish Session w/ The DeBarra's Fireside Orchestra (Clonakilty)",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Source:",
-      "url": "https://debarra.ie/event/traditional-irish-session-w-the-debarras-fireside-orchestra-2/2026-12-20/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
     },
     {
       "name": "Two Tone Buffalo (Connolly's of Leap)",
@@ -2328,7 +2220,7 @@
       "name": "Bandon Country Market",
       "rule": "every Friday & Saturday",
       "times": "8am–1:30pm",
-      "next": "2026-12-19",
+      "next": "2026-12-25",
       "months": [
         1,
         2,
@@ -2356,7 +2248,7 @@
       "name": "Bandon Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-12-19",
+      "next": "2026-12-26",
       "months": [
         1,
         2,
@@ -2440,7 +2332,7 @@
       "name": "Bere Island parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-12-19",
+      "next": "2026-12-26",
       "months": [
         1,
         2,
@@ -2468,7 +2360,7 @@
       "name": "Castlehaven parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-12-19",
+      "next": "2026-12-26",
       "months": [
         1,
         2,
@@ -2580,7 +2472,7 @@
       "name": "Clonakilty parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-12-19",
+      "next": "2026-12-26",
       "months": [
         1,
         2,
@@ -2636,7 +2528,7 @@
       "name": "Glengarriff parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-12-19",
+      "next": "2026-12-26",
       "months": [
         1,
         2,
@@ -2776,7 +2668,7 @@
       "name": "Rosscarbery Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-12-19",
+      "next": "2026-12-26",
       "months": [
         1,
         2,
@@ -2826,7 +2718,7 @@
       "name": "Skibbereen Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-12-19",
+      "next": "2026-12-26",
       "months": [
         1,
         2,
