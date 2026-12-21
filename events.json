@@ -1,105 +1,9 @@
 {
-  "updated": "2026-12-20T01:58:46Z",
+  "updated": "2026-12-21T05:52:01Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Christmas Panto: Snow White (2:30pm) (Macroom)",
-      "start": "2026-12-20",
-      "end": "2026-12-21",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Christmas panto, Sunday 20 December 2026, 2:30pm. A second performance is at 7:30pm. Source:",
-      "url": "https://www.brierygap.ie/events/christmas-panto-snow-white",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christmas Panto: Snow White (7:30pm) (Macroom)",
-      "start": "2026-12-20",
-      "end": "2026-12-21",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Christmas panto, Sunday 20 December 2026, 7:30pm. An earlier performance is at 2:30pm. Source:",
-      "url": "https://www.brierygap.ie/events/christmas-panto-snow-white",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Fáilte Abhaile An Gheimhridh: The Listening Project #12 (Skibbereen)",
-      "start": "2026-12-20",
-      "end": "2026-12-21",
-      "location": "Skibbereen Town Hall, Skibbereen, Co. Cork",
-      "description": "Lisa Hannigan / Shimmer Boy / Muiris. 8:00pm; end time not stated. Source:",
-      "url": "https://www.thelisteningproject.ie/events/",
-      "type": "oneoff",
-      "lat": 51.5493,
-      "lng": -9.265804,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Ger Wolfe and The Ferns (Levis', Ballydehob)",
-      "start": "2026-12-20",
-      "end": "2026-12-21",
-      "location": "Levis' Corner House, Main Street, Ballydehob, Co. Cork",
-      "description": "Live event at Levis' Corner House. Times/tickets:",
-      "url": "https://leviscornerhouse.com/listings/",
-      "type": "oneoff",
-      "lat": 51.562193,
-      "lng": -9.460739,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Leap Lights Up (Leap)",
-      "start": "2026-12-20",
-      "end": "2026-12-21",
-      "location": "Leap village, Leap, Co. Cork",
-      "description": "Second day of Leap Lights Up: Christmas market 12–5pm in Leap Parish Hall, children's entertainment 2:30–4:30pm at Connolly's of Leap, lights parade 5pm.\nSource:",
-      "url": "https://www.96fm.ie/local/diary/event/leap-lights-up/",
-      "type": "oneoff",
-      "lat": 51.581063,
-      "lng": -9.143339,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Tidings of Tradition Christmas Tour",
-      "start": "2026-12-20",
-      "end": "2026-12-21",
-      "location": "Actons Hotel, Pier Road, Kinsale, County Cork, P17 PX80",
-      "description": "Sunday 20 December 2026, 6:00pm–8:00pm, at Actons Hotel, Kinsale. Tidings of Tradition is a festive Irish music and dance Christmas show. Tickets: adult €36, child (under 16) €22.",
-      "url": "https://tidesoftradition.com/shows/tides-of-tradition-christmas-20-december-2026/",
-      "type": "oneoff",
-      "lat": 51.703314,
-      "lng": -8.520559,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Two Tone Buffalo (Connolly's of Leap)",
-      "start": "2026-12-20",
-      "end": "2026-12-21",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Live event at Connolly's of Leap. Times/tickets:",
-      "url": "https://connollysofleap.com/events/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Christmas in Harmony Concert (Bandon)",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "location": "Bandon Grammar School, Clancool More, Bandon, Co. Cork",
-      "description": "Festive evening of music. Reception with refreshments from 6:30pm, performance starts 7:15pm. €15. Source:",
-      "url": "https://www.eventbrite.com/e/christmas-in-harmony-concert-tickets-2005912168293",
-      "type": "oneoff",
-      "lat": 51.746171,
-      "lng": -8.73693,
-      "geo_precision": "town"
-    },
     {
       "name": "Film: Die Hard (Macroom)",
       "start": "2026-12-21",
@@ -123,18 +27,6 @@
       "lat": 51.879053,
       "lng": -9.581521,
       "geo_precision": "place"
-    },
-    {
-      "name": "Traditional Irish Session w/ na Ceoltóirí Samhna (De Barra's, Clonakilty)",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Source:",
-      "url": "https://debarra.ie/event/traditional-irish-session-w-na-ceoltoiri-samhna/2026-12-21/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
     },
     {
       "name": "Carol-aoke w/ The Fynches (Clonakilty)",
@@ -2192,7 +2084,7 @@
       "name": "Baltimore Community Market",
       "rule": "every Sunday",
       "times": "11am–1pm",
-      "next": "2026-12-20",
+      "next": "2026-12-27",
       "months": [
         1,
         2,
