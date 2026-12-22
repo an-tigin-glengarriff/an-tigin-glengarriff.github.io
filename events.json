@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:57:54Z",
+  "updated": "2026-12-22T06:15:43Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -1013,6 +1013,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Music to Interact With – Graham Smyth (Connolly's of Leap)",
+      "start": "2027-02-01",
+      "end": "2027-02-02",
+      "location": "Connolly's of Leap, Leap, Co. Cork",
+      "description": "Live event at Connolly's of Leap (Bank Holiday Monday). Times/tickets:",
+      "url": "https://connollysofleap.com/events/",
+      "type": "oneoff",
+      "lat": 51.581007,
+      "lng": -9.143788,
+      "geo_precision": "place"
+    },
+    {
       "name": "Christopher Luke (De Barra's, Clonakilty)",
       "start": "2027-02-03",
       "end": "2027-02-03",
@@ -1313,6 +1325,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Dave Harvey & Arveene (Connolly's of Leap)",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "location": "Connolly's of Leap, Leap, Co. Cork",
+      "description": "Live event at Connolly's of Leap. Times/tickets:",
+      "url": "https://connollysofleap.com/events/",
+      "type": "oneoff",
+      "lat": 51.581007,
+      "lng": -9.143788,
+      "geo_precision": "place"
+    },
+    {
       "name": "The Wran (De Barra's, Clonakilty)",
       "start": "2027-02-20",
       "end": "2027-02-20",
@@ -1550,6 +1574,18 @@
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Wallis Bird (Levis', Ballydehob)",
+      "start": "2027-03-12",
+      "end": "2027-03-13",
+      "location": "Levis' Corner House, Main Street, Ballydehob, Co. Cork",
+      "description": "Gig at Levis' Corner House. Details:",
+      "url": "https://leviscornerhouse.com/listings/",
+      "type": "oneoff",
+      "lat": 51.562193,
+      "lng": -9.460739,
       "geo_precision": "town"
     },
     {
