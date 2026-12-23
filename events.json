@@ -1,69 +1,9 @@
 {
-  "updated": "2026-12-22T06:15:43Z",
+  "updated": "2026-12-23T00:32:35Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Film: Die Hard (Macroom)",
-      "start": "2026-12-22",
-      "end": "2026-12-23",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "IFI@BrieryGap cinema screening, 7:30pm show start (doors 7:00pm). End time is not stated. Cert 16. Source:",
-      "url": "https://www.brierygap.ie/events/die-hard",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Film: The Muppet Christmas Carol (Macroom)",
-      "start": "2026-12-22",
-      "end": "2026-12-23",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Cinema screening, 3pm show start (doors 2:30pm). End time is not stated. Cert G. Source:",
-      "url": "https://www.brierygap.ie/events/the-muppet-christmas-carol",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Julie + Dáithí (Levis', Ballydehob)",
-      "start": "2026-12-22",
-      "end": "2026-12-23",
-      "location": "Levis' Corner House, Main Street, Ballydehob, Co. Cork",
-      "description": "Live event at Levis' Corner House. Times/tickets:",
-      "url": "https://leviscornerhouse.com/listings/",
-      "type": "oneoff",
-      "lat": 51.562193,
-      "lng": -9.460739,
-      "geo_precision": "town"
-    },
-    {
-      "name": "All I Want for Christmas Is Ukulele (Clonakilty)",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Live event at De Barra's Folk Club. Times/tickets:",
-      "url": "https://debarra.ie/shows/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Christopher Luke (De Barra's, Clonakilty)",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Source:",
-      "url": "https://debarra.ie/event/christopher-luke-16/2026-12-23/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
     {
       "name": "Film: The Muppet Christmas Carol (Macroom)",
       "start": "2026-12-23",
@@ -74,18 +14,6 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Lunchtime Sea Dip & Lunch for Remote & Hybrid Workers (Lough Hyne)",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "location": "Lough Hyne, near Skibbereen, Co. Cork",
-      "description": "Grow Remote lunchtime sea dip at Lough Hyne, followed by lunch at Ludgate, for remote and hybrid workers in West Cork.\nSource:",
-      "url": "https://www.eventbrite.ie/e/lunchtime-sea-dip-lunch-for-remote-hybrid-workers-in-west-cork-tickets-1981924099333",
-      "type": "oneoff",
-      "lat": 51.547823,
-      "lng": -9.266211,
       "geo_precision": "town"
     },
     {
