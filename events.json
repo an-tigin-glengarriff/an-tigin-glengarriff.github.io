@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:43:28Z",
+  "updated": "2026-12-24T06:22:40Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -26,6 +26,18 @@
       "type": "oneoff",
       "lat": 51.755548,
       "lng": -9.566904,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Kenmare Christmas Day Swim",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "location": "Kenmare Pier, Kenmare, Co. Kerry",
+      "description": "Christmas Day swim at Kenmare Pier, 12:00pm.\n\nSource:",
+      "url": "https://www.kenmare.ie/whats-on-1/christmas-day-swim",
+      "type": "yearly",
+      "lat": 51.87269,
+      "lng": -9.589123,
       "geo_precision": "place"
     },
     {
@@ -638,6 +650,30 @@
       "type": "oneoff",
       "lat": 51.67977,
       "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Theatre: Coachford Players Present: Scarecrow (Macroom)",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
+      "description": "Coachford Players' award-winning production of Don Nigro's Scarecrow. Saturday 16 January 2027, 8:00pm show start (doors 7:30pm). €22. End time is not stated.\n\nSource:",
+      "url": "https://brierygap.ie/events/coachford-players-scarecrow",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Theatre: Coachford Players Present: Scarecrow (Macroom)",
+      "start": "2027-01-17",
+      "end": "2027-01-18",
+      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
+      "description": "Coachford Players' award-winning production of Don Nigro's Scarecrow. Sunday 17 January 2027, 8:00pm show start (doors 7:30pm). €22. End time is not stated.\n\nSource:",
+      "url": "https://brierygap.ie/events/coachford-players-scarecrow",
+      "type": "oneoff",
+      "lat": 51.904971,
+      "lng": -8.95992,
       "geo_precision": "town"
     },
     {
@@ -1881,6 +1917,18 @@
       "lat": 51.63334,
       "lng": -8.700087,
       "geo_precision": "town"
+    },
+    {
+      "name": "Kenmare Christmas Day Swim",
+      "start": "2027-12-25",
+      "end": "2027-12-26",
+      "location": "Kenmare Pier, Kenmare, Co. Kerry",
+      "description": "Christmas Day swim at Kenmare Pier, 12:00pm.\n\nSource:",
+      "url": "https://www.kenmare.ie/whats-on-1/christmas-day-swim",
+      "type": "yearly",
+      "lat": 51.87269,
+      "lng": -9.589123,
+      "geo_precision": "place"
     },
     {
       "name": "Bantry New Year's Eve Fireworks",

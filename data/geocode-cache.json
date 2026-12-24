@@ -354,6 +354,12 @@
     "matched": "Jolly Roger, Sherkin Island",
     "precision": "place"
   },
+  "Kenmare Pier, Kenmare, Co. Kerry": {
+    "lat": 51.87269,
+    "lng": -9.589123,
+    "matched": "Kenmare Pier, Kenmare, Co. Kerry",
+    "precision": "place"
+  },
   "Kenmare town centre, Co. Kerry": {
     "lat": 51.879101,
     "lng": -9.583952,
