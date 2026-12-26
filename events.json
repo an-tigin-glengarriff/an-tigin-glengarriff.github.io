@@ -1,33 +1,9 @@
 {
-  "updated": "2026-12-25T03:12:09Z",
+  "updated": "2026-12-26T03:06:26Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Broadstrand Christmas Day Swim (Courtmacsherry)",
-      "start": "2026-12-25",
-      "end": "2026-12-26",
-      "location": "Broadstrand, Courtmacsherry, Co. Cork",
-      "description": "Annual Christmas Day swim, 12 noon. The 51st Broadstrand Christmas Swim, in aid of COPE/Horizons and the Children's Cystic Fibrosis Unit at CUH.\nSource:",
-      "url": "https://allevents.in/clonakilty/broadstrand-christmas-day-swim-2026/200031186792735",
-      "type": "yearly",
-      "lat": 51.63334,
-      "lng": -8.700087,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Kenmare Christmas Day Swim",
-      "start": "2026-12-25",
-      "end": "2026-12-26",
-      "location": "Kenmare Pier, Kenmare, Co. Kerry",
-      "description": "Christmas Day swim at Kenmare Pier, 12:00pm.\n\nSource:",
-      "url": "https://www.kenmare.ie/whats-on-1/christmas-day-swim",
-      "type": "yearly",
-      "lat": 51.87269,
-      "lng": -9.589123,
-      "geo_precision": "place"
-    },
     {
       "name": "Clonakilty GAA St Stephen's Day Family Fun Run/Walk",
       "start": "2026-12-26",
@@ -62,18 +38,6 @@
       "type": "oneoff",
       "lat": 51.562193,
       "lng": -9.460739,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Qualiphaunt (De Barra's, Clonakilty)",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Open-stage night for new and upcoming local musicians with the Qualiphaunt house band, led by Seamus Poillot. Saturday 26 December 2026, 9:30pm–11:30pm. Source:",
-      "url": "https://debarra.ie/event/qualiphaunt-7/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
       "geo_precision": "town"
     },
     {
@@ -2040,7 +2004,7 @@
       "name": "Bandon Country Market",
       "rule": "every Friday & Saturday",
       "times": "8am–1:30pm",
-      "next": "2026-12-25",
+      "next": "2026-12-26",
       "months": [
         1,
         2,
@@ -2096,7 +2060,7 @@
       "name": "Bandon Fish Market",
       "rule": "every Friday",
       "times": "8am–2pm",
-      "next": "2026-12-25",
+      "next": "2027-01-01",
       "months": [
         1,
         2,
@@ -2124,7 +2088,7 @@
       "name": "Bantry Market",
       "rule": "every Friday",
       "times": "9:30am–3pm",
-      "next": "2026-12-25",
+      "next": "2027-01-01",
       "months": [
         1,
         2,
@@ -2236,7 +2200,7 @@
       "name": "Clonakilty Farmers Market",
       "rule": "every Friday",
       "times": "9am–2pm",
-      "next": "2026-12-25",
+      "next": "2027-01-01",
       "months": [
         1,
         2,
@@ -2564,10 +2528,6 @@
     }
   ],
   "holidays": [
-    {
-      "date": "2026-12-25",
-      "name": "Christmas Day"
-    },
     {
       "date": "2026-12-26",
       "name": "St Stephen's Day"
