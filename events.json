@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:06:26Z",
+  "updated": "2026-12-26T06:24:26Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -1250,6 +1250,18 @@
       "type": "oneoff",
       "lat": 51.904971,
       "lng": -8.95992,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Wallis Bird at St. Catherine's (Kinsale)",
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "location": "St. Catherine's Cultural Centre, Kinsale, Co. Cork",
+      "description": "Wallis Bird, with support from Caoi DeBarra. Presented by Bainne Dubh.\n\nSource:",
+      "url": "https://www.eventbrite.ie/e/wallis-bird-at-st-catherines-tickets-2007244881474",
+      "type": "oneoff",
+      "lat": 51.705737,
+      "lng": -8.522982,
       "geo_precision": "town"
     },
     {

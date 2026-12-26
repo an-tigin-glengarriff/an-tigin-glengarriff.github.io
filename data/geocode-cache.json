@@ -648,6 +648,12 @@
     "matched": "St Patrick's Church, Kenmare",
     "precision": "place"
   },
+  "St. Catherine's Cultural Centre, Kinsale, Co. Cork": {
+    "lat": 51.705737,
+    "lng": -8.522982,
+    "matched": "Kinsale",
+    "precision": "town"
+  },
   "The Alley Garden Bistro Bar, O'Donovan's Hotel, Clonakilty, Co. Cork": {
     "lat": 51.623216,
     "lng": -8.891407,
