@@ -1,45 +1,9 @@
 {
-  "updated": "2026-12-26T06:24:26Z",
+  "updated": "2026-12-27T00:54:55Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Clonakilty GAA St Stephen's Day Family Fun Run/Walk",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "location": "Ahamilla Sports Complex, Clonakilty, Co. Cork",
-      "description": "Family fun run/walk on St Stephen's Day, 12 noon.\nSource:",
-      "url": "https://x.com/clongaa/status/2130746437025894698",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Flashdance – The Over 30s Club (Leap)",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Live event at Connolly's of Leap. Times/tickets:",
-      "url": "https://connollysofleap.com/events/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Leevy – Lá An Dreoilín early show (Ballydehob)",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "location": "Levis' Corner House, Main Street, Ballydehob, Co. Cork",
-      "description": "Live event at Levis' Corner House. Times/tickets:",
-      "url": "https://leviscornerhouse.com/listings/",
-      "type": "oneoff",
-      "lat": 51.562193,
-      "lng": -9.460739,
-      "geo_precision": "town"
-    },
     {
       "name": "God & The Exiles (Levis', Ballydehob)",
       "start": "2026-12-27",
@@ -63,18 +27,6 @@
       "lat": 51.581007,
       "lng": -9.143788,
       "geo_precision": "place"
-    },
-    {
-      "name": "Traditional Irish Session w/ The DeBarra's Fireside Orchestra (Clonakilty)",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "Source:",
-      "url": "https://debarra.ie/event/traditional-irish-session-w-the-debarras-fireside-orchestra-2/2026-12-27/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
     },
     {
       "name": "Dolly – Annual Cover Night fundraiser (Ballydehob)",
@@ -2016,7 +1968,7 @@
       "name": "Bandon Country Market",
       "rule": "every Friday & Saturday",
       "times": "8am–1:30pm",
-      "next": "2026-12-26",
+      "next": "2027-01-01",
       "months": [
         1,
         2,
@@ -2044,7 +1996,7 @@
       "name": "Bandon Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-12-26",
+      "next": "2027-01-02",
       "months": [
         1,
         2,
@@ -2128,7 +2080,7 @@
       "name": "Bere Island parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-12-26",
+      "next": "2027-01-02",
       "months": [
         1,
         2,
@@ -2156,7 +2108,7 @@
       "name": "Castlehaven parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-12-26",
+      "next": "2027-01-02",
       "months": [
         1,
         2,
@@ -2268,7 +2220,7 @@
       "name": "Clonakilty parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-12-26",
+      "next": "2027-01-02",
       "months": [
         1,
         2,
@@ -2324,7 +2276,7 @@
       "name": "Glengarriff parkrun",
       "rule": "every Saturday",
       "times": "9:30am–10:30am",
-      "next": "2026-12-26",
+      "next": "2027-01-02",
       "months": [
         1,
         2,
@@ -2352,7 +2304,7 @@
       "name": "Inchigeelagh Farmers Market",
       "rule": "last Saturday of the month",
       "times": "",
-      "next": "2026-12-26",
+      "next": "2027-01-30",
       "months": [
         1,
         2,
@@ -2464,7 +2416,7 @@
       "name": "Rosscarbery Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-12-26",
+      "next": "2027-01-02",
       "months": [
         1,
         2,
@@ -2514,7 +2466,7 @@
       "name": "Skibbereen Farmers Market",
       "rule": "every Saturday",
       "times": "9:30am–1:30pm",
-      "next": "2026-12-26",
+      "next": "2027-01-02",
       "months": [
         1,
         2,
@@ -2540,10 +2492,6 @@
     }
   ],
   "holidays": [
-    {
-      "date": "2026-12-26",
-      "name": "St Stephen's Day"
-    },
     {
       "date": "2027-01-01",
       "name": "New Year's Day"
