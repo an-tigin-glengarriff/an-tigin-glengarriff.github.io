@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:18:44Z",
+  "updated": "2026-12-28T06:26:52Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -545,6 +545,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Jack O'Rourke, Book'd @ Prim's (Kinsale)",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "location": "Prim's Bookshop, 43 Main Street, Kinsale, Co. Cork",
+      "description": "Live music at Prim's Bookshop, Kinsale. Sunday 17 January 2027, doors 7:30pm, show 8pm. Sold out. Source:",
+      "url": "https://www.eventbrite.ie/e/jack-orourke-bookd-prims-tickets-2004176461748",
+      "type": "oneoff",
+      "lat": 51.704251,
+      "lng": -8.521894,
+      "geo_precision": "place"
+    },
+    {
       "name": "Theatre: Coachford Players Present: Scarecrow (Macroom)",
       "start": "2027-01-17",
       "end": "2027-01-18",
@@ -662,6 +674,18 @@
       "type": "oneoff",
       "lat": 51.61633,
       "lng": -8.895601,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Local Folk, Book'd @ Prim's (Kinsale)",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "location": "Prim's Bookshop, 43 Main Street, Kinsale, Co. Cork",
+      "description": "Intimate evening of four local folk acts at Prim's Bookshop, Kinsale. Sunday 24 January 2027, doors 7:30pm, show 8pm. Source:",
+      "url": "https://www.eventbrite.ie/e/local-folk-bookd-prims-tickets-2006854392511",
+      "type": "oneoff",
+      "lat": 51.704251,
+      "lng": -8.521894,
       "geo_precision": "place"
     },
     {

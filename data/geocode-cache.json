@@ -528,6 +528,12 @@
     "matched": "Schull",
     "precision": "town"
   },
+  "Prim's Bookshop, 43 Main Street, Kinsale, Co. Cork": {
+    "lat": 51.704251,
+    "lng": -8.521894,
+    "matched": "Prim's Bookshop, 43 Main Street, Kinsale, Co. Cork",
+    "precision": "place"
+  },
   "Rathbarry Church, Milltown, Castlefreke, Co. Cork": {
     "lat": 51.567765,
     "lng": -8.979079,
