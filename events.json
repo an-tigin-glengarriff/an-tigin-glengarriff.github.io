@@ -1,33 +1,9 @@
 {
-  "updated": "2026-12-30T06:23:49Z",
+  "updated": "2026-12-31T06:44:30Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Deep House on Vinyl – Noel Kingston (Connolly's of Leap)",
-      "start": "2026-12-30",
-      "end": "2026-12-31",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Deep house on vinyl DJ night with Noel Kingston at Connolly's of Leap. Wednesday 30 December 2026, music from 7:45pm until midnight. Free entry, over 18s. Source:",
-      "url": "https://connollysofleap.com/ticket/deep-house-on-vinyl-noel-kingston-wednesday-30th-december-2026/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Jimmy MacCarthy with Declan Sinnott & The Electric Horsemen (Macroom)",
-      "start": "2026-12-30",
-      "end": "2026-12-31",
-      "location": "Briery Gap Cultural Centre, Main Street, Macroom, Co. Cork",
-      "description": "Wednesday 30 December 2026, 8:00pm show start (doors 7:30pm). End time is not stated. Source:",
-      "url": "https://www.brierygap.ie/events/jimmy-maccarthy",
-      "type": "oneoff",
-      "lat": 51.904971,
-      "lng": -8.95992,
-      "geo_precision": "town"
-    },
     {
       "name": "Bantry New Year's Eve Fireworks",
       "start": "2026-12-31",
@@ -63,18 +39,6 @@
       "lat": 51.562193,
       "lng": -9.460739,
       "geo_precision": "town"
-    },
-    {
-      "name": "New Year's Eve Family Film: Beauty and the Beast (Kenmare)",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "location": "Carnegie Arts Centre, Shelbourne Street, Kenmare",
-      "description": "Source:",
-      "url": "https://www.carnegieartskenmare.ie/events/",
-      "type": "oneoff",
-      "lat": 51.879086,
-      "lng": -9.580588,
-      "geo_precision": "place"
     },
     {
       "name": "New Year's Eve with Liam O'Maonlaí (Kenmare)",
@@ -1828,7 +1792,7 @@
       "name": "Ballydehob Pop-Up Market at Levis'",
       "rule": "every Wednesday",
       "times": "9:30am–12:30pm",
-      "next": "2026-12-30",
+      "next": "2027-01-06",
       "months": [
         1,
         2,
@@ -2248,7 +2212,7 @@
       "name": "Kenmare Market",
       "rule": "every Wednesday",
       "times": "9am–5pm",
-      "next": "2026-12-30",
+      "next": "2027-01-06",
       "months": [
         1,
         2,
@@ -2276,7 +2240,7 @@
       "name": "Kinsale Farmers Market",
       "rule": "every Wednesday",
       "times": "9:30am–2:30pm",
-      "next": "2026-12-30",
+      "next": "2027-01-06",
       "months": [
         1,
         2,
