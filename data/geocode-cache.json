@@ -168,6 +168,12 @@
     "matched": "Courtmacsherry",
     "precision": "town"
   },
+  "Camus Farm, Clonakilty, Co. Cork": {
+    "lat": 51.623216,
+    "lng": -8.891407,
+    "matched": "Clonakilty",
+    "precision": "town"
+  },
   "Carnegie Arts Centre, Kenmare": {
     "lat": 51.879086,
     "lng": -9.580588,
@@ -774,6 +780,12 @@
     "lng": -9.474958,
     "matched": "Westlodge Hotel, Bantry, Co. Cork",
     "precision": "place"
+  },
+  "Westlodge Hotel, Seafield, Bantry, Co. Cork": {
+    "lat": 51.67977,
+    "lng": -9.45236,
+    "matched": "Bantry",
+    "precision": "town"
   },
   "Wolfe Tone Square & Bantry House, Bantry": {
     "lat": 51.67977,

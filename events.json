@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:50:04Z",
+  "updated": "2027-01-01T06:21:50Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
@@ -629,6 +629,18 @@
       "geo_precision": "town"
     },
     {
+      "name": "Silent Book Club (Camus Farm, Clonakilty)",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "location": "Camus Farm, Clonakilty, Co. Cork",
+      "description": "Free silent reading club at Camus Farm. Cafe opens 3pm, silent reading 3:30–4:30pm, cafe closes 5pm. Over 15s. Source:",
+      "url": "https://purecork.ie/whats-on/11227804/silent-book-club-camus-farm-clonakilty-31-jan-2027-3pm",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "Music to Interact With – Graham Smyth (Connolly's of Leap)",
       "start": "2027-02-01",
       "end": "2027-02-02",
@@ -1097,6 +1109,18 @@
       "geo_precision": "place"
     },
     {
+      "name": "Silent Book Club (Camus Farm, Clonakilty)",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "location": "Camus Farm, Clonakilty, Co. Cork",
+      "description": "Free silent reading club at Camus Farm, 3pm. Source:",
+      "url": "https://purecork.ie/whats-on/11227805/silent-book-club-camus-farm-clonakilty-28-feb-2027-3pm",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
       "name": "The Littlest Yak (Macroom)",
       "start": "2027-03-03",
       "end": "2027-03-04",
@@ -1379,6 +1403,102 @@
       "location": "Connolly's of Leap, Leap, Co. Cork",
       "description": "Live event at Connolly's of Leap. Doors 7:30pm. Times/tickets:",
       "url": "https://connollysofleap.com/ticket/seckou-keita-saturday-27th-march-2027/",
+      "type": "oneoff",
+      "lat": 51.581007,
+      "lng": -9.143788,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Silent Book Club (Camus Farm, Clonakilty)",
+      "start": "2027-03-28",
+      "end": "2027-03-28",
+      "location": "Camus Farm, Clonakilty, Co. Cork",
+      "description": "Free silent reading club at Camus Farm, 3pm. Source:",
+      "url": "https://purecork.ie/whats-on/11227881/silent-book-club-camus-farm-clonakilty-28-mar-2027-3pm",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "John Spillane and the Band of Wrens (De Barra's, Clonakilty)",
+      "start": "2027-04-01",
+      "end": "2027-04-01",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Doors 9pm, start 9:20pm. Source:",
+      "url": "https://debarra.ie/event/john-spillane-and-the-band-of-wrens-40/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "Magic of the Movies by Candlelight (Bantry)",
+      "start": "2027-04-02",
+      "end": "2027-04-02",
+      "location": "Westlodge Hotel, Seafield, Bantry, Co. Cork",
+      "description": "Film scores reimagined for piano and string quartet by Frank McNamara and the Bridgerton String Quartet. Doors 8:15pm, starts 9pm. Source:",
+      "url": "https://www.eventbrite.ie/e/magic-of-the-movies-by-candlelight-bantry-tickets-2006243974735",
+      "type": "oneoff",
+      "lat": 51.67977,
+      "lng": -9.45236,
+      "geo_precision": "town"
+    },
+    {
+      "name": "David Geraghty (Levis', Ballydehob)",
+      "start": "2027-04-03",
+      "end": "2027-04-04",
+      "location": "Levis' Corner House, Main Street, Ballydehob, Co. Cork",
+      "description": "Live event at Levis' Corner House, 8:00pm. Source:",
+      "url": "https://leviscornerhouse.com/events/david-geraghty/",
+      "type": "oneoff",
+      "lat": 51.562193,
+      "lng": -9.460739,
+      "geo_precision": "town"
+    },
+    {
+      "name": "JFDR (Connolly's of Leap)",
+      "start": "2027-04-03",
+      "end": "2027-04-04",
+      "location": "Connolly's of Leap, Leap, Co. Cork",
+      "description": "Live event at Connolly's of Leap. Doors 7:30pm. End time is not stated. Source:",
+      "url": "https://connollysofleap.com/ticket/jfdr-saturday-3rd-april-2027/",
+      "type": "oneoff",
+      "lat": 51.581007,
+      "lng": -9.143788,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Ashley Campbell & Band (De Barra's, Clonakilty)",
+      "start": "2027-04-08",
+      "end": "2027-04-08",
+      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
+      "description": "Live event at De Barra's Folk Club. Doors 7:30pm, start 8pm. Source:",
+      "url": "https://debarra.ie/event/ashley-campbell-band/",
+      "type": "oneoff",
+      "lat": 51.623216,
+      "lng": -8.891407,
+      "geo_precision": "town"
+    },
+    {
+      "name": "The 4 of Us (Connolly's of Leap)",
+      "start": "2027-04-09",
+      "end": "2027-04-10",
+      "location": "Connolly's of Leap, Leap, Co. Cork",
+      "description": "Live event at Connolly's of Leap. Doors 7:30pm. End time is not stated. Source:",
+      "url": "https://connollysofleap.com/ticket/the-4-of-us-friday-9th-april-2027/",
+      "type": "oneoff",
+      "lat": 51.581007,
+      "lng": -9.143788,
+      "geo_precision": "place"
+    },
+    {
+      "name": "Julianne Quirke – Album Launch (Connolly's of Leap)",
+      "start": "2027-04-11",
+      "end": "2027-04-12",
+      "location": "Connolly's of Leap, Leap, Co. Cork",
+      "description": "Debut album launch, full-band show, at Connolly's of Leap. Doors 7pm. End time is not stated. Source:",
+      "url": "https://connollysofleap.com/ticket/julianne-quirke-album-launch-sunday-11th-april-2027/",
       "type": "oneoff",
       "lat": 51.581007,
       "lng": -9.143788,
