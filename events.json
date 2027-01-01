@@ -1,93 +1,9 @@
 {
-  "updated": "2026-12-31T06:44:30Z",
+  "updated": "2027-01-01T02:50:04Z",
   "calendar_id": "9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd@group.calendar.google.com",
   "ics_url": "https://calendar.google.com/calendar/ical/9cb49e1630caef8f8303f21322d14298a531569715a575d55c7977d8789e07dd%40group.calendar.google.com/public/basic.ics",
   "note": "all-day events; end dates are exclusive. lat/lng geocoded from location (OpenStreetMap Nominatim, cached in data/geocode-cache.json; geo_precision place|town; missing = not mapped). type = oneoff|yearly|weekly|monthly (from the RRULE FREQ; daily counts as weekly). regular = daily/weekly/monthly recurring events (e.g. markets) listed once with a readable rule, times, next date and active months instead of being expanded. holidays = Republic of Ireland public holidays (actual dates, no substitute days)",
   "events": [
-    {
-      "name": "Bantry New Year's Eve Fireworks",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "location": "Wolfe Tone Square, Bantry",
-      "description": "Free annual New Year's Eve party on the square: music from about 9pm, fireworks about 10pm.",
-      "url": "https://www.bantry.ie/whats-on/",
-      "type": "yearly",
-      "lat": 51.681033,
-      "lng": -9.45467,
-      "geo_precision": "place"
-    },
-    {
-      "name": "DeBarra's New Year's Eve Bash (Clonakilty)",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "location": "De Barra's Folk Club, 55 Pearse Street, Clonakilty, Co. Cork",
-      "description": "New Year's Eve party at De Barra's with DJ, tickets only from 7:30pm. Live event at De Barra's Folk Club. Source:",
-      "url": "https://debarra.ie/event/new-years-eve-bash/",
-      "type": "oneoff",
-      "lat": 51.623216,
-      "lng": -8.891407,
-      "geo_precision": "town"
-    },
-    {
-      "name": "Let's Go Mexico NYE Party (Levis', Ballydehob)",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "location": "Levis' Corner House, Main Street, Ballydehob, Co. Cork",
-      "description": "Live event at Levis' Corner House. Times/tickets:",
-      "url": "https://leviscornerhouse.com/listings/",
-      "type": "oneoff",
-      "lat": 51.562193,
-      "lng": -9.460739,
-      "geo_precision": "town"
-    },
-    {
-      "name": "New Year's Eve with Liam O'Maonlaí (Kenmare)",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "location": "The Lansdowne, Kenmare",
-      "description": "New Year's Eve performance by Liam O'Maonlaí. Source:",
-      "url": "https://www.lansdownekenmare.com/upcoming-event/liam-o'maonla%C3%AD",
-      "type": "oneoff",
-      "lat": 51.879053,
-      "lng": -9.581521,
-      "geo_precision": "place"
-    },
-    {
-      "name": "New Year's Eve – The Animal Party (Leap)",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "location": "Connolly's of Leap, Leap, Co. Cork",
-      "description": "Live event at Connolly's of Leap. Times/tickets:",
-      "url": "https://connollysofleap.com/events/",
-      "type": "oneoff",
-      "lat": 51.581007,
-      "lng": -9.143788,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Castlehaven parkrun – New Year's Day",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "location": "Rineen Woods, Union Hall, Co. Cork",
-      "description": "Traditional New Year's Day parkrun, 9:30am.\nSource:",
-      "url": "https://www.parkrun.ie/castlehaven/news/",
-      "type": "oneoff",
-      "lat": 51.551575,
-      "lng": -9.170294,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Ger O'Donnell and Trevor Sexton (Inchigeelagh)",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "location": "Creedon's Hotel, Carrigleigh, Inchigeelagh, Co. Cork",
-      "description": "Trasna – Ger O'Donnell and Trevor Sexton. Friday 1 January 2027, 8:30pm–11:00pm. Source:",
-      "url": "https://www.eventbrite.ie/e/ger-odonnell-and-trevor-sexton-tickets-1990745008911",
-      "type": "oneoff",
-      "lat": 51.86066,
-      "lng": -9.08291,
-      "geo_precision": "town"
-    },
     {
       "name": "Glandore New Year's Day Swim",
       "start": "2027-01-01",
@@ -98,18 +14,6 @@
       "type": "yearly",
       "lat": 51.56575,
       "lng": -9.119708,
-      "geo_precision": "place"
-    },
-    {
-      "name": "Glengarriff parkrun – New Year's Day",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "location": "Glengarriff Nature Reserve (amenity area), Kenmare Road, Glengarriff, Co. Cork",
-      "description": "Extra New Year's Day parkrun, 9:30am start, weather permitting.\nSource:",
-      "url": "https://www.parkrun.ie/glengarriff/news/",
-      "type": "oneoff",
-      "lat": 51.755548,
-      "lng": -9.566904,
       "geo_precision": "place"
     },
     {
@@ -2128,7 +2032,7 @@
       "name": "Dunmanway Farmers Market",
       "rule": "every Thursday",
       "times": "10am–2pm",
-      "next": "2026-12-31",
+      "next": "2027-01-07",
       "months": [
         1,
         2,
